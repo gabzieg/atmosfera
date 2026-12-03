@@ -44,6 +44,9 @@ data class VarFundo(val prefixo: String, val v: Int,
 
 class CeuMovel(val vel: Float = 8f)
 
+/** Região de vegetação em frações da cena, com densidade limitada. */
+data class AreaVagalumes(val x0: Float, val y0: Float, val x1: Float, val y1: Float, val quantidade: Int = 9)
+
 /**
  * REMOS (navio viking). A primeira cena em que o que se mexe faz parte do
  * OBJETO, e não do clima: a arte vem SEM remo nenhum, só com as portinholas
@@ -120,6 +123,8 @@ class CenaCfg(
      * sol/lua já declaram em `yBase`. Ver EffectEngine.desenharAurora.
      */
     val aurora: Boolean = false,
+    val areaVagalumes: AreaVagalumes = AreaVagalumes(0.05f, 0.66f, 0.95f, 0.92f),
+    val artesVagalumes: Set<String> = emptySet(),
     val variantes: Map<String, VarFundo> = emptyMap(),
 ) {
     /** Pasta do fundo/frente para a ARTE escolhida (variante ou base=pixel). */
@@ -230,8 +235,10 @@ object Cenas {
             astros = Astros(-12f, 853f),
             sol = Astro(2.2f, 500f, 120f),
             lua = Astro(1.7f, 500f, 135f, fadeY = 470f),
-            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = false,
+            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = true,
             taxaParcial = 5f, taxaCompleto = 6f,
+            areaVagalumes = AreaVagalumes(0.04f, 0.58f, 0.30f, 0.86f, 7),
+            artesVagalumes = setOf("pixel", "ukiyoe"),
             variantes = mapOf(
                 "pixel" to VarFundo("cenas/jardim/pixel/", 3),
                 "pixel2" to VarFundo("cenas/jardim/pixel2/", 1),
@@ -671,8 +678,10 @@ object Cenas {
             astros = Astros(-12f, 1098f),
             sol = Astro(2.2f, 700f, 120f),
             lua = Astro(1.7f, 700f, 135f, fadeY = 680f),
-            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = false,
+            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = true,
             taxaParcial = 5f, taxaCompleto = 6f, escImpacto = 0.78f,
+            areaVagalumes = AreaVagalumes(0.04f, 0.72f, 0.28f, 0.92f, 7),
+            artesVagalumes = setOf("pixel", "clay"),
             variantes = mapOf(
                 "pixel" to VarFundo("cenas/bruxa/pixel/", 1),
                 "16bits" to VarFundo("cenas/bruxa/16bits/", 1),

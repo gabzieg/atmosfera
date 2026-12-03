@@ -65,42 +65,13 @@ private val EFEITOS_PREMIUM = listOf(
     "Fases da lua", "Acúmulo de neve", "Estrela cadente", "Lampiões acendendo",
 )
 
-/**
- * Tela de venda do Premium: mostra o que o plano liga, em vez de descrever.
- *
- * Antes isto era um parágrafo de texto no banner da Loja listando os efeitos —
- * o momento de conversão inteiro resolvido em prosa, tendo um motor capaz de
- * desenhar cada um deles em movimento.
- *
- * ## Duas diferenças em relação ao handoff de design, e por quê
- *
- * 1. **As duas metades do comparador não desenham partículas idênticas.** O
- *    desenho pedia "a mesma cena, no mesmo instante, com a mesma seed", sendo o
- *    recorte a única diferença. Não é alcançável hoje: cada [EngineLivePreview]
- *    instancia seu próprio `EffectEngine`, e o sorteio das partículas usa
- *    `Random.Default` (global, sem semente) — ver `EffectEngine.rnd`. Duas
- *    instâncias sorteiam chuvas diferentes. Sincronizar exige mexer em
- *    `engine/`, que é área congelada do Rafael.
- *    O que sobrou continua honesto — mesma cena, mesma arte, mesmo clima, e a
- *    diferença real dos efeitos pagos aparece — mas as gotas não casam na
- *    emenda do divisor.
- *
- * 2. **Os oito efeitos não são clicáveis para isolar um de cada vez.** O
- *    handoff chamava isso de "coração da tela". `SceneState` só expõe
- *    `premium: Boolean` global — não há liga/desliga por efeito, então isolar
- *    exigiria também mexer no motor. Preferi uma lista que não promete
- *    interação a chips que não fazem nada ao toque.
- *
- * As duas coisas viram um pedido ao Rafael, não um remendo no front.
- */
+/** Comparação com condições fixas de demonstração, sem mudar clima ou direitos. */
 @Composable
 fun PremiumScreen(viewModel: MainViewModel, onVoltar: () -> Unit, estiloPrevia: String? = null) {
     BackHandler(onBack = onVoltar)
 
     val context = LocalContext.current
     val activity = context as? android.app.Activity
-    val sceneId by viewModel.currentSceneId.collectAsState()
-    val arte by viewModel.currentArt.collectAsState()
     val estilo by viewModel.currentEffectStyle.collectAsState()
     val isPremium by viewModel.isPremium.collectAsState()
     val precos by viewModel.billingManager.precos.collectAsState()
@@ -117,7 +88,7 @@ fun PremiumScreen(viewModel: MainViewModel, onVoltar: () -> Unit, estiloPrevia: 
         modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()),
     ) {
         Box {
-            ComparadorPremium(sceneId = sceneId, arte = arte, estilo = estiloPrevia ?: estilo,
+            ComparadorPremium(sceneId = "cabana", arte = "pixel", estilo = estiloPrevia ?: estilo,
                 estiloGratis = if (estiloPrevia != null) "pixel" else estilo)
             IconButton(
                 onClick = onVoltar,
@@ -135,7 +106,7 @@ fun PremiumScreen(viewModel: MainViewModel, onVoltar: () -> Unit, estiloPrevia: 
         }
 
         Text(
-            "Arraste o divisor para comparar os dois lados da mesma cena.",
+            "Demonstração simulada na Cabana: 22h, lua parcial e vento de 32 km/h. Arraste o divisor. Não representa o clima atual; artes são compras separadas.",
             fontSize = 12.sp,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,
@@ -210,7 +181,7 @@ private fun ComparadorPremium(sceneId: String, arte: String, estilo: String, est
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .height(420.dp)
+            .height(560.dp)
             .clip(RoundedCornerShape(0.dp))
             .pointerInput(Unit) {
                 largura = size.width.toFloat()
@@ -222,7 +193,7 @@ private fun ComparadorPremium(sceneId: String, arte: String, estilo: String, est
         SceneThumbnail(sceneId = sceneId, arte = arte, modifier = Modifier.fillMaxSize())
 
         // Camada de baixo: sem os efeitos pagos.
-        EngineLivePreview(sceneId, arte, estiloGratis, modifier = Modifier.fillMaxSize(), premium = false)
+        EngineLivePreview(sceneId, arte, estiloGratis, modifier = Modifier.fillMaxSize(), premium = false, demonstracao = true)
 
         // Camada de cima: com os efeitos pagos, recortada a partir do divisor.
         // `drawWithContent` + clipRect é o que faz o recorte seguir o dedo sem
@@ -230,6 +201,7 @@ private fun ComparadorPremium(sceneId: String, arte: String, estilo: String, est
         EngineLivePreview(
             sceneId, arte, estilo,
             premium = true,
+            demonstracao = true,
             modifier = Modifier
                 .fillMaxSize()
                 .drawWithContent {

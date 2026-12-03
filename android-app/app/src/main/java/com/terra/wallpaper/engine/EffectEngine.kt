@@ -65,16 +65,19 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     // da silhueta, reportado junto da lua na bruxa.
     private var cadenteBmp: Bitmap? = null
     private var cadenteCv: Canvas? = null
+    private var feixeBmp: Bitmap? = null
     private var vidro: Bitmap? = null         // máscara do VIDRO (cena de interior)
     private var vidroBmp: Bitmap? = null      // camada solta onde o escorrido é pintado
     private var vidroCv: Canvas? = null
     private var aoMask: Bitmap? = null        // onde a superfície VÊ O CÉU
     private var aoCob = 1f                    // quanto da tela a zona cobre
-    var pronto = false; private set
+    @Volatile var pronto = false; private set
 
     // ── Personalização (Ajustes → Personalização) ───────────────────
     /** 0..1. Clareia a arte para facilitar a leitura dos ícones da tela inicial. */
     var brilho = 0f
+    /** Comparador: preserva o céu e toda a Cabana, com margens laterais. */
+    var mostrarCenaInteira = false
     /** Liga o deslocamento lateral sutil ao trocar de página da tela inicial. */
     var parallaxAtivo = false
     /** Fração 0..1 informada pelo launcher em `onOffsetsChanged`. */
@@ -416,6 +419,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         lmBmp?.recycle(); lmBmp = null; lmCv = null
         luaBmp?.recycle(); luaBmp = null; luaCv = null
         cadenteBmp?.recycle(); cadenteBmp = null; cadenteCv = null
+        feixeBmp?.recycle(); feixeBmp = null
         auBmp?.recycle(); auBmp = null; auCv = null
         auTira?.recycle(); auTira = null
     }
@@ -425,7 +429,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     // (o mapa é suave; grade de ~96 px de largura basta e não pesa na memória).
     private var profW = 0
     private var profH = 0
-    private var profG: ByteArray? = null
+    private var profG: IntArray? = null
 
     private fun carregarProf(bm: Bitmap?) {
         profG = null; profW = 0; profH = 0
@@ -435,11 +439,11 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         val g = Bitmap.createScaledBitmap(b, w, h, true)
         val px = IntArray(w * h)
         g.getPixels(px, 0, w, 0, 0, w, h)
-        val out = ByteArray(w * h)
+        val out = IntArray(w * h)
         for (i in px.indices) {
             val a = (px[i] ushr 24) and 0xFF
             // alpha 0 = céu (sem profundidade); senão o tom de cinza é o nível
-            out[i] = if (a < 128) -1 else (px[i] ushr 16 and 0xFF).toByte()
+            out[i] = GeometriaCena.profundidade(a, px[i] ushr 16 and 0xFF)
         }
         profG = out; profW = w; profH = h
         g.recycle(); b.recycle()
@@ -451,7 +455,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         val x = (ix / cenaW * profW).toInt()
         val y = (iy / cenaH * profH).toInt()
         if (x < 0 || y < 0 || x >= profW || y >= profH) return -1f
-        val v = g[y * profW + x].toInt()
+        val v = g[y * profW + x]
         return if (v < 0) -1f else (v and 0xFF) / 255f
     }
 
@@ -506,6 +510,8 @@ class EffectEngine(val estado: SceneState = SceneState()) {
 
         // fundo
         canvas.drawColor(Color.BLACK)
+        val save = canvas.save()
+        if (mostrarCenaInteira) canvas.clipRect(tf.ox, tf.oy, tf.ox + cenaW * tf.s, tf.oy + cenaH * tf.s)
         val tira = ceu
         if (tira != null) {
             // CÉU ROLANTE no lugar do pintado. A troca é segura porque a
@@ -544,8 +550,6 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         desenharNuvens(canvas, tf)
 
         // 1d. frente + neve acumulada + estalactites + névoa
-        // feixe do farol ANTES da frente: o penhasco/casa occluem o facho
-        desenharFeixe(canvas, tf, escuro, ts)
         // fumaça do vulcão ANTES da frente: a vegetação passa na frente dela,
         // que é o que dá a sensação de distância
         desenharVulcao(canvas, tf)
@@ -633,6 +637,8 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             desenharLua(canvas, tf, escuro)
             desenharCadente(canvas, tf)
         }
+        // Luz emitida depois do tint, com oclusão pela silhueta da arte.
+        desenharFeixe(canvas, tf, escuro, ts)
         desenharLuzes(canvas, tf, escuro, ts)
         desenharVagalumes(canvas, tf, escuro)
 
@@ -650,6 +656,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             pFill.color = Color.argb((brilho.coerceIn(0f, 1f) * 0.45f * 255).toInt(), 255, 255, 255)
             canvas.drawRect(0f, 0f, cw, ch, pFill)
         }
+        canvas.restoreToCount(save)
     }
 
     private fun atualizar(dt: Float, cw: Float, ch: Float, escuro: Float) {
@@ -681,7 +688,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             }
             val it = impacts.iterator()
             while (it.hasNext()) { val im = it.next(); im.t += dt * 1000f; if (im.t >= im.seq.size * estado.frameMs) it.remove() }
-        } else { drops.clear() }
+        } else { drops.clear(); flakes.clear(); impacts.clear(); bolt = null; gotas.clear(); gotAcc.clear() }
 
         // acúmulo de neve é recurso Premium (no free o floco cai mas não assenta)
         val podeAcumular = estado.nevando() && estado.premium
@@ -689,7 +696,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     }
 
     /** Chamar quando o clima real muda: refaz partículas com os novos parâmetros. */
-    fun aoMudarClima() {
+    fun aoMudarClima() = synchronized(lock) {
         clouds.clear(); drops.clear(); flakes.clear(); impacts.clear()
         brilhos.clear(); puffsVulcao.clear(); puffVulcAcc = 0f; bolt = null
         gotas.clear(); gotAcc.clear()
@@ -701,16 +708,10 @@ class EffectEngine(val estado: SceneState = SceneState()) {
 
     // ── Transform "cover" ───────────────────────────────────────────
     private fun cover(cw: Float, ch: Float): Tf {
-        val s = max(cw / cenaW, ch / cenaH)
-        var ox = (cw - cenaW * s) / 2f
-        val oy = (ch - cenaH * s) / 2f
-        // Usa somente metade da folga horizontal que o recorte cover já deixa
-        // fora da tela. Assim o movimento é sutil e nunca revela uma borda vazia.
-        if (parallaxAtivo && ox < 0f) {
-            val pan = (offsetX - 0.5f).coerceIn(-0.5f, 0.5f) * 2f
-            ox += pan * 0.5f * (-ox)
-        }
-        return Tf(s, ox, oy)
+        val e = GeometriaCena.cover(cw, ch, cenaW, cenaH, parallaxAtivo, offsetX)
+        if (!mostrarCenaInteira) return Tf(e.escala, e.x, e.y)
+        val s = min(cw / cenaW, ch / cenaH)
+        return Tf(s, (cw - cenaW * s) / 2f, (ch - cenaH * s) / 2f)
     }
 
     private fun blitFull(c: Canvas, b: Bitmap, tf: Tf, p: Paint) {
@@ -855,7 +856,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         for (i in 0 until n) {
             clouds.add(Cloud(
                 sp = nomes[i % nomes.size],
-                ix = (i * 700f) / n + rnd.nextFloat() * 120 - 60,
+                ix = (i * cenaW) / n + rnd.nextFloat() * 120 - 60,
                 iy = 10f + rnd.nextFloat() * (if (fechado) 200f else 280f),
                 v = 2f + rnd.nextFloat() * 4,
                 flip = rnd.nextBoolean(),
@@ -1156,8 +1157,8 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         fogBanks.clear()
         val n = 7
         for (i in 0 until n) fogBanks.add(FogBank(
-            (i * 700f) / n + rnd.nextFloat() * 140 - 70,
-            620f + rnd.nextFloat() * 780,
+            (i * cenaW) / n + rnd.nextFloat() * 140 - 70,
+            cenaH * (0.40f + rnd.nextFloat() * 0.51f),
             3f + rnd.nextFloat() * 5,
             2.4f + rnd.nextFloat() * 2.2f,
             rnd.nextFloat() * 6.283f,
@@ -1439,22 +1440,32 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         }
         setA(pSprite, 1f)
     }
+    private fun vagalumesPermitidos() = cenaCfg.vagalumes &&
+        (cenaCfg.artesVagalumes.isEmpty() || arteId in cenaCfg.artesVagalumes)
     private fun initFireflies() {
-        fireflies.clear(); val r = Random(777)
-        for (i in 0 until 9) fireflies.add(Firefly(r.nextFloat() * 620 + 34, r.nextFloat() * 340 + 1040,
-            r.nextFloat() * 6.283f, 8f + r.nextFloat() * 10, r.nextFloat() * 6.283f, 2f + r.nextFloat() * 2.5f))
+        fireflies.clear()
+        if (!vagalumesPermitidos()) return
+        val r = Random(777)
+        val a = cenaCfg.areaVagalumes
+        repeat(a.quantidade.coerceIn(0, 12)) {
+            fireflies.add(Firefly(cenaW * (a.x0 + r.nextFloat() * (a.x1 - a.x0)),
+                cenaH * (a.y0 + r.nextFloat() * (a.y1 - a.y0)),
+                r.nextFloat() * 6.283f, 8f + r.nextFloat() * 10,
+                r.nextFloat() * 6.283f, 2f + r.nextFloat() * 2.5f))
+        }
     }
     private fun updateFireflies(dt: Float) {
+        val a = cenaCfg.areaVagalumes
         for (f in fireflies) {
             f.ang += (rnd.nextFloat() - 0.5f) * 2.4f * dt
-            f.x += cos(f.ang) * f.vel * dt; f.y += sin(f.ang) * f.vel * dt * 0.6f
-            if (f.x < 20) f.x = 20f; if (f.x > 668) f.x = 668f
-            if (f.y < 1010) f.y = 1010f; if (f.y > 1420) f.y = 1420f
+            f.x = (f.x + cos(f.ang) * f.vel * dt).coerceIn(a.x0 * cenaW, a.x1 * cenaW)
+            f.y = (f.y + sin(f.ang) * f.vel * dt * 0.6f).coerceIn(a.y0 * cenaH, a.y1 * cenaH)
             f.fase += f.velFase * dt
         }
     }
     private fun desenharVagalumes(c: Canvas, tf: Tf, escuro: Float) {
-        if (!cenaCfg.vagalumes || escuro < 0.2f || !estado.premium) return
+        if (!vagalumesPermitidos() || escuro < 0.35f || !estado.premium ||
+            estado.clima == "chuva" || estado.temp < 10f || estado.vento > 22f || estado.nevoa > 0.5f) return
         val sp = Atlas.get("vagalume"); pSprite.xfermode = ADD
         for (f in fireflies) {
             val b = 0.35f + 0.65f * max(0f, sin(f.fase)); val sc = tf.s * 1.3f
@@ -1613,7 +1624,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             val dur = 2.2f + rnd.nextFloat() * 2.6f
             brilhos.add(Brilho(
                 f.x0 + rnd.nextFloat() * (larg - w), f.y, f.x0, f.x1, w,
-                (if (rnd.nextBoolean()) -1f else 1f) * (3f + rnd.nextFloat() * 7f),
+                (if (cenaId == "praia") -1f else 1f) * (3f + rnd.nextFloat() * 7f),
                 rnd.nextFloat() * dur, dur,                 // entra espalhado no tempo
                 0.10f + rnd.nextFloat() * 0.16f))
         }
@@ -1631,17 +1642,26 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         for (b in brilhos) {
             val k = sin(b.t / b.dur * Math.PI).toFloat()
             if (k <= 0.01f) continue
-            val px = tf.ox + b.x * tf.s
+            val px = tf.ox + maxOf(b.x0, b.x) * tf.s
             val py = tf.oy + b.y * tf.s
-            val pw = b.w * tf.s
-            val ph = maxOf(1f, 1.6f * tf.s)
+            val pw = (minOf(b.x1, b.x + b.w) - maxOf(b.x0, b.x)) * tf.s
+            if (pw <= 0f) continue
+            // Uma linha de marcação, sem engrossar sobre a margem seguinte.
+            val ph = tf.s
+            val luz = 0.35f + 0.65f * (1f - nightFactor(estado.hora))
+            val pico = (b.a * k * luz).coerceIn(0f, 1f)
             pGlow.shader = android.graphics.LinearGradient(
                 px, 0f, px + pw, 0f,
                 intArrayOf(Color.argb(0, 226, 248, 255),
-                           Color.argb(((b.a * k) * 255).toInt(), 226, 248, 255),
+                           Color.argb((pico * 255).toInt(), 245, 250, 255),
                            Color.argb(0, 226, 248, 255)),
                 floatArrayOf(0f, 0.5f, 1f), android.graphics.Shader.TileMode.CLAMP)
             c.drawRect(px, py, px + pw, py + ph, pGlow)
+            // Reflexo pontual determinístico ao longo da vida, sem sortear por frame.
+            val ponto = maxOf(0f, sin(b.t * 7f + b.y))
+            pFill.color = Color.argb((pico * ponto * 255).toInt(), 255, 255, 255)
+            val cx = px + pw * 0.5f
+            c.drawRect(maxOf(px, cx - tf.s), py, minOf(px + pw, cx + tf.s), py + ph, pFill)
         }
         pGlow.shader = null
     }
@@ -1791,15 +1811,30 @@ class EffectEngine(val estado: SceneState = SceneState()) {
      * FEIXE DO FAROL. A lanterna gira de verdade; projeto essa rotação (que é de
      * TOPO) na cena 2D: apontando pro lado vira uma cunha comprida no céu;
      * apontando PRA CÁ a cunha some e a lanterna dá um flash; pra trás, quase
-     * nada. Desenhado ANTES da frente → o penhasco occlui o facho.
+     * nada. Desenhado depois do tint, recortado pela frente para preservar oclusão.
      */
     private fun desenharFeixe(c: Canvas, tf: Tf, escuro: Float, ts: Long) {
         val f = cenaCfg.feixe ?: return
         if (escuro < 0.15f || !estado.premium) return
+        val w = maxOf(1, c.width / 3); val h = maxOf(1, c.height / 3)
+        var bm = feixeBmp
+        if (bm == null || bm.width != w || bm.height != h) {
+            bm?.recycle(); bm = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+            feixeBmp = bm
+        }
+        val fc = Canvas(bm)
+        fc.drawColor(Color.TRANSPARENT, PorterDuff.Mode.CLEAR)
+        fc.scale(w.toFloat() / c.width, h.toFloat() / c.height)
         val th = (ts / 1000.0) * (2 * Math.PI) / f.periodo
         val dx = sin(th).toFloat(); val dz = cos(th).toFloat()
         val perfil = abs(dx); val paraCa = max(0f, dz)
-        val ox = tf.ox + f.x * tf.s; val oy = tf.oy + f.y * tf.s
+        // As variantes possuem marcações próprias: não prender o facho à lanterna pixel.
+        val lanternas = marca.luzes.filter { it.tipo == "completa" && it.y < cenaH * 0.4f }
+        val origemX = if (lanternas.isEmpty()) f.x else
+            (lanternas.minOf { it.x } + lanternas.maxOf { it.x + it.w }) / 2f
+        val origemY = if (lanternas.isEmpty()) f.y else
+            (lanternas.minOf { it.y } + lanternas.maxOf { it.y + it.h }) / 2f
+        val ox = tf.ox + origemX * tf.s; val oy = tf.oy + origemY * tf.s
         if (perfil > 0.05f) {
             val dir = if (dx >= 0) 1 else -1
             val L = f.alcance * cenaW * (0.3f + 0.7f * perfil) * tf.s
@@ -1820,12 +1855,21 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             path.lineTo(ox + cos(base - meia) * L, oy + sin(base - meia) * L)
             path.lineTo(ox + cos(base + meia) * L, oy + sin(base + meia) * L)
             path.close()
-            c.drawPath(path, pGlow)
+            fc.drawPath(path, pGlow)
             pGlow.shader = null
         }
+        pSmooth.xfermode = DSTOUT
+        blitFull(fc, frente, tf, pSmooth)
+        pSmooth.xfermode = ADD
+        pSmooth.alpha = (escuro * 255).toInt().coerceIn(0, 255)
+        dst.set(0f, 0f, c.width.toFloat(), c.height.toFloat())
+        c.drawBitmap(bm, null, dst, pSmooth)
+        pSmooth.xfermode = null; pSmooth.alpha = 255
+        pGlow.xfermode = ADD
         val fl = paraCa * paraCa
         glowQuente(c, ox, oy, 22f * tf.s * (0.6f + 1.5f * fl),
             min(1f, escuro * (0.4f + 0.6f * fl)))
+        pGlow.xfermode = null
     }
 
     /** Luzes MAPEADAS na cena: halo quente com o horário do seu tipo. */
@@ -2170,7 +2214,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     // ─────────────────────────────────────────────────────────────────
     private fun ventoIntensidade() = ((estado.vento - Atlas.VENTO_MIN) / 42f).coerceIn(0f, 1f)
     private fun makeLeaf(intens: Float): Leaf = Leaf(
-        -30f - rnd.nextFloat() * 120, 40f + rnd.nextFloat() * 1300,
+        -30f - rnd.nextFloat() * 120, cenaH * (0.026f + rnd.nextFloat() * 0.845f),
         60f + intens * 190 + rnd.nextFloat() * 60, -8f + rnd.nextFloat() * 18,
         8f + rnd.nextFloat() * 22, rnd.nextFloat() * 6.283f, 1.4f + rnd.nextFloat() * 2.6f + intens * 2,
         rnd.nextFloat() * 6.283f, (rnd.nextFloat() - 0.5f) * (5 + intens * 8),
@@ -2178,8 +2222,8 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     // Rajada fluida que surge em qualquer ponto, deriva suave p/ a direita,
     // ondula, rodopia e some (ciclo de vida). Espelha makeWisp do index.js.
     private fun makeWisp(intens: Float): Wisp = Wisp(
-        rnd.nextFloat() * 688f,                          // x: surge de qualquer parte
-        30f + rnd.nextFloat() * 1350f,                   // y
+        rnd.nextFloat() * cenaW,                          // x: surge de qualquer parte
+        cenaH * (0.02f + rnd.nextFloat() * 0.88f),                   // y
         30f + intens * 90f + rnd.nextFloat() * 30f,      // vx: deriva suave
         -10f + rnd.nextFloat() * 16f,                    // vy: leve subida/queda
         100f + rnd.nextFloat() * 140f,                   // len
@@ -2200,7 +2244,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         while (wisps.size > alvoW) wisps.removeAt(wisps.size - 1)
         for (l in leaves) {
             l.x += l.vx * dt; l.baseY += l.vy * dt; l.wavePhase += l.waveSpeed * dt; l.rot += l.spin * dt
-            if (l.x > 720) { val nl = makeLeaf(intens); l.copyFrom(nl) }
+            if (l.x > cenaW + 32f) { val nl = makeLeaf(intens); l.copyFrom(nl) }
         }
         for (w in wisps) {
             w.t += dt; w.x += w.vx * dt; w.y += w.vy * dt; w.phase += 0.5f * dt

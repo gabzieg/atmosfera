@@ -12,7 +12,7 @@ import com.google.gson.Gson
  * ([IntervaloClima.ttlMs]) — não é fixo, senão a opção de 15min não teria
  * efeito nenhum.
  */
-class WeatherCache(context: Context) {
+class WeatherCache(private val context: Context) {
 
     private val prefs: SharedPreferences =
         context.getSharedPreferences("atmosfera_weather_cache", Context.MODE_PRIVATE)
@@ -25,6 +25,7 @@ class WeatherCache(context: Context) {
         private const val KEY_LON = "cached_lon"
         private const val KEY_LUGAR = "cached_lugar"
         private const val KEY_PADRAO = "cached_local_padrao"
+        private const val KEY_PERMISSAO = "cached_permissao"
         private const val LOCATION_DELTA = 0.05           // ~5 km
     }
 
@@ -42,6 +43,7 @@ class WeatherCache(context: Context) {
             .putFloat(KEY_LON, lon.toFloat())
             .putString(KEY_LUGAR, nome)
             .putBoolean(KEY_PADRAO, localPadrao)
+            .putBoolean(KEY_PERMISSAO, LocationHelper(context).hasPermission())
             .apply()
     }
 
@@ -60,6 +62,8 @@ class WeatherCache(context: Context) {
 
     /** A última busca caiu nas coordenadas de fallback? */
     fun localPadrao(): Boolean = prefs.getBoolean(KEY_PADRAO, false)
+
+    fun permissaoNaBusca(): Boolean = prefs.getBoolean(KEY_PERMISSAO, !localPadrao())
 
     fun get(): WeatherState? {
         val json = prefs.getString(KEY_WEATHER_JSON, null) ?: return null
