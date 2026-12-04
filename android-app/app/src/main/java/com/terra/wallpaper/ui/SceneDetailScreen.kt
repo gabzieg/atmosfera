@@ -1,6 +1,9 @@
 package com.terra.wallpaper.ui
 
 import android.app.WallpaperManager
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.saveable.rememberSaveable
 import android.content.ComponentName
 import android.content.Intent
 import androidx.compose.foundation.background
@@ -30,12 +33,18 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Share
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.layout.positionInWindow
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -59,6 +68,7 @@ import com.terra.wallpaper.service.AtmosferaWallpaperService
 import androidx.compose.material3.TextButton
 import com.terra.wallpaper.ui.components.ConfirmarWallpaperDialog
 import com.terra.wallpaper.ui.components.ReportarProblemaDialog
+import com.terra.wallpaper.ui.components.rememberAncoraRolagem
 import com.terra.wallpaper.ui.components.EngineLivePreview
 import com.terra.wallpaper.ui.components.SceneThumbnail
 import com.terra.wallpaper.ui.components.ScenePreview
@@ -93,7 +103,9 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
         .filterIsInstance<Activity>().firstOrNull()
 
     val isActiveScene = currentSceneId == sceneId
-    val artes = artesDoCenario(sceneId)
+    val artes = com.terra.wallpaper.engine.PrioridadeArtes.ordenar(artesDoCenario(sceneId)) {
+        Catalogo.produtoArte(cenario, it) in compras
+    }
     // A arte escolhida aqui é PRÉVIA até "Aplicar": a preferência de arte é
     // global, e mexer nela olhando outro cenário trocava a arte do wallpaper que
     // está no ar (e, com arte grátis avulsa, podia pôr no ar uma arte paga).
@@ -106,21 +118,46 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
     val preco = precos[produto]
     val baixando = download.id == "$sceneId/$arteExibida" && download.progresso != null
     val isActive = isUnlocked && isActiveScene && currentArt == arteExibida
+    val ancora = rememberAncoraRolagem(sceneId, Catalogo.familia(sceneId))
+    val densidade = LocalDensity.current
     var mostrarConfirmacao by remember { mutableStateOf(false) }
     var mostrarReporte by remember { mutableStateOf(false) }
+    var confirmarTeste by remember(sceneId, arteExibida) { mutableStateOf(false) }
 
-    fun aplicarWallpaper() {
+    var testeNoSeletor by rememberSaveable { mutableStateOf(false) }
+    val seletor = rememberLauncherForActivityResult(ActivityResultContracts.StartActivityForResult()) { resultado ->
+        if (testeNoSeletor && resultado.resultCode != Activity.RESULT_OK) viewModel.encerrarExperimento()
+        testeNoSeletor = false
+    }
+    fun aplicarWallpaper(teste: Boolean = false) {
+        testeNoSeletor = teste
         try {
-            context.startActivity(
+            seletor.launch(
                 Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER).putExtra(
                     WallpaperManager.EXTRA_LIVE_WALLPAPER_COMPONENT,
                     ComponentName(context, AtmosferaWallpaperService::class.java),
                 )
             )
         } catch (e: Exception) {
-            context.startActivity(Intent(WallpaperManager.ACTION_LIVE_WALLPAPER_CHOOSER))
+            try {
+                seletor.launch(Intent(WallpaperManager.ACTION_LIVE_WALLPAPER_CHOOSER))
+            } catch (_: Exception) {
+                if (teste) viewModel.falhaExperimento()
+                testeNoSeletor = false
+            }
         }
     }
+
+    if (confirmarTeste) AlertDialog(
+        onDismissRequest = { confirmarTeste = false },
+        title = { Text("Testar wallpaper por 5 minutos?") },
+        text = { Text("O prazo começa ao iniciar, inclusive na prévia do Android. Ao terminar, o TERRA volta à sua seleção anterior válida ou à Cabana grátis. Reiniciar o aparelho encerra o teste. Não altera suas compras nem libera efeitos Premium. Você pode repetir ou encerrar em Início. Cancelar a escolha do Android encerra o teste.") },
+        confirmButton = { TextButton(onClick = {
+            confirmarTeste = false
+            if (viewModel.iniciarExperimento(cenario, arteExibida)) aplicarWallpaper(teste = true)
+        }) { Text("Iniciar teste") } },
+        dismissButton = { TextButton(onClick = { confirmarTeste = false }) { Text("Cancelar") } },
+    )
 
     if (mostrarReporte) {
         ReportarProblemaDialog(
@@ -153,7 +190,7 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .verticalScroll(rememberScrollState()),
+            .verticalScroll(ancora.rolagem),
     ) {
         // ── Prévia grande no topo + voltar ───────────────────────────────
         // SceneThumbnail é o fallback estático (mostra na hora, ou "Em breve"
@@ -169,6 +206,7 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
                 sceneId = sceneId,
                 arte = arteExibida,
                 estilo = currentEffectStyle,
+                premium = isPremium,
                 modifier = Modifier.fillMaxSize(),
             )
             IconButton(
@@ -185,13 +223,15 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
                     .background(Color.Black.copy(alpha = 0.65f), RoundedCornerShape(Radius.pill)).padding(Spacing.sm),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Icon(Icons.Default.Lock, contentDescription = "Arte não adquirida", tint = Color.White)
-                Text("Arte não adquirida", color = Color.White)
+                Icon(Icons.Default.Lock, contentDescription = "Disponível para compra", tint = Color.White)
+                Text("Disponível para compra", color = Color.White)
             }
         }
 
         Column(
-            modifier = Modifier.padding(Spacing.xl),
+            modifier = Modifier.padding(Spacing.xl)
+                .heightIn(min = with(densidade) { ancora.alturaMinima.toDp() })
+                .onSizeChanged { ancora.alturaConteudo = it.height },
             verticalArrangement = Arrangement.spacedBy(Spacing.xl),
         ) {
             // ── Nome + ação principal ao lado ───────────────────────────
@@ -220,6 +260,16 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
                 val bytes = Acervo.bytesParaBaixar(context, sceneId, arteExibida)
                 Text(String.format(java.util.Locale.forLanguageTag("pt-BR"), "Download: %.1f MB", bytes / (1024f * 1024f)))
             }
+
+            OutlinedButton(
+                enabled = !baixando && viewModel.entregaDisponivel(cenario, arteExibida),
+                onClick = {
+                    if (instalada) confirmarTeste = true
+                    else viewModel.prepararExperimento(cenario, arteExibida)
+                },
+            ) { Text(if (instalada) "Testar por 5 minutos" else "Baixar para testar por 5 minutos") }
+            Text("Teste temporário de qualquer arte. O download é mantido para repetir sem baixar novamente; pode ser removido em Ajustes.",
+                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
             // ── Ações secundárias em pílula ─────────────────────────────
             Row(horizontalArrangement = Arrangement.spacedBy(Spacing.md)) {
@@ -266,10 +316,15 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
             mensagemCompra?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
 
             val ambientes = Catalogo.ambientes(sceneId)
-            if (ambientes.size > 1) SecaoDetalhe(titulo = "Ambiente") {
+            if (ambientes.size > 1) SecaoDetalhe(titulo = "Ambiente", modifier = Modifier.onGloballyPositioned {
+                ancora.posicao = sceneId to it.positionInWindow().y
+            }) {
                 Row(horizontalArrangement = Arrangement.spacedBy(Spacing.sm)) {
                     ambientes.forEach { ambiente ->
-                        OutlinedButton(onClick = { onAbrirCenario(ambiente.id) }, enabled = ambiente.id != sceneId) {
+                        OutlinedButton(onClick = {
+                            ancora.guardar()
+                            onAbrirCenario(ambiente.id)
+                        }, enabled = ambiente.id != sceneId) {
                             Text(Catalogo.nomeAmbiente(ambiente.id))
                         }
                     }
@@ -292,7 +347,8 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
                                 arte = arte,
                                 selecionada = arte == arteExibida,
                                 bloqueada = !viewModel.isArtUnlocked(cenario, arte),
-                                gratis = arte in cenario.artesGratis,
+                                gratis = cenario.gratis || arte in cenario.artesGratis,
+                                comprada = Catalogo.produtoArte(cenario, arte) in compras,
                                 onClick = {
                                     arteExibida = arte
                                     // Seleção é apenas prévia; o wallpaper só muda em Aplicar.
@@ -399,8 +455,8 @@ private fun PilulaAcao(
 }
 
 @Composable
-private fun SecaoDetalhe(titulo: String, content: @Composable () -> Unit) {
-    Column(verticalArrangement = Arrangement.spacedBy(Spacing.md)) {
+private fun SecaoDetalhe(titulo: String, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(Spacing.md)) {
         Text(titulo, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onBackground)
         content()
     }
@@ -414,6 +470,7 @@ private fun ArteOption(
     selecionada: Boolean,
     bloqueada: Boolean,
     gratis: Boolean,
+    comprada: Boolean,
     onClick: () -> Unit,
 ) {
     val borda = if (selecionada) MaterialTheme.colorScheme.primary else Color.Transparent
@@ -427,11 +484,14 @@ private fun ArteOption(
                 .border(2.dp, borda, RoundedCornerShape(Radius.card))
                 .clickable(onClick = onClick),
         )
+        Text(if (comprada) "Adquirida" else if (gratis) "Amostra grátis" else if (bloqueada) "À venda" else "Disponível",
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant)
         Row(verticalAlignment = Alignment.CenterVertically) {
             if (bloqueada) {
                 Icon(
                     Icons.Default.Lock,
-                    contentDescription = "Bloqueada",
+                    contentDescription = "Disponível para compra",
                     tint = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.size(12.dp),
                 )

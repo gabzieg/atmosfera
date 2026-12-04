@@ -1,0 +1,85 @@
+{
+  "cena": "cabana2",
+  "arte": "poly2",
+  "dims": [
+    688,
+    1538
+  ],
+  "sha256Pack": "d66cfc58483870eb1b2023c56ddb1b73e6884f44bda28ee19afe5b64a30969bb",
+  "origem": "Ajuste sobre fundo.webp do pack validado pelo indice; composicao diferente de pixel. Nao altera artes originais.",
+  "status": "adaptado-aceite-visual-pendente",
+  "luzes": [
+    {
+      "x": 314,
+      "y": 759,
+      "w": 23,
+      "h": 18,
+      "tipo": "parcial",
+      "vidro": [
+        314,
+        759,
+        23,
+        18
+      ],
+      "cor": [
+        235,
+        196,
+        100
+      ]
+    },
+    {
+      "x": 313,
+      "y": 783,
+      "w": 25,
+      "h": 16,
+      "tipo": "parcial",
+      "vidro": [
+        313,
+        783,
+        25,
+        16
+      ],
+      "cor": [
+        235,
+        196,
+        100
+      ]
+    },
+    {
+      "x": 133,
+      "y": 876,
+      "w": 12,
+      "h": 24,
+      "tipo": "parcial",
+      "vidro": [
+        133,
+        876,
+        12,
+        24
+      ],
+      "cor": [
+        235,
+        196,
+        100
+      ]
+    },
+    {
+      "x": 133,
+      "y": 908,
+      "w": 12,
+      "h": 20,
+      "tipo": "parcial",
+      "vidro": [
+        133,
+        908,
+        12,
+        20
+      ],
+      "cor": [
+        235,
+        196,
+        100
+      ]
+    }
+  ]
+}

@@ -1,8 +1,20 @@
 # Atmosfera — checklist operacional
 
+## Retomada local — 01/12/2026
+
+Rafael informou diretamente que o teste adulto/Brasil está em andamento há quatro dias e autorizou os dez ajustes de feedback. Base `origin/main` atualizada: `7ecc09c`, app ainda1.0.5/código8. Implementação isolada em `fix/terra-ajustes-2026-12-01`, sem commit/push/merge, Console, upload, compras reais ou mensagens. O relato não comprova qual candidato foi instalado nem encerra marcos históricos de distribuição.
+
+**Atualização de 02/12:** Rafael autorizou diretamente commit/push/PR desta entrega. Publicação da branch e PR draft em preparação, preservando o aceite visual pendente. Sem autorização de AAB/Console/distribuição por esta atualização.
+
+**Retorno do celular em 03/12:** rótulos e prazo conferidos por Rafael; salto do seletor, mapa poly, lua e Farol tratados nesta rodada. [Registro completo e cobertura de neve](RETORNO-CELULAR-TERRA-2026-12-03.md). Troca involuntária para Esfinge adiada por pedido explícito; chuva segue em observação. Sem aceite global inferido.
+
+Acompanhamento do feedback **6.10**, sem fila paralela: [resultado dos dez itens, arquivos, verificações e aceites restantes](AJUSTES-TERRA-2026-12-01.md); [proposta concreta de coleções](PROPOSTA-PACOTES-2026-12-01.md), retomada do estudo9.10 somente por este pedido, sem ativação comercial. Correções locais implementadas não significam aceite visual em aparelho ou nova distribuição.
+
+**Próxima ação desta retomada:** executar o roteiro visual do relatório em um aparelho/AVD autorizado com o APK debug desta worktree e registrar os aceites por item. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
+
 <a id="estado-vigente--08112026"></a>
 
-**Próximo passo:** Integrar o alinhamento documental da ficha e dos recibos. Auditoria local5.1–5.3 aceita86/6810026542, #86 encerrada. Preparar autorização específica5.4 para subir o mesmoAAB8 ao rascunho do teste fechado, sem envio/revisão/publicação/disponibilização. Dono descartou6.3 como requisito em11/11 (repasseFriday20261111-205613-b3a878 e resposta direta nesta lead); retirar suas dependências sem exigir compras de todos. #87/#89/#94 mantêm apenas critérios próprios aplicáveis, sem reabrir acesso ou gerar novoAAB.
+**Checkpoint documental anterior (11/11, sem inferir estado atual do Console):** Integrar o alinhamento documental da ficha e dos recibos. Auditoria local5.1–5.3 aceita86/6810026542, #86 encerrada. Preparar autorização específica5.4 para subir o mesmoAAB8 ao rascunho do teste fechado, sem envio/revisão/publicação/disponibilização. Dono descartou6.3 como requisito em11/11 (repasseFriday20261111-205613-b3a878 e resposta direta nesta lead); retirar suas dependências sem exigir compras de todos. #87/#89/#94 mantêm apenas critérios próprios aplicáveis, sem reabrir acesso ou gerar novoAAB.
 
 **Aplicação deste retrato:** recibos das decisões09/11 já constam nas issues #86/#90. Esta atualização documental só chega à main após integração autorizada do PR; a redação Pages tem aceite editorial específico no PR #110/6750038090; integração não encerra 3.7/#89 nem comprova publicação.
 

@@ -10,6 +10,7 @@ import androidx.preference.PreferenceManager
 import com.terra.wallpaper.billing.BillingManager
 import com.terra.wallpaper.billing.Plano
 import com.terra.wallpaper.debug.DebugOverride
+import com.terra.wallpaper.engine.ExperimentoArte
 import com.terra.wallpaper.engine.ArteFundo
 import com.terra.wallpaper.engine.AcessoArte
 import com.terra.wallpaper.engine.Acervo
@@ -50,12 +51,14 @@ data class ClimaInfo(
             lugar != null -> lugar
             else -> null
         }
-        return when {
+        val resumo = when {
             onde != null && hora != null -> "$onde · atualizado $hora"
             hora != null -> "atualizado $hora"
             onde != null -> onde
             else -> null
         }
+        return if (atualizadoEmMs > 0 && System.currentTimeMillis() - atualizadoEmMs >= com.terra.wallpaper.weather.ClimaExibicao.MAX_IDADE_MS)
+            "$resumo · previsão antiga, efeitos do clima suspensos" else resumo
     }
 }
 
@@ -78,7 +81,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
     private val _hasLocationPermission = MutableStateFlow(checkPermission())
     val hasLocationPermission: StateFlow<Boolean> = _hasLocationPermission
 
-    private val _weatherState = MutableStateFlow<WeatherState?>(weatherCache.get())
+    private val _weatherState = MutableStateFlow<WeatherState?>(climaExibivel())
     val weatherState: StateFlow<WeatherState?> = _weatherState
 
     // DE ONDE e DE QUANDO é o clima que está na tela. Nasceu de uma pergunta
@@ -163,12 +166,16 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
         _hasLocationPermission.value = false
     }
 
+    private fun climaExibivel(): WeatherState? = com.terra.wallpaper.weather.ClimaExibicao.paraMotor(
+        weatherCache.get(), System.currentTimeMillis() - weatherCache.ultimaBuscaMs(),
+        com.terra.wallpaper.weather.ClimaExibicao.origemCompativel(checkPermission(), weatherCache.permissaoNaBusca()))
+
     /** O companion mostra o último clima salvo; só o wallpaper na home consulta. */
     fun refreshWeather() {
         // #86, 11/11/2026: onResume também deve refletir revogação nos Ajustes.
         // Só observa a permissão e o cache; a consulta continua no wallpaper.
         _hasLocationPermission.value = checkPermission()
-        _weatherState.value = weatherCache.get()
+        _weatherState.value = climaExibivel()
         _climaInfo.value = ClimaInfo(weatherCache.lugar(), weatherCache.ultimaBuscaMs(),
             weatherCache.localPadrao())
     }
@@ -229,6 +236,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
         val cenario = Catalogo.por(sceneId) ?: return
         if (!isArtUnlocked(cenario, arteId)) return
         if (!arteInstalada(cenario, arteId)) return
+        ExperimentoArte.encerrar(context)
         setScene(sceneId)
         setArt(arteId)
     }
@@ -332,8 +340,39 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
         }
     }
 
+    /** Baixa pelos mesmos hashes, sem conceder posse nem iniciar o relógio. */
+    fun prepararExperimento(cenario: com.terra.wallpaper.engine.Cenario, arte: String) {
+        if (arte !in cenario.artes || arteInstalada(cenario, arte)) return
+        val anterior = downloadJob
+        anterior?.cancel()
+        val id = "${cenario.id}/$arte"
+        downloadJob = viewModelScope.launch {
+            anterior?.cancelAndJoin()
+            Acervo.baixarArte(context, cenario.id, arte).collect { estado ->
+                _downloadArte.value = when (estado) {
+                    is Acervo.Progresso.Baixando -> DownloadArte(id, estado.fracao)
+                    is Acervo.Progresso.Erro -> DownloadArte(id, mensagem = estado.motivo)
+                    Acervo.Progresso.Ok -> DownloadArte(id, mensagem = "Arte pronta para testar por 5 minutos.")
+                }
+            }
+        }
+    }
+
+    fun iniciarExperimento(cenario: com.terra.wallpaper.engine.Cenario, arte: String): Boolean {
+        val iniciou = ExperimentoArte.iniciar(context, cenario.id, arte)
+        if (!iniciou) _downloadArte.value = DownloadArte(mensagem = "Não foi possível iniciar o teste. Confira o download e tente novamente.")
+        return iniciou
+    }
+
+    fun falhaExperimento() {
+        encerrarExperimento()
+        _downloadArte.value = DownloadArte(mensagem = "O Android não abriu o seletor de wallpaper. Teste encerrado.")
+    }
+
+    fun encerrarExperimento() { ExperimentoArte.encerrar(context) }
+
     fun removerDownloads(): Boolean {
-        if (downloadJob?.isActive == true) return false
+        if (downloadJob?.isActive == true || ExperimentoArte.atual(context) != null) return false
         val cena = Catalogo.por(Cena.atual(context))
         val arte = ArteFundo.atual(context)
         if (cena != null && arte in cena.artesRemotas) return false

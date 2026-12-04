@@ -1,0 +1,93 @@
+{
+  "data_local": "2026-12-01",
+  "fuso": "America/Sao_Paulo",
+  "base": "7ecc09c573e3e975806db40bbaf1b383bcfb8a7d",
+  "branch": "fix/terra-ajustes-2026-12-01",
+  "versao_base": "1.0.5",
+  "codigo_base": 8,
+  "gate": {
+    "comando": "gradlew.bat testDebugUnitTest lintDebug assembleDebug --console=plain",
+    "exit_code": 0,
+    "resultado": "BUILD SUCCESSFUL",
+    "java": "Eclipse Adoptium JDK 17.0.21.1+2",
+    "testes": {
+      "tests": 134,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suites": 25
+    },
+    "lint": {
+      "Hint": 2,
+      "Warning": 34
+    }
+  },
+  "apk_debug": {
+    "caminho": "android-app/app/build/outputs/apk/debug/app-debug.apk",
+    "bytes": 113572895,
+    "sha256": "ecaca7707eee2384a0e624e889ceadd89b1a5a638a65fb53c6880dd01dd39113",
+    "instalado": false,
+    "distribuido": false
+  },
+  "fontes_verificadas": {
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/Cenario.kt": "a91ea5d3e77c707f9c399ae986fb24076386817583c1448c3859c65606fa8256",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/DemonstracaoPremium.kt": "811fe77941f6ce7b9b8b34541fddca2b1623744fc21d45becc359fd3afc9dced",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/EffectEngine.kt": "775ecc27e2f8b5cb4e688748829d77b4f528281c3f643c9eb8aea3c05d27806f",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/ExperimentoArte.kt": "5c6cc2499ddf8b00048bc156a3423cc7e6d2dcfbe4588b756e6eacfb55c371be",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/GeometriaCena.kt": "49c559d01d856765226a933b9c3db9ed2be0cec10ec3e033ba21486003dd24dd",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/PrioridadeArtes.kt": "e749fd4d6d9d3d98a77ee77dedd58ed282fce002b526d9821613ac3dbc1cf327",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/SceneConfig.kt": "6908a7f22bffadd9fbeee218e23cbc8c41de0a36331e297f2fd28da949833a62",
+    "android-app/app/src/main/java/com/terra/wallpaper/service/AtmosferaWallpaperService.kt": "0131f18533911273d0aa5db9af48f655758b39fc46bf254b5cf040dcd890699a",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/HomeTab.kt": "c55882d61203505d5433fa1af250e9ef59f427359a6c50bab24bbb2725d1f3bf",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/MainViewModel.kt": "7c4405ce23526e71ae1ed7a6ffc261408d05c22e018fd1399412e79d7e7a4078",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/PremiumScreen.kt": "d2bedcd723f67e3d530396bb32395686a7d77c9eb7d2a707df5d223dde7c02ae",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/SceneDetailScreen.kt": "f7aaaf4a6bc56c94b6d830312f33ce3b00c76ab663527d80f930296cd0a269f8",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/StoreTab.kt": "05b12e85c8342a17001898b4141f811ca5c7e8e7e581d500ecd4bf2655cd0ab4",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/components/EngineLivePreview.kt": "67fb04531ab75664cf7c403a5787dc8f5e44d5212d2275d41ceaa5847d420fa0",
+    "android-app/app/src/main/java/com/terra/wallpaper/weather/ClimaExibicao.kt": "5aee64fcde788d6df98b350161dfeade91f22970f2af1ac130d7e785df335cbb",
+    "android-app/app/src/main/java/com/terra/wallpaper/weather/WeatherCache.kt": "4cbc3085177ff31a8ac442578d9608fa847b57d962001c9169698885bd17fe1d",
+    "android-app/app/src/main/res/xml/backup_rules.xml": "85f30eac5c649c19a61a5cbc6f932e1a47a243128a387d2a864088f4f651c39d",
+    "android-app/app/src/main/res/xml/data_extraction_rules.xml": "9570d5202fb960bea856ad78189ff4f69311cb91ef7978a1985fa61916a966d1",
+    "android-app/app/src/test/java/com/terra/wallpaper/AjustesTerraTest.kt": "2bc762af27f6d2ad632c3426660435d9df32011254d0cf74ccb6beeede8786ca",
+    "android-app/app/src/test/java/com/terra/wallpaper/ExperimentoArtePersistenciaTest.kt": "48fbc70ea044a161ea6deb8c1711156eb0a705134c2216edbfe0ba4076498ec9",
+    "android-app/app/src/test/java/com/terra/wallpaper/HomePermissionTest.kt": "2f1b793ad0de5f4746f7ae5bb6f224e9ea257fc2c9b911cc3d6b9472c0d5de6c"
+  },
+  "auditoria_estatica": {
+    "caminho": "auditoria-estatica.json",
+    "sha256": "5ad63f7106b729aad3b5768db5a66e1e6c9a4c02cfc3ae58c2765b10d4504518",
+    "resultado": "9 pares / 4 proporcoes / 3 colecoes validas"
+  },
+  "revisao_independente": {
+    "achados_iniciais_P2": 2,
+    "corrigidos": 2,
+    "novos_P1_P2_no_final": 0,
+    "gate_nao_repetido_pelo_revisor": true
+  },
+  "inspecao_visual": {
+    "android_executado": false,
+    "adb_devices": "lista vazia",
+    "avd_iniciado": false,
+    "realizada": "Referencia web em duas capturas e composicoes estaticas Jardim ukiyoe, Bruxa clay, Cabana pixel, Farol pixel"
+  },
+  "limites": [
+    "Sem commit/push/merge/PR/issues externas",
+    "Sem upload/Console/compras/contato com terceiros",
+    "Sem edicao de originais, credenciais ou capturas tablet",
+    "Aceite visual/runtime/desempenho Android pendente"
+  ],
+  "autorizacao_git_2026_12_02": {
+    "origem": "pedido direto de Rafael neste chat",
+    "escopo": [
+      "commit",
+      "push da branch",
+      "PR draft"
+    ],
+    "fontes_android_identicas_ao_gate": true,
+    "nao_inclui": [
+      "AAB",
+      "Console",
+      "distribuicao",
+      "compras"
+    ]
+  }
+}
