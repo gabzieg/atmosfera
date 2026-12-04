@@ -1,0 +1,56 @@
+{
+  "data": "2026-12-03",
+  "base": "d2094731ae3d3703fb6ae1eb1640e7a18ccd0af1",
+  "gate": {
+    "resultado": "BUILD SUCCESSFUL",
+    "testes": {
+      "tests": 137,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "suites": 27
+    },
+    "lint_erros": 0,
+    "lint_avisos": 36,
+    "lint_hints": 2,
+    "build_dir": "temporario fora do OneDrive; fontes originais da worktree"
+  },
+  "fontes_sha256_lf": {
+    "android-app/app/src/main/assets/atmosfera/ajustes_luzes/cabana2__poly2.json": "cabc131fa6639e7052fed08a0ef56319daea917944c744b8d197743ad5e99793",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/AjustesLuzesArte.kt": "473cef4ec18a49f3900316305918f0589306fc06d2423bd73340d0d0e37e42b6",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/Cenario.kt": "14417e5036bd2779aa9ee9e6ffadabd82874d0e81b1446d38cc3feef2b01f336",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/DemonstracaoPremium.kt": "8b0e3f964be3e305ae042eee6967a2f60c96fd8462d541946b1d195c70447888",
+    "android-app/app/src/main/java/com/terra/wallpaper/engine/EffectEngine.kt": "bf676cde53b2dedf08c2b02e652f93232ba7b28d80b2eb270c1fc36cd093c2c1",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/PremiumScreen.kt": "09a52fbd5d0e3cdf08e4d9520e37566c5be9435a547f09f7916259197a51af83",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/SceneDetailScreen.kt": "369ab14a487bb3587db9848d8d7466e3a1c8ba593b5b3c81e8588bcb41f2f686",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/SettingsTab.kt": "f9f599bdf8445a2f2bf09cd799f4868181cb29b9211f72f6ee20be86951c271f",
+    "android-app/app/src/main/java/com/terra/wallpaper/ui/components/AncoraRolagem.kt": "ca7879cc7aa761af99d77bb5c106f2a3c22b3d34577d93fe36a9606674fd3f6a",
+    "android-app/app/src/test/java/com/terra/wallpaper/AjustesTerraTest.kt": "1d27b1e7e65620c9e9f8df2550c5293852ea52c7e2e10149251f9472a2282f22",
+    "android-app/app/src/test/java/com/terra/wallpaper/AncoraAmbienteTest.kt": "78a454c704b40b474346a01b559c9e0f307296c4a013e797316a08730da74182",
+    "android-app/app/src/test/java/com/terra/wallpaper/MapaPolyNeveTest.kt": "2d42701a8fafeaf7a56319b28ec98dc9cecd181bacf3ca32635ac6799ff04cb8"
+  },
+  "arte_poly_pack_sha256": "d66cfc58483870eb1b2023c56ddb1b73e6884f44bda28ee19afe5b64a30969bb",
+  "revisao": {
+    "P2_inicial": "ponta de flocos fora do vidro",
+    "corrigido": "clip da camada completa com geometria em cache",
+    "P1_P2_restantes": 0
+  },
+  "aceite_usuario_apk_anterior": [
+    "rotulos Loja ok",
+    "prazo de 5min correto",
+    "comparador bem recebido; nova fase pedida"
+  ],
+  "aceite_novas_alteracoes": "pendente no novo APK",
+  "adiado_por_usuario": "troca involuntaria para Esfinge",
+  "neve": {
+    "pares": 358,
+    "cenarios": 69,
+    "overlays_especificos": 1,
+    "demais_acumulos": "pendentes por arte"
+  },
+  "tentativas": [
+    "bloqueio Windows/OneDrive de BuildConfig antigo; build movido a temporario",
+    "importacao Spacing ausente corrigida",
+    "gate completo aprovado"
+  ]
+}

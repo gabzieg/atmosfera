@@ -106,7 +106,7 @@ fun PremiumScreen(viewModel: MainViewModel, onVoltar: () -> Unit, estiloPrevia: 
         }
 
         Text(
-            "Demonstração simulada na Cabana: 22h, lua parcial e vento de 32 km/h. Arraste o divisor. Não representa o clima atual; artes são compras separadas.",
+            "Demonstração simulada na Cabana: 22h, lua crescente e vento de 32 km/h. Arraste o divisor. Não representa o clima atual; artes são compras separadas.",
             fontSize = 12.sp,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
             textAlign = TextAlign.Center,

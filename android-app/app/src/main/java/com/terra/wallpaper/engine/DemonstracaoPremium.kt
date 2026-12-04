@@ -8,6 +8,6 @@ object DemonstracaoPremium {
         s.temp = 8f
         s.forcarNeve = false
         s.vento = if (s.premium) 32f else 0f
-        s.luaFase = if (s.premium) 0.25f else 0.5f
+        s.luaFase = if (s.premium) 0.12f else 0.5f
     }
 }

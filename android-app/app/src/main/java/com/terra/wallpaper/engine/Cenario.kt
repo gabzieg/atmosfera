@@ -123,10 +123,13 @@ class CenaCfg(
      * sol/lua já declaram em `yBase`. Ver EffectEngine.desenharAurora.
      */
     val aurora: Boolean = false,
+    val artesComAcumulo: Set<String> = emptySet(),
     val areaVagalumes: AreaVagalumes = AreaVagalumes(0.05f, 0.66f, 0.95f, 0.92f),
     val artesVagalumes: Set<String> = emptySet(),
     val variantes: Map<String, VarFundo> = emptyMap(),
 ) {
+    fun temAcumuloNa(arte: String): Boolean = temAcumulo && arte in artesComAcumulo
+
     /** Pasta do fundo/frente para a ARTE escolhida (variante ou base=pixel). */
     /**
      * Pasta da ARTE ativa. Layout: `cenas/<cena>/` guarda o que é COMPARTILHADO
@@ -162,6 +165,7 @@ object Cenas {
             sol = Astro(2f, 320f, 60f),
             lua = Astro(1.5f, 320f, 45f, fadeY = 215f),
             temAcumulo = true, luzesCabana = true, chamine = true, vagalumes = true,
+            artesComAcumulo = setOf("pixel"),
             taxaParcial = 1f, taxaCompleto = 1f,
             variantes = mapOf(
                 "pixel" to VarFundo("cenas/cabana/pixel/", 18),

@@ -40,6 +40,11 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.layout.positionInWindow
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -63,6 +68,7 @@ import com.terra.wallpaper.service.AtmosferaWallpaperService
 import androidx.compose.material3.TextButton
 import com.terra.wallpaper.ui.components.ConfirmarWallpaperDialog
 import com.terra.wallpaper.ui.components.ReportarProblemaDialog
+import com.terra.wallpaper.ui.components.rememberAncoraRolagem
 import com.terra.wallpaper.ui.components.EngineLivePreview
 import com.terra.wallpaper.ui.components.SceneThumbnail
 import com.terra.wallpaper.ui.components.ScenePreview
@@ -112,6 +118,8 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
     val preco = precos[produto]
     val baixando = download.id == "$sceneId/$arteExibida" && download.progresso != null
     val isActive = isUnlocked && isActiveScene && currentArt == arteExibida
+    val ancora = rememberAncoraRolagem(sceneId, Catalogo.familia(sceneId))
+    val densidade = LocalDensity.current
     var mostrarConfirmacao by remember { mutableStateOf(false) }
     var mostrarReporte by remember { mutableStateOf(false) }
     var confirmarTeste by remember(sceneId, arteExibida) { mutableStateOf(false) }
@@ -182,7 +190,7 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .verticalScroll(rememberScrollState()),
+            .verticalScroll(ancora.rolagem),
     ) {
         // ── Prévia grande no topo + voltar ───────────────────────────────
         // SceneThumbnail é o fallback estático (mostra na hora, ou "Em breve"
@@ -221,7 +229,9 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
         }
 
         Column(
-            modifier = Modifier.padding(Spacing.xl),
+            modifier = Modifier.padding(Spacing.xl)
+                .heightIn(min = with(densidade) { ancora.alturaMinima.toDp() })
+                .onSizeChanged { ancora.alturaConteudo = it.height },
             verticalArrangement = Arrangement.spacedBy(Spacing.xl),
         ) {
             // ── Nome + ação principal ao lado ───────────────────────────
@@ -306,10 +316,15 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
             mensagemCompra?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
 
             val ambientes = Catalogo.ambientes(sceneId)
-            if (ambientes.size > 1) SecaoDetalhe(titulo = "Ambiente") {
+            if (ambientes.size > 1) SecaoDetalhe(titulo = "Ambiente", modifier = Modifier.onGloballyPositioned {
+                ancora.posicao = sceneId to it.positionInWindow().y
+            }) {
                 Row(horizontalArrangement = Arrangement.spacedBy(Spacing.sm)) {
                     ambientes.forEach { ambiente ->
-                        OutlinedButton(onClick = { onAbrirCenario(ambiente.id) }, enabled = ambiente.id != sceneId) {
+                        OutlinedButton(onClick = {
+                            ancora.guardar()
+                            onAbrirCenario(ambiente.id)
+                        }, enabled = ambiente.id != sceneId) {
                             Text(Catalogo.nomeAmbiente(ambiente.id))
                         }
                     }
@@ -440,8 +455,8 @@ private fun PilulaAcao(
 }
 
 @Composable
-private fun SecaoDetalhe(titulo: String, content: @Composable () -> Unit) {
-    Column(verticalArrangement = Arrangement.spacedBy(Spacing.md)) {
+private fun SecaoDetalhe(titulo: String, modifier: Modifier = Modifier, content: @Composable () -> Unit) {
+    Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(Spacing.md)) {
         Text(titulo, style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onBackground)
         content()
     }

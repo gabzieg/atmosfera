@@ -56,7 +56,7 @@ class AjustesTerraTest {
         DemonstracaoPremium.aplicar(premium)
         assertEquals(22f, premium.hora)
         assertEquals(32f, premium.vento)
-        assertEquals(0.25f, premium.luaFase)
+        assertEquals(0.12f, premium.luaFase)
         assertEquals(0f, gratis.vento)
         assertEquals(0.5f, gratis.luaFase)
         assertFalse(gratis.premium)

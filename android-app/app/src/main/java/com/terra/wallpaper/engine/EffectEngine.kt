@@ -142,6 +142,10 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private val src = Rect()
     private val dst = RectF()
     private val path = Path()
+    private val recorteChuva = Path()
+    private val recorteChuvaTela = Path()
+    private val matrizRecorteChuva = Matrix()
+    private var recorteTf: Tf? = null
     private val rnd = Random.Default
     // Serializa carregar/draw/liberar: sem isso, recarregar (thread de fundo)
     // recicla um bitmap que o draw (thread de UI) ainda está usando → crash.
@@ -231,6 +235,10 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             marcaArte !== DadosMarcacao.VAZIO -> marcaArte
             else -> DadosMarcacao.ler(assets, cenaCfg.prefixo)
         }
+        marca = AjustesLuzesArte.aplicar(assets, cenaId, arte, marca)
+        recorteChuva.reset()
+        marca.chuva.forEach { recorteChuva.addRect(it.x0, it.y, it.x1 + 1f, it.y + 1f, Path.Direction.CW) }
+        recorteTf = null
         // IMPACTO DENTRO DA CHUVA. Cena de INTERIOR (faixas `chuva`) só tem
         // pingo sob a claraboia/vidro, mas o RESPINGO nascia da zona amarela
         // inteira — no apê fino ela é derivada e cobre a sala toda: respingo no
@@ -1054,7 +1062,24 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         c.drawBitmap(bmp, 0f, 0f, null)
     }
 
+    /** Clip da camada inteira: também retém as pontas dos sprites grandes/rotacionados. */
+    private fun iniciarRecortePrecipitacao(c: Canvas, tf: Tf): Int {
+        val save = c.save()
+        if (!recorteChuva.isEmpty) {
+            val anterior = recorteTf
+            if (anterior == null || anterior.s != tf.s || anterior.ox != tf.ox || anterior.oy != tf.oy) {
+                matrizRecorteChuva.setScale(tf.s, tf.s)
+                matrizRecorteChuva.postTranslate(tf.ox, tf.oy)
+                recorteChuva.transform(matrizRecorteChuva, recorteChuvaTela)
+                recorteTf = tf
+            }
+            c.clipPath(recorteChuvaTela)
+        }
+        return save
+    }
+
     private fun desenharPingos(c: Canvas, tf: Tf) {
+        val save = iniciarRecortePrecipitacao(c, tf)
         val sp = Atlas.get("pingo"); val sc = tf.s * estado.scaleMult
         val dw = sp.w * sc * cenaCfg.escChuva; val dh = sp.h * sc * cenaCfg.escChuva
         pSprite.xfermode = null; setA(pSprite, 1f)
@@ -1063,6 +1088,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             if (interior && !chuvaAqui((d.x - tf.ox) / tf.s, (d.y - tf.oy) / tf.s)) continue
             blit(c, sp, d.x - dw / 2, d.y - dh / 2, dw, dh, pSprite)
         }
+        c.restoreToCount(save)
     }
     private fun updateImpactSpawners(dt: Float) {
         roofAcc += estado.roofRate * cenaCfg.taxaParcial * dt
@@ -1141,16 +1167,20 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         }
     }
     private fun desenharFlocos(c: Canvas, tf: Tf) {
+        val save = iniciarRecortePrecipitacao(c, tf)
         pSprite.xfermode = null; setA(pSprite, 1f)
         for (f in flakes) {
             val sp = Atlas[f.sp]
             val x = f.baseX + sin(f.phase) * f.swayAmp
+            // A neve do lado de fora respeita os mesmos vidros/claraboias da chuva.
+            if (marca.chuva.isNotEmpty() && !chuvaAqui((x - tf.ox) / tf.s, (f.y - tf.oy) / tf.s)) continue
             val dw = sp.w * tf.s * f.esc; val dh = sp.h * tf.s * f.esc
             if (f.esc > 2f) {
                 c.save(); c.translate(x, f.y); c.rotate(Math.toDegrees(f.giro.toDouble()).toFloat())
                 blit(c, sp, -dw / 2, -dh / 2, dw, dh, pSprite); c.restore()
             } else blit(c, sp, x - dw / 2, f.y - dh / 2, dw, dh, pSprite)
         }
+        c.restoreToCount(save)
     }
     // ── Névoa: bancos translúcidos derivando devagar, densos perto do chão ──
     private fun initNevoa() {
@@ -1196,7 +1226,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private fun nivelNeve(): Float = ((estado.dropCount - 60) / 120f).coerceIn(0f, 1f)
 
     private fun desenharAcumulo(c: Canvas, tf: Tf) {
-        if (!cenaCfg.temAcumulo) return          // acúmulo é overlay próprio da cabana
+        if (!cenaCfg.temAcumuloNa(arteId)) return          // acúmulo é overlay próprio da cabana
         if (snowAccum <= 0.01f) return
         pSmooth.xfermode = null
         setA(pSmooth, snowAccum * 0.9f)          // acúmulo leve (sempre)
@@ -1209,7 +1239,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     // Estalactites de gelo crescendo do beiral com a neve acumulada.
     // Só na neve 2+ (nivelNeve ≥ .4): médias na 2, longas na 3.
     private fun desenharEstalactites(c: Canvas, tf: Tf) {
-        if (!cenaCfg.temAcumulo) return          // beiral da cabana
+        if (!cenaCfg.temAcumuloNa(arteId)) return          // beiral da cabana
         if (snowAccum <= 0.02f) return
         val nv = nivelNeve()
         if (nv < 0.4f) return
@@ -1815,7 +1845,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
      */
     private fun desenharFeixe(c: Canvas, tf: Tf, escuro: Float, ts: Long) {
         val f = cenaCfg.feixe ?: return
-        if (escuro < 0.15f || !estado.premium) return
+        if (escuro < 0.15f) return
         val w = maxOf(1, c.width / 3); val h = maxOf(1, c.height / 3)
         var bm = feixeBmp
         if (bm == null || bm.width != w || bm.height != h) {
