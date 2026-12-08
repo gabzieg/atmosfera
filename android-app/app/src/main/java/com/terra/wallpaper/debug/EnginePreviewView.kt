@@ -7,77 +7,73 @@ import android.os.Looper
 import android.os.SystemClock
 import android.util.AttributeSet
 import android.view.View
-import com.terra.wallpaper.engine.ArteFundo
-import com.terra.wallpaper.engine.Cena
+import com.terra.wallpaper.BuildConfig
 import com.terra.wallpaper.engine.EffectEngine
-import com.terra.wallpaper.engine.EstiloEfeito
 import com.terra.wallpaper.engine.SceneState
+import java.util.concurrent.Executors
 
-/**
- * Prévia ao vivo do motor dentro do app (só usada no painel de debug).
- * Roda seu próprio [EffectEngine] a ~30fps e reflete o [DebugOverride]
- * atual, para iterar rápido sem precisar voltar à tela inicial.
- */
-class EnginePreviewView @JvmOverloads constructor(
-    context: Context, attrs: AttributeSet? = null,
-) : View(context, attrs) {
-
+/** Prévia independente da seleção do wallpaper, com carga serial e alvo explícito. */
+class EnginePreviewView @JvmOverloads constructor(context: Context, attrs: AttributeSet? = null) : View(context, attrs) {
     private val estado = SceneState()
     private val motor = EffectEngine(estado)
     private val handler = Handler(Looper.getMainLooper())
+    private val cargas = Executors.newSingleThreadExecutor()
+    @Volatile private var alvo: AlvoPrevia? = null
+    @Volatile private var carregado: AlvoPrevia? = null
+    @Volatile private var encerrado = false
     private var rodando = false
+    var onEstado: ((String?) -> Unit)? = null
+    var cenaInteira: Boolean = true
+        set(value) { field = value; motor.mostrarCenaInteira = value; invalidate() }
 
     private val tick = object : Runnable {
-        override fun run() {
-            invalidate()
-            if (rodando) handler.postDelayed(this, 33L)
+        override fun run() { invalidate(); if (rodando) handler.postDelayed(this, 33L) }
+    }
+
+    fun mostrar(novo: AlvoPrevia, forcar: Boolean = false) {
+        if (!BuildConfig.DEBUG || encerrado || (!forcar && alvo == novo)) return
+        alvo = novo
+        carregado = null
+        onEstado?.invoke(if (SelecaoPrevia.instalada(context, novo)) "Carregando ${novo.cena}/${novo.arte}…"
+            else "Arte ainda não baixada. Use Baixar arte e visualizar.")
+        invalidate()
+        cargas.execute {
+            if (encerrado || alvo != novo) return@execute
+            if (!SelecaoPrevia.instalada(context, novo)) { motor.liberar(); return@execute }
+            val ok = runCatching { motor.carregar(context, novo.cena, novo.arte, novo.estilo) }.isSuccess
+            post {
+                if (!encerrado && alvo == novo) {
+                    carregado = if (ok) novo else null
+                    recarregar()
+                    onEstado?.invoke(if (ok) null else "Não foi possível carregar a arte. Confira o download e tente novamente.")
+                }
+            }
         }
     }
 
-    init {
-        Thread {
-            try {
-                motor.carregar(context, Cena.atual(context), ArteFundo.atual(context), EstiloEfeito.atual(context))
-                post { recarregar() }
-            } catch (_: Throwable) { /* preview falhou: não derruba o app */ }
-        }.start()
-    }
-
-    /** Reaplica o override ao estado do motor (chamar quando um slider muda). */
     fun recarregar() {
+        if (!BuildConfig.DEBUG || encerrado) return
         DebugOverride.aplicar(context, estado)
+        motor.mostrarCenaInteira = cenaInteira
         if (motor.pronto) motor.aoMudarClima()
+        invalidate()
     }
 
-    /** Recarrega o cenário/arte/estilo escolhidos (para o tick durante a troca). */
-    fun trocarCenaEstilo() {
+    fun liberar() {
+        if (encerrado) return
+        encerrado = true
         rodando = false
         handler.removeCallbacks(tick)
-        Thread {
-            try {
-                motor.carregar(context, Cena.atual(context), ArteFundo.atual(context), EstiloEfeito.atual(context))
-            } catch (_: Throwable) { /* não derruba o app */ }
-            post {
-                recarregar()
-                if (isAttachedToWindow) { rodando = true; handler.post(tick) }
-            }
-        }.start()
+        cargas.execute { motor.liberar() }
+        cargas.shutdown()
     }
 
-    override fun onAttachedToWindow() {
-        super.onAttachedToWindow()
-        rodando = true
-        handler.post(tick)
-    }
-
-    override fun onDetachedFromWindow() {
-        rodando = false
-        handler.removeCallbacks(tick)
-        super.onDetachedFromWindow()
-    }
-
+    fun iniciar() { if (!encerrado) { rodando = true; handler.removeCallbacks(tick); handler.post(tick) } }
+    fun parar() { rodando = false; handler.removeCallbacks(tick) }
+    override fun onAttachedToWindow() { super.onAttachedToWindow(); iniciar() }
+    override fun onDetachedFromWindow() { parar(); super.onDetachedFromWindow() }
     override fun onDraw(canvas: Canvas) {
-        if (!motor.pronto) return
+        if (encerrado || carregado != alvo || !motor.pronto) return
         estado.hora = DebugOverride.horaEfetiva(context, SceneState.horaAtual())
         motor.draw(canvas, width.toFloat(), height.toFloat(), SystemClock.uptimeMillis())
     }

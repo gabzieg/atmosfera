@@ -10,6 +10,19 @@ import android.widget.ArrayAdapter
 import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.ScrollView
+import android.widget.FrameLayout
+import android.view.Gravity
+import android.content.Intent
+import android.content.res.Configuration
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.cancelAndJoin
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import com.terra.wallpaper.ui.estiloNome
 import android.widget.SeekBar
 import android.widget.Spinner
 import android.widget.Switch
@@ -22,10 +35,7 @@ import androidx.lifecycle.lifecycleScope
 import com.terra.wallpaper.BuildConfig
 import com.terra.wallpaper.billing.Plano
 import com.terra.wallpaper.engine.Acervo
-import com.terra.wallpaper.engine.ArteFundo
 import com.terra.wallpaper.engine.Catalogo
-import com.terra.wallpaper.engine.Cena
-import com.terra.wallpaper.engine.EstiloEfeito
 import com.terra.wallpaper.engine.Estilos
 import com.terra.wallpaper.weather.WeatherCondition
 import kotlinx.coroutines.launch
@@ -38,6 +48,13 @@ import kotlinx.coroutines.launch
 class DebugActivity : AppCompatActivity() {
 
     private lateinit var preview: EnginePreviewView
+    private lateinit var artesSpinner: Spinner
+    private lateinit var estilosSpinner: Spinner
+    private lateinit var estadoAcervo: TextView
+    private lateinit var baixarButton: Button
+    private lateinit var cancelarButton: Button
+    private var downloadJob: Job? = null
+    private val acervoMutex = Mutex()
 
     private val condicoes = listOf(
         "☀️ Ensolarado" to WeatherCondition.SUNNY,
@@ -58,13 +75,23 @@ class DebugActivity : AppCompatActivity() {
         if (!BuildConfig.DEBUG) { finish(); return } // defesa extra além do exported=false
         title = "Terra — Teste"
 
+        val horizontal = resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
         val raiz = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
+            orientation = if (horizontal) LinearLayout.HORIZONTAL else LinearLayout.VERTICAL
             setBackgroundColor(Color.parseColor("#0E1116"))
         }
 
-        preview = EnginePreviewView(this)
-        raiz.addView(preview, LinearLayout.LayoutParams(MATCH_PARENT, 0, 3f))
+        preview = EnginePreviewView(this).apply { setBackgroundColor(Color.BLACK) }
+        val quadro = FrameLayout(this)
+        val aviso = TextView(this).apply {
+            setTextColor(Color.WHITE); textSize = 16f; gravity = Gravity.CENTER
+            setPadding(dp(16), dp(16), dp(16), dp(16))
+        }
+        quadro.addView(preview, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
+        quadro.addView(aviso, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
+        preview.onEstado = { texto -> aviso.text = texto.orEmpty(); aviso.visibility = if (texto == null) View.GONE else View.VISIBLE }
+        raiz.addView(quadro, if (horizontal) LinearLayout.LayoutParams(0, MATCH_PARENT, 3f)
+            else LinearLayout.LayoutParams(MATCH_PARENT, 0, 3f))
 
         val scroll = ScrollView(this)
         val col = LinearLayout(this).apply {
@@ -72,7 +99,8 @@ class DebugActivity : AppCompatActivity() {
             setPadding(dp(16), dp(12), dp(16), dp(24))
         }
         scroll.addView(col)
-        raiz.addView(scroll, LinearLayout.LayoutParams(MATCH_PARENT, 0, 2f))
+        raiz.addView(scroll, if (horizontal) LinearLayout.LayoutParams(0, MATCH_PARENT, 2f)
+            else LinearLayout.LayoutParams(MATCH_PARENT, 0, 2f))
         setContentView(raiz)
 
         // Com targetSdk 35+ o edge-to-edge é imposto pelo sistema: sem tratar os
@@ -86,72 +114,62 @@ class DebugActivity : AppCompatActivity() {
         }
 
         montarControles(col)
+        atualizarPrevia()
+    }
+
+    override fun onResume() { super.onResume(); if (::preview.isInitialized) preview.iniciar() }
+    override fun onPause() { if (::preview.isInitialized) preview.parar(); super.onPause() }
+
+    override fun onDestroy() {
+        if (::preview.isInitialized) preview.liberar()
+        super.onDestroy()
+    }
+
+    private fun atualizarPrevia(forcar: Boolean = false) {
+        val alvo = SelecaoPrevia.atual(this)
+        preview.mostrar(if (Plano.isPremium(this)) alvo else alvo.copy(estilo = "pixel"), forcar)
+        preview.recarregar()
+    }
+
+    private fun alterarAlvo(novo: AlvoPrevia) {
+        val antigo = SelecaoPrevia.atual(this)
+        if (!SelecaoPrevia.definir(this, novo)) return
+        if (antigo.cena != novo.cena || antigo.arte != novo.arte) downloadJob?.cancel()
+        atualizarSeletores()
+        atualizarPrevia()
+        atualizarAcervo()
+    }
+
+    private fun atualizarSeletores() {
+        val alvo = SelecaoPrevia.atual(this)
+        configurarDropdown(artesSpinner, Catalogo.por(alvo.cena)!!.artes.map { it to "${estiloNome(it)} [$it]" }, alvo.arte) {
+            alterarAlvo(SelecaoPrevia.atual(this).copy(arte = it))
+        }
+        configurarDropdown(estilosSpinner, Estilos.ids.map { it to estiloNome(it) },
+            if (Plano.isPremium(this)) alvo.estilo else "pixel") {
+            alterarAlvo(SelecaoPrevia.atual(this).copy(estilo = it))
+        }
+        estilosSpinner.isEnabled = Plano.isPremium(this)
     }
 
     private fun montarControles(col: LinearLayout) {
-        // ── Seletores de CENÁRIO / ARTE DO FUNDO / ESTILO DOS EFEITOS ──
-        // (gravam a preferência lida pelo wallpaper de verdade + recarregam a prévia)
-        val cenarios = Catalogo.cenarios.map { it.id to it.nome }
-        col.addView(rotulo("Cenário (wallpaper)"))
-        col.addView(dropdown(cenarios, Cena.atual(this)) { id ->
-            Cena.definir(this, id); preview.trocarCenaEstilo()
-        })
-        // "pixel" = arte BASE da cena (na cabana é pixel art, no tanque é o
-        // diorama clay). As demais só existem em algumas cenas — escolher uma
-        // que a cena não tem cai no fundo base (fundoPrefixo faz o fallback).
-        val artes = listOf(
-            "pixel" to "🟦 Arte base",
-            "aqua" to "🎨 Aquarela",
-            "clay" to "🧱 Clay",
-            "doodle" to "✏️ Doodle",
-            "needle" to "🧶 Needle Felting",
-            "pixelart" to "🟦 Pixel Art",
-            "pixel2" to "🟦 Pixel Art 2",
-            "doodleinf" to "🖍️ Doodle Infantil",
-            "point" to "🖌️ Pontilhismo",
-            "point2" to "🖌️ Pontilhismo 2",
-            "vangogh" to "🌌 Van Gogh",
-            "doodle2" to "✏️ Doodle 2", "papel" to "📰 Papier-mâché",
-            "noite" to "🌙 Pixel Noite", "chibi" to "🎎 Anime Chibi",
-            "kodomo" to "🎈 Anime Kodomo", "seinen" to "🗡️ Anime Seinen",
-            "impress" to "🖼️ Impressionismo", "cozy" to "🛋️ Cozy Fantasy",
-            "lowpoly" to "🔷 Low Poly", "vivid" to "🌈 Vivid",
-            "cartoon" to "💫 Cartoon", "cutout" to "✂️ Paper Cutout",
-            "cera" to "🕯️ Cera", "sfumato" to "🌫️ Sfumato", "iso" to "📐 Isométrico",
-            "rupestre" to "🪨 Rupestre", "xilo" to "🪵 Xilogravura", "clay2" to "🧱 Clay 2",
-            "giz" to "🖍️ Giz", "clau" to "🎨 Clau", "impamer" to "🖼️ Imp. Americano", "simpsons" to "📺 Suburbano",
-            "dark" to "🌑 Dark", "puppet" to "🎭 Puppet", "anime" to "🎌 Anime",
-            "ukiyoe" to "🎴 Ukiyo-e",
-        )
-        col.addView(rotulo("↳ Arte do cenário"))
-        col.addView(dropdown(artes, ArteFundo.atual(this)) { id ->
-            ArteFundo.definir(this, id); preview.trocarCenaEstilo()
-        })
-        val estilos = listOf(
-            "aqua" to "🎨 Aquarela",
-            "bizantino" to "🏛️ Bizantino",
-            "clay" to "🧱 Clay",
-            "low_poly" to "🔷 Low Poly",
-            "feltro" to "🧶 Feltro",
-            "papel_mache" to "📰 Papel-maché", "papel_mache_2" to "📰 Papel-maché 2",
-            "papel_recortado" to "✂️ Papel Recortado", "papel_recortado_2" to "✂️ Papel Recortado 2",
-            "papel_recortado_3" to "✂️ Papel Recortado 3",
-            "pixel" to "🟦 Pixel Art", "pixel_art_2" to "🟩 Pixel Art 2",
-            "pontilhismo" to "🖌️ Pontilhismo",
-            "pontilhismo_2" to "🖌️ Pontilhismo 2", "pontilhismo_3" to "🖌️ Pontilhismo 3",
-            "fantasia" to "⚔️ Fantasia",
-            "rupestre" to "🪨 Rupestre", "rupestre_2" to "🪨 Rupestre 2",
-            "rupestre_3" to "🪨 Rupestre 3", "rupestre_4" to "🪨 Rupestre 4",
-            "minimalista" to "✏️ Minimalista",
-            "talhe_doce" to "🪵 Talhe Doce", "talhe_doce_rico" to "🪵 Talhe Doce Rico",
-            "ukiyoe" to "🎴 Ukiyo-e",
-            "doodle_infantil" to "🧸 Doodle Infantil", "doodle_rabisco" to "🖋️ Doodle Rabisco",
-            "van_gogh" to "🌌 Van Gogh"
-        ).filter { it.first in Estilos.ids }
-        col.addView(rotulo("Estilo dos efeitos"))
-        col.addView(dropdown(estilos, EstiloEfeito.atual(this)) { id ->
-            EstiloEfeito.definir(this, id); preview.trocarCenaEstilo()
-        })
+        val alvo = SelecaoPrevia.atual(this)
+        col.addView(rotulo("Prévia simulada · ${BuildConfig.VERSION_NAME}"))
+        col.addView(rotulo("A seleção abaixo não altera o wallpaper. Artes remotas precisam ser baixadas uma vez."))
+        col.addView(rotulo("Cenário"))
+        col.addView(dropdown(Catalogo.cenarios.map { it.id to it.nome }, alvo.cena) { id ->
+            val atual = SelecaoPrevia.atual(this)
+            val cena = Catalogo.por(id) ?: return@dropdown
+            alterarAlvo(atual.copy(cena = id, arte = atual.arte.takeIf { it in cena.artes } ?: cena.artes.first()))
+        }.apply { tag = "laboratorio_cena" })
+        col.addView(rotulo("Arte deste cenário"))
+        artesSpinner = Spinner(this).apply { tag = "laboratorio_arte" }
+        col.addView(artesSpinner)
+        col.addView(rotulo("Estilo dos efeitos (Free usa Pixel)"))
+        estilosSpinner = Spinner(this).apply { tag = "laboratorio_estilo" }
+        col.addView(estilosSpinner)
+        atualizarSeletores()
+        col.addView(switch("Encaixar cena inteira (desligue para conferir o recorte)", true) { on -> preview.cenaInteira = on })
         col.addView(rotulo("——"))
 
         // Condição
@@ -191,17 +209,30 @@ class DebugActivity : AppCompatActivity() {
         // Hora (com switch "usar hora real")
         val horaAtual = DebugOverride.hora(this)
         val horaSlider = sliderFloat(
-            "Hora do dia", 0f, 24f, if (horaAtual < 0f) 12f else horaAtual,
+            "Hora do dia", 0f, 23.99f, if (horaAtual < 0f) 12f else horaAtual,
             persist = { DebugOverride.setHora(this, it) },
             fmt = { h -> val hh = h.toInt(); val mm = ((h - hh) * 60).toInt(); String.format("%02d:%02d", hh, mm) }
         )
         horaSlider.isEnabled = horaAtual >= 0f
         col.addView(switch("Usar hora real (relógio)", horaAtual < 0f) { on ->
             DebugOverride.setHora(this, if (on) -1f else 12f)
+            if (!on) ajustarSlider(horaSlider, 12f, 0f, 23.99f)
             horaSlider.isEnabled = !on
             preview.recarregar()
         })
         col.addView(horaSlider)
+
+        val faseAtual = DebugOverride.luaFase(this)
+        val faseSlider = sliderFloat("Fase da Lua", 0f, 1f, if (faseAtual < 0f) 0.5f else faseAtual,
+            persist = { DebugOverride.setLuaFase(this, it) }, fmt = { "%.2f (0/1=nova, 0.5=cheia)".format(it) })
+        faseSlider.isEnabled = faseAtual >= 0f
+        col.addView(switch("Usar fase real da Lua", faseAtual < 0f) { real ->
+            DebugOverride.setLuaFase(this, if (real) -1f else 0.12f)
+            if (!real) ajustarSlider(faseSlider, 0.12f, 0f, 1f)
+            faseSlider.isEnabled = !real
+            preview.recarregar()
+        })
+        col.addView(faseSlider)
 
         // Névoa (com switch manual)
         val nevoaAtual = DebugOverride.nevoa(this)
@@ -212,6 +243,7 @@ class DebugActivity : AppCompatActivity() {
         nevoaSlider.isEnabled = nevoaAtual >= 0f
         col.addView(switch("Névoa manual (senão segue a condição)", nevoaAtual >= 0f) { on ->
             DebugOverride.setNevoa(this, if (on) 0.6f else -1f)
+            if (on) ajustarSlider(nevoaSlider, 0.6f, 0f, 1f)
             nevoaSlider.isEnabled = on
             preview.recarregar()
         })
@@ -219,7 +251,7 @@ class DebugActivity : AppCompatActivity() {
 
         // Premium
         col.addView(switch("Simular Premium (efeitos)", DebugOverride.premiumTeste(this)) { on ->
-            DebugOverride.setPremiumTeste(this, on); preview.recarregar()
+            DebugOverride.setPremiumTeste(this, on); atualizarSeletores(); atualizarPrevia(forcar = true)
         })
 
         // Simula o acesso Premium às artes no emulador, onde não há Play Store.
@@ -259,91 +291,114 @@ class DebugActivity : AppCompatActivity() {
         secaoAcervo(col)
 
         col.addView(Button(this).apply {
+            text = "Abrir aplicativo completo"
+            setOnClickListener { startActivity(Intent(this@DebugActivity, com.terra.wallpaper.ui.MainActivity::class.java)) }
+        })
+        col.addView(Button(this).apply {
             text = "Fechar"
             setOnClickListener { finish() }
             layoutParams = LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { topMargin = dp(16) }
         })
     }
 
-    /**
-     * ACERVO — baixar a arte da cena escolhida de um servidor, em vez de tirar
-     * dos assets. É a única forma de exercitar o download antes de a Loja ter
-     * botão pra isso (ver docs/dev/ENTREGA-DE-ARTE.md). No emulador, o servidor
-     * do tester responde em `http://10.0.2.2:8123/dist/`.
-     */
+    private fun atualizarAcervo() {
+        if (!::estadoAcervo.isInitialized) return
+        val alvo = SelecaoPrevia.atual(this)
+        val instalada = SelecaoPrevia.instalada(this, alvo)
+        val bytes = if (instalada) 0L else Acervo.bytesParaBaixar(this, alvo.cena, alvo.arte)
+        estadoAcervo.text = "${alvo.cena}/${alvo.arte}: " + if (instalada) "pronta para visualizar" else
+            "download necessário (%.1f MB)".format(bytes / 1e6)
+        baixarButton.isEnabled = downloadJob?.isActive != true && (instalada || Acervo.base(this).isNotEmpty())
+        cancelarButton.isEnabled = downloadJob?.isActive == true
+    }
+
     private fun secaoAcervo(col: LinearLayout) {
-        col.addView(rotulo("—— Acervo (download da arte) ——"))
-        val estado = TextView(this).apply {
-            setTextColor(Color.parseColor("#8A94A6")); textSize = 12f
-        }
-        fun atualizar() {
-            val cena = Cena.atual(this); val arte = ArteFundo.atual(this)
-            estado.text = buildString {
-                append(if (Acervo.temArte(this@DebugActivity, cena, arte))
-                    "$cena/$arte: baixado" else "$cena/$arte: usando o asset embutido")
-                append("  ·  disco ")
-                append("%.1f MB".format(Acervo.bytesEmDisco(this@DebugActivity) / 1e6))
-                val b = Acervo.base(this@DebugActivity)
-                append("\nservidor: ").append(if (b.isEmpty()) "(nenhum)" else b)
-            }
-        }
+        col.addView(rotulo("—— Download da arte selecionada ——"))
+        estadoAcervo = TextView(this).apply { setTextColor(Color.WHITE); textSize = 13f }
         val campo = android.widget.EditText(this).apply {
-            hint = "http://10.0.2.2:8123/dist/"
-            setText(Acervo.base(this@DebugActivity))
+            hint = "Servidor HTTPS do acervo"; setText(Acervo.base(this@DebugActivity))
             setTextColor(Color.WHITE); textSize = 13f
         }
         col.addView(campo)
         col.addView(Button(this).apply {
             text = "Salvar servidor"
-            setOnClickListener {
-                Acervo.definirBase(this@DebugActivity, campo.text.toString().trim())
-                atualizar()
-            }
+            setOnClickListener { Acervo.definirBase(this@DebugActivity, campo.text.toString().trim()); atualizarAcervo() }
         })
-        col.addView(Button(this).apply {
-            text = "Baixar arte desta cena"
+        baixarButton = Button(this).apply {
+            text = "Baixar arte e visualizar"
             setOnClickListener {
-                val cena = Cena.atual(this@DebugActivity)
-                val arte = ArteFundo.atual(this@DebugActivity)
-                estado.text = "baixando $cena/$arte…"
-                lifecycleScope.launch {
-                    Acervo.baixarArte(this@DebugActivity, cena, arte).collect { p ->
-                        when (p) {
-                            is Acervo.Progresso.Baixando ->
-                                estado.text = "baixando $cena/$arte… %.0f%%".format(p.fracao * 100)
-                            is Acervo.Progresso.Erro -> estado.text = "erro: ${p.motivo}"
-                            Acervo.Progresso.Ok -> { atualizar(); preview.trocarCenaEstilo() }
+                val alvo = SelecaoPrevia.atual(this@DebugActivity)
+                if (SelecaoPrevia.instalada(this@DebugActivity, alvo)) { atualizarPrevia(forcar = true); return@setOnClickListener }
+                if (downloadJob?.isActive == true) return@setOnClickListener
+                val anterior = downloadJob
+                val tarefa = lifecycleScope.launch(start = CoroutineStart.LAZY) {
+                    val estaTarefa = currentCoroutineContext()[Job]
+                    try {
+                        anterior?.cancelAndJoin()
+                        acervoMutex.withLock { Acervo.baixarArte(this@DebugActivity, alvo.cena, alvo.arte).collect { estado ->
+                            if (SelecaoPrevia.atual(this@DebugActivity).let { it.cena != alvo.cena || it.arte != alvo.arte }) return@collect
+                            when (estado) {
+                                is Acervo.Progresso.Baixando -> estadoAcervo.text = "Baixando ${alvo.cena}/${alvo.arte}: %.0f%%".format(estado.fracao * 100)
+                                is Acervo.Progresso.Erro -> estadoAcervo.text = "Download não concluído: ${estado.motivo}"
+                                Acervo.Progresso.Ok -> { atualizarAcervo(); atualizarPrevia(forcar = true) }
+                            }
+                        } }
+                    } finally {
+                        if (downloadJob === estaTarefa) {
+                            downloadJob = null
+                            baixarButton.isEnabled = true
+                            cancelarButton.isEnabled = false
                         }
                     }
                 }
+                downloadJob = tarefa
+                baixarButton.isEnabled = false; cancelarButton.isEnabled = true
+                tarefa.start()
             }
-        })
+        }
+        col.addView(baixarButton)
+        cancelarButton = Button(this).apply {
+            text = "Cancelar download"; isEnabled = false
+            setOnClickListener { downloadJob?.cancel(); estadoAcervo.text = "Download cancelado. A seleção foi preservada." }
+        }
+        col.addView(cancelarButton)
         col.addView(Button(this).apply {
-            text = "Apagar o que foi baixado desta cena"
+            text = "Remover downloads deste cenário"
             setOnClickListener {
-                Acervo.apagarCena(this@DebugActivity, Cena.atual(this@DebugActivity))
-                atualizar(); preview.recarregar()
+                val alvo = SelecaoPrevia.atual(this@DebugActivity)
+                lifecycleScope.launch {
+                    downloadJob?.cancelAndJoin()
+                    acervoMutex.withLock { withContext(Dispatchers.IO) { Acervo.apagarCena(this@DebugActivity, alvo.cena) } }
+                    atualizarAcervo(); atualizarPrevia(forcar = true)
+                }
             }
         })
-        col.addView(estado)
-        atualizar()
+        col.addView(estadoAcervo)
+        atualizarAcervo()
     }
 
     // ── Helpers de UI ────────────────────────────────────────────────
-    /** Spinner de (id, rótulo); [onSel] só dispara em troca real do usuário. */
-    private fun dropdown(itens: List<Pair<String, String>>, atual: String, onSel: (String) -> Unit): Spinner {
-        val sp = Spinner(this)
+    private fun ajustarSlider(view: View, valor: Float, min: Float, max: Float) {
+        val bar = (view as LinearLayout).getChildAt(1) as SeekBar
+        bar.progress = (((valor - min) / (max - min)) * bar.max).toInt().coerceIn(0, bar.max)
+    }
+    /** Callback apenas quando o ID realmente muda, inclusive depois de atualizar a lista. */
+    private fun dropdown(itens: List<Pair<String, String>>, atual: String, onSel: (String) -> Unit): Spinner =
+        Spinner(this).also { configurarDropdown(it, itens, atual, onSel) }
+
+    private fun configurarDropdown(sp: Spinner, itens: List<Pair<String, String>>, atual: String, onSel: (String) -> Unit) {
+        sp.onItemSelectedListener = null
         sp.adapter = ArrayAdapter(this, android.R.layout.simple_spinner_dropdown_item, itens.map { it.second })
-        sp.setSelection(itens.indexOfFirst { it.first == atual }.coerceAtLeast(0))
-        var primeiro = true
+        val indice = itens.indexOfFirst { it.first == atual }.coerceAtLeast(0)
+        var selecionado = itens.getOrNull(indice)?.first
+        sp.setSelection(indice, false)
         sp.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
             override fun onItemSelected(p: AdapterView<*>?, v: View?, pos: Int, id: Long) {
-                if (primeiro) { primeiro = false; return }   // ignora o callback do init
-                onSel(itens[pos].first)
+                val novo = itens.getOrNull(pos)?.first ?: return
+                if (novo != selecionado) { selecionado = novo; onSel(novo) }
             }
             override fun onNothingSelected(p: AdapterView<*>?) {}
         }
-        return sp
     }
 
     private fun rotulo(txt: String) = TextView(this).apply {

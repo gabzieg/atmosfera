@@ -8,6 +8,8 @@ Rafael informou diretamente que o teste adulto/Brasil está em andamento há qua
 
 **Retorno do celular em 03/12:** rótulos e prazo conferidos por Rafael; salto do seletor, mapa poly, lua e Farol tratados nesta rodada. [Registro completo e cobertura de neve](RETORNO-CELULAR-TERRA-2026-12-03.md). Troca involuntária para Esfinge adiada por pedido explícito; chuva segue em observação. Sem aceite global inferido.
 
+**Laboratório em 07/12:** Rafael pediu APK atualizado para BlueStacks e escolheu o catálogo completo offline. [Receita, controles e roteiro](LABORATORIO-BLUESTACKS-2026-12-07.md). A prévia tem seleção independente do wallpaper; instalação e aceite visual pelo dono continuam pendentes no acompanhamento 6.10.
+
 Acompanhamento do feedback **6.10**, sem fila paralela: [resultado dos dez itens, arquivos, verificações e aceites restantes](AJUSTES-TERRA-2026-12-01.md); [proposta concreta de coleções](PROPOSTA-PACOTES-2026-12-01.md), retomada do estudo9.10 somente por este pedido, sem ativação comercial. Correções locais implementadas não significam aceite visual em aparelho ou nova distribuição.
 
 **Próxima ação desta retomada:** executar o roteiro visual do relatório em um aparelho/AVD autorizado com o APK debug desta worktree e registrar os aceites por item. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
