@@ -1,0 +1,1402 @@
+[
+  {
+    "cenario": "aldeiajapao",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de ALDEIAJAPAO (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "aldeiajapao_20260911_pixel13.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "apefino",
+    "artes": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de APEFINO (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "apefino_20260902_pixel10.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "babilonia",
+    "artes": [
+      "clay",
+      "papelmache",
+      "pixel",
+      "pixel2"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de BABILONIA (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "babilonia pixel.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "clay",
+      "papelmache",
+      "pixel",
+      "pixel2"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "baobas",
+    "artes": [
+      "aqua",
+      "papelmache",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de BAOBAS (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "baobas pixel.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "papelmache",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "beco",
+    "artes": [
+      "chibi",
+      "impressionista",
+      "kodomo",
+      "noite",
+      "pixel",
+      "seinen",
+      "ukiyoe"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de BECO (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "beco pixel.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "chibi",
+      "impressionista",
+      "kodomo",
+      "noite",
+      "pixel",
+      "seinen",
+      "ukiyoe"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "biblioteca",
+    "artes": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de BIBLIOTECA (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "biblioteca_20260913_pixel15.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "bruxa",
+    "artes": [
+      "16bits",
+      "16bits2",
+      "clay",
+      "needlefelting",
+      "papelmache",
+      "pixel"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de BRUXA (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "bruxa pixel.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "16bits",
+      "16bits2",
+      "clay",
+      "needlefelting",
+      "papelmache",
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cabana",
+    "artes": [
+      "aqua",
+      "clay",
+      "doodle",
+      "needlefelting",
+      "pixel",
+      "ukiyoe"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Gerado de FUNDO_MARCACAO (diff vs FUNDO original). Pares [x,y,...] no fundo 688x1538.",
+    "marcacoes_arquivadas": [
+      "cabana doodle.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "doodle"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cabana2",
+    "artes": [
+      "pixel",
+      "poly2",
+      "ukiyoe",
+      "ukiyogpt"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de CABANA2 (688x1538) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "Cabana Poly - IBIS 1.psd",
+      "Cabana Poly - IBIS.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cachoeira",
+    "artes": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de CACHOEIRA (1086x1448) — marcação no Paint (Windows), cena_paint4.py.",
+    "marcacoes_arquivadas": [
+      "cachoeira_pixel.paint"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cafeinterno",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de CAFEINTERNO (1086x1448) — marcação .psd de 20/09 (aplica_0920.py).",
+    "marcacoes_arquivadas": [
+      "pixel16.psd",
+      "pixel16_1.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cafeparis",
+    "artes": [
+      "16bits",
+      "clay",
+      "papelmache",
+      "pixel"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de CAFEPARIS (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "camboja",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de CAMBOJA (1086x1448) — marcação .psd de 20/09 (aplica_0920.py).",
+    "marcacoes_arquivadas": [
+      "pixel17.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "castelo",
+    "artes": [
+      "clay",
+      "doodle",
+      "doodle2",
+      "needlefelting",
+      "papelmache",
+      "pixel"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de CASTELO (1086x1448) — marcação .psd/.paint de 21/09, sem pingo (aplica_castelo_0921.py).",
+    "marcacoes_arquivadas": [
+      "castelo_pixel.paint"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "clay",
+      "doodle",
+      "doodle2",
+      "needlefelting",
+      "papelmache",
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "caverna",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de CAVERNA (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "caverna pixel (2).psd",
+      "caverna pixel.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cidadeproibida",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de CIDADEPROIBIDA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cofre",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "origem não comprovada",
+    "origem_zonas": "// Zonas de COFRE (1086x1448) — cena de INTERIOR: a chuva só existe sobre a cúpula.",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "coliseu",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de COLISEU (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cyberpunk",
+    "artes": [
+      "cozy",
+      "impressionista",
+      "pixel",
+      "pixel16"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de CYBERPUNK (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "cyberseco",
+    "artes": [
+      "cozy",
+      "cozynoite",
+      "pixel",
+      "pixel2",
+      "xilogravura"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de CYBERSECO (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "duomo",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de DUOMO (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "duomo_20260902_pixel11.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "elfico",
+    "artes": [
+      "cartoon",
+      "clay",
+      "gizcera",
+      "lowpoly",
+      "pixel",
+      "sfumato",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de ELFICO (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "pixel5.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "cartoon",
+      "clay",
+      "gizcera",
+      "lowpoly",
+      "pixel",
+      "sfumato",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "enseada",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de ENSEADA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "esfinge",
+    "artes": [
+      "gizcera",
+      "needlefelting",
+      "pixel",
+      "ukiyoe",
+      "vangogh",
+      "xilogravura"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de ESFINGE (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "esfinge_20260904_pixel12.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "gizcera",
+      "needlefelting",
+      "pixel",
+      "ukiyoe",
+      "vangogh",
+      "xilogravura"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "estrada",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de ESTRADA (1086x1448) — marcação no Paint (Windows), cena_paint4.py.",
+    "marcacoes_arquivadas": [
+      "PIXEL.paint"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "estufa",
+    "artes": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de ESTUFA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "farol",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas do cenário FAROL (688x1536). Gerado por cena_paint.py (.paint).",
+    "marcacoes_arquivadas": [
+      "item1.png",
+      "item2.png",
+      "item3.png",
+      "item4.png",
+      "item5.png",
+      "item6.png",
+      "item7.png"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "fiordes",
+    "artes": [
+      "clay",
+      "pixel"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de FIORDES (841x1870).",
+    "marcacoes_arquivadas": [
+      "Fiordes GPT.paint",
+      "MARCAÇÕES FIORDES.paint",
+      "frente2.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "clay",
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "forte",
+    "artes": [
+      "clay",
+      "papercutout",
+      "pixel",
+      "puppet",
+      "ukiyoe",
+      "xilogravura"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de FORTE (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "halloween",
+    "artes": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de HALLOWEEN (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "heroi",
+    "artes": [
+      "pixel"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de HEROI (688x1536) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "descanso herói.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "himalaia",
+    "artes": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de HIMALAIA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "jardim",
+    "artes": [
+      "clay",
+      "doodle",
+      "needlefelting",
+      "pixel",
+      "pixel2",
+      "ukiyoe"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de JARDIM (841x1870) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "jardim japones - pixel 1.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "clay",
+      "doodle",
+      "needlefelting",
+      "pixel",
+      "pixel2",
+      "ukiyoe"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "lavanda",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de LAVANDA (1086x1448) — marcação no Paint (Windows), cena_paint4.py.",
+    "marcacoes_arquivadas": [
+      "lavanda_pixel.paint"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "mesquita",
+    "artes": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de MESQUITA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "muralha",
+    "artes": [
+      "clay",
+      "doodle",
+      "doodleinf",
+      "pixel",
+      "pixel2",
+      "point",
+      "point2",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de MURALHA (841x1870) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "muralha pixel2.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "clay",
+      "doodle",
+      "doodleinf",
+      "pixel",
+      "pixel2",
+      "point",
+      "point2",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "mureta",
+    "artes": [
+      "bordado",
+      "ceramica",
+      "ceramica2",
+      "clay",
+      "clay2",
+      "cozy",
+      "fauvismo",
+      "gizcera",
+      "impalemao",
+      "impressionista",
+      "lowpoly",
+      "pixel",
+      "pixel16",
+      "pixel2",
+      "point",
+      "suburbano",
+      "tapecaria",
+      "vangogh",
+      "xilogravura"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de MURETA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "natalchale",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de NATALCHALE (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "natalsala",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de NATALSALA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "navio",
+    "artes": [
+      "aqua",
+      "longe",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de NAVIO (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [
+      "longe"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "nortada",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de NORTADA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "notredame",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de NOTREDAME (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "oasis",
+    "artes": [
+      "clay",
+      "clay2",
+      "gizcera",
+      "papercutout",
+      "pixel",
+      "pixel2",
+      "xilogravura"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de OASIS (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "oasis pixel.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "clay",
+      "clay2",
+      "gizcera",
+      "papercutout",
+      "pixel",
+      "pixel2",
+      "xilogravura"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "orbita",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de ORBITA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "pantano",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de PANTANO (688x1536) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "MARCAÇÕES PANTANO.paint",
+      "frente 1.psd",
+      "frente.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "pizzaria",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de PIZZARIA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "porto",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de PORTO (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "postapoc",
+    "artes": [
+      "cozy",
+      "iso",
+      "needlefelting",
+      "papercutout",
+      "pixel",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de POSTAPOC (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "postapoc_20260829_pixel6.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "needlefelting",
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "praia",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas do cenário PRAIA (688x1536). Gerado por cena_paint.py (.paint).",
+    "marcacoes_arquivadas": [
+      "item1.png",
+      "item2.png",
+      "item3.png",
+      "item4.png",
+      "item5.png",
+      "item6.png",
+      "item7.png"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "praiaeuropa",
+    "artes": [
+      "16bits",
+      "clay",
+      "papelmache",
+      "pixel"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de PRAIAEUROPA (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "praiaeuropa_20260904_16bits.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "16bits",
+      "clay",
+      "papelmache",
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "quarto",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de QUARTO (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "recife",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de RECIFE (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "rio",
+    "artes": [
+      "aqua",
+      "clay",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de RIO (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "ruinas",
+    "artes": [
+      "8bits",
+      "clay",
+      "dragao",
+      "dragao2",
+      "dragao3",
+      "papelmache",
+      "pixel",
+      "pixelv0"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de RUINAS (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "savana",
+    "artes": [
+      "clay",
+      "impressionista",
+      "papelmache",
+      "pixel",
+      "point",
+      "rupestre",
+      "ukiyoe"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de SAVANA (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "pixel4.psd",
+      "savana_20260830_pixel.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "clay",
+      "impressionista",
+      "papelmache",
+      "pixel",
+      "point",
+      "rupestre",
+      "ukiyoe"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "sitio",
+    "artes": [
+      "clau",
+      "impamer",
+      "impressionista",
+      "pixel",
+      "pixel2",
+      "suburbano",
+      "vangogh",
+      "xilogravura"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de SITIO (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "tanque",
+    "artes": [
+      "needlefelting",
+      "pixel",
+      "pixelart"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas do cenário TANQUE (688x1536). Gerado do .paint.",
+    "marcacoes_arquivadas": [
+      "tanque demarcação.paint"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "telhados",
+    "artes": [
+      "anime",
+      "cartoon",
+      "clay",
+      "cozy",
+      "dark",
+      "doodle",
+      "doodle2",
+      "gizcera",
+      "impressionista",
+      "lowpoly",
+      "needlefelting",
+      "papelmache",
+      "papercutout",
+      "pixel",
+      "point",
+      "puppet",
+      "terraco",
+      "ukiyoe",
+      "vangogh",
+      "vangoghnoite",
+      "xilogravura"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de TELHADOS (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "templo",
+    "artes": [
+      "clay",
+      "cozy",
+      "lowpoly",
+      "pixel",
+      "point",
+      "point2",
+      "ukiyoe",
+      "vivid"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de TEMPLO (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "pixel.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "clay",
+      "cozy",
+      "lowpoly",
+      "pixel",
+      "point",
+      "point2",
+      "ukiyoe",
+      "vivid"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "terrao",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de TERRAO (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "torii",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de TORII (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "trem",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de TREM (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "trincheira",
+    "artes": [
+      "16bits",
+      "8bits",
+      "clay",
+      "pixel"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de TRINCHEIRA (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "trincheira_20260830_16bits.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "16bits",
+      "8bits",
+      "clay",
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "vale",
+    "artes": [
+      "cartoon",
+      "clay",
+      "impressionista",
+      "lowpoly",
+      "papercutout",
+      "pixel"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de VALE (1086x1448) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "pixel art.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "cartoon",
+      "clay",
+      "impressionista",
+      "lowpoly",
+      "papercutout",
+      "pixel"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "velhooeste",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "marcação manual localizada",
+    "origem_zonas": "// Zonas de VELHOOESTE (841x1870) — da marcação à mão (cena_marcada.py).",
+    "marcacoes_arquivadas": [
+      "Velho Oeste.psd"
+    ],
+    "artes_com_mapa_proprio_na_fonte": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "versalhes",
+    "artes": [
+      "clay",
+      "gizcera",
+      "pixel",
+      "pixel2",
+      "xilogravura"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de VERSALHES (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "vigia",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de VIGIA (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "vilaviking",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de VILAVIKING (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  },
+  {
+    "cenario": "vulcao",
+    "artes": [
+      "aqua",
+      "pixel",
+      "ukiyoe",
+      "vangogh"
+    ],
+    "estado": "automático; sem marcação manual localizada",
+    "origem_zonas": "// Zonas de VULCAO (1086x1448) — derivadas da arte (cena_auto.py).",
+    "marcacoes_arquivadas": [],
+    "artes_com_mapa_proprio_na_fonte": [],
+    "aceite_visual": "não inferido",
+    "mapa_por_arte": "conferência necessária"
+  }
+]

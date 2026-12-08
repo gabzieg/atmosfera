@@ -1,0 +1,2516 @@
+{
+  "tipo": "inventario_estatico_nao_e_aceite_visual",
+  "pares": 358,
+  "cenarios": 69,
+  "com_overlay_especifico": 1,
+  "com_mascara_superficies": 11,
+  "com_acumulo_configurado": 12,
+  "artes": [
+    {
+      "cena": "aldeiajapao",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "apefino",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "apefino",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "apefino",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "apefino",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "apefino",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "babilonia",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "babilonia",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "babilonia",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "babilonia",
+      "arte": "pixel2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "baobas",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "baobas",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "baobas",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "baobas",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "baobas",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "beco",
+      "arte": "chibi",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "beco",
+      "arte": "impressionista",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "beco",
+      "arte": "kodomo",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "beco",
+      "arte": "noite",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "beco",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "beco",
+      "arte": "seinen",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "beco",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "16bits",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "16bits2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "needlefelting",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana",
+      "arte": "doodle",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana",
+      "arte": "needlefelting",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "overlay_especifico_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_superficies_mapeadas_existente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana2",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana2",
+      "arte": "poly2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana2",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cabana2",
+      "arte": "ukiyogpt",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cafeparis",
+      "arte": "16bits",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cafeparis",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cafeparis",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cafeparis",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "camboja",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "camboja",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "camboja",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "camboja",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "castelo",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "castelo",
+      "arte": "doodle",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "castelo",
+      "arte": "doodle2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "castelo",
+      "arte": "needlefelting",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "castelo",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "castelo",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "caverna",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "caverna",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "caverna",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "caverna",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cidadeproibida",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cidadeproibida",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cidadeproibida",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cidadeproibida",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cofre",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cofre",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cofre",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cofre",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "coliseu",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "coliseu",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "coliseu",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "coliseu",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberpunk",
+      "arte": "cozy",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberpunk",
+      "arte": "impressionista",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberpunk",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberpunk",
+      "arte": "pixel16",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberseco",
+      "arte": "cozy",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberseco",
+      "arte": "cozynoite",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberseco",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberseco",
+      "arte": "pixel2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "cyberseco",
+      "arte": "xilogravura",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "duomo",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "duomo",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "duomo",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "duomo",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "elfico",
+      "arte": "cartoon",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "elfico",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "elfico",
+      "arte": "gizcera",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "elfico",
+      "arte": "lowpoly",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "elfico",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "elfico",
+      "arte": "sfumato",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "elfico",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "enseada",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "enseada",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "enseada",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "enseada",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "gizcera",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "needlefelting",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "xilogravura",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estrada",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estrada",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estrada",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estrada",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estufa",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estufa",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estufa",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estufa",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "estufa",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "farol",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "farol",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "farol",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "farol",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "fiordes",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "fiordes",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "forte",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "forte",
+      "arte": "papercutout",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "forte",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "forte",
+      "arte": "puppet",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "forte",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "forte",
+      "arte": "xilogravura",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "halloween",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "halloween",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "halloween",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "halloween",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "halloween",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "heroi",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "himalaia",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "himalaia",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "himalaia",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "himalaia",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "himalaia",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "jardim",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "jardim",
+      "arte": "doodle",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "jardim",
+      "arte": "needlefelting",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "jardim",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "jardim",
+      "arte": "pixel2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "jardim",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "lavanda",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "lavanda",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "lavanda",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "lavanda",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mesquita",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mesquita",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mesquita",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mesquita",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mesquita",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "muralha",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "muralha",
+      "arte": "doodle",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "muralha",
+      "arte": "doodleinf",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "muralha",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "muralha",
+      "arte": "pixel2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "muralha",
+      "arte": "point",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "muralha",
+      "arte": "point2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "muralha",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "bordado",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "ceramica",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "ceramica2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "clay2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "cozy",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "fauvismo",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "gizcera",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "impalemao",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "impressionista",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "lowpoly",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "pixel16",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "pixel2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "point",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "suburbano",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "tapecaria",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "mureta",
+      "arte": "xilogravura",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "natalchale",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "natalchale",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "natalchale",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "natalchale",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "natalsala",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "natalsala",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "natalsala",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "natalsala",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "navio",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "navio",
+      "arte": "longe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "navio",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "navio",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "navio",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "nortada",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "nortada",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "nortada",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "nortada",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "notredame",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "notredame",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "notredame",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "notredame",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "oasis",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "oasis",
+      "arte": "clay2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "oasis",
+      "arte": "gizcera",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "oasis",
+      "arte": "papercutout",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "oasis",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "oasis",
+      "arte": "pixel2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "oasis",
+      "arte": "xilogravura",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "orbita",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "orbita",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "orbita",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "orbita",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "pantano",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "pantano",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "pantano",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "pantano",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "pizzaria",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "pizzaria",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "pizzaria",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "pizzaria",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "porto",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "porto",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "porto",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "porto",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "cozy",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "iso",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "needlefelting",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "papercutout",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "praia",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "praia",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "praia",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "praia",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "16bits",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "quarto",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "quarto",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "quarto",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "quarto",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "recife",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "recife",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "recife",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "recife",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "rio",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "rio",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "rio",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "rio",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "rio",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "ruinas",
+      "arte": "8bits",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "ruinas",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "ruinas",
+      "arte": "dragao",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "ruinas",
+      "arte": "dragao2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "ruinas",
+      "arte": "dragao3",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "ruinas",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "ruinas",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "ruinas",
+      "arte": "pixelv0",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "savana",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "savana",
+      "arte": "impressionista",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "savana",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "savana",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "savana",
+      "arte": "point",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "savana",
+      "arte": "rupestre",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "savana",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "sitio",
+      "arte": "clau",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "sitio",
+      "arte": "impamer",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "sitio",
+      "arte": "impressionista",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "sitio",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "sitio",
+      "arte": "pixel2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "sitio",
+      "arte": "suburbano",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "sitio",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "sitio",
+      "arte": "xilogravura",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "tanque",
+      "arte": "needlefelting",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "tanque",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "tanque",
+      "arte": "pixelart",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "anime",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "cartoon",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "cozy",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "dark",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "doodle",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "doodle2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "gizcera",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "impressionista",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "lowpoly",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "needlefelting",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "papelmache",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "papercutout",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "point",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "puppet",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "terraco",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "vangoghnoite",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "telhados",
+      "arte": "xilogravura",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "templo",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "templo",
+      "arte": "cozy",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "templo",
+      "arte": "lowpoly",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "templo",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "templo",
+      "arte": "point",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "templo",
+      "arte": "point2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "templo",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "templo",
+      "arte": "vivid",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "terrao",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "terrao",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "terrao",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "terrao",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "torii",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "torii",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "torii",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "torii",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "trem",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "trem",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "trem",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "trem",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "trincheira",
+      "arte": "16bits",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "trincheira",
+      "arte": "8bits",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "trincheira",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "trincheira",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vale",
+      "arte": "cartoon",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vale",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vale",
+      "arte": "impressionista",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vale",
+      "arte": "lowpoly",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vale",
+      "arte": "papercutout",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vale",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "versalhes",
+      "arte": "clay",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "versalhes",
+      "arte": "gizcera",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "versalhes",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "versalhes",
+      "arte": "pixel2",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "versalhes",
+      "arte": "xilogravura",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vigia",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vigia",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vigia",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vigia",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vilaviking",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vilaviking",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vilaviking",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vilaviking",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vulcao",
+      "arte": "aqua",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vulcao",
+      "arte": "pixel",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vulcao",
+      "arte": "ukiyoe",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    },
+    {
+      "cena": "vulcao",
+      "arte": "vangogh",
+      "queda_de_flocos": "motor_generico_sem_aceite_visual_individual",
+      "acumulo": "mascara_por_arte_pendente",
+      "revisao_visual_neve": "pendente"
+    }
+  ]
+}

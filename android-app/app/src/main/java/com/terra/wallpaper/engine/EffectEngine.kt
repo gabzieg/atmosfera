@@ -45,6 +45,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private lateinit var sprites: Bitmap
     private lateinit var neve: Bitmap
     private lateinit var neveForte: Bitmap
+    private var neveMapeada: Bitmap? = null
     private lateinit var nevoa: Bitmap
     // MAPA DE LUZ (ver desenharMapaLuz): o tint de noite deixa de ser chapado
     private var lmBmp: Bitmap? = null
@@ -111,6 +112,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private var boltTimer = 3f
     private val stars = ArrayList<Star>()
     private val fireflies = ArrayList<Firefly>()
+    private val abelhas = ArrayList<Firefly>()
     private var cadente: Cadente? = null
     private var cadenteTimer = 6f
     private val puffs = ArrayList<Puff>()
@@ -201,12 +203,22 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         }
         fundo = baixado(dArte, "fundo") ?: bmp(fp + "fundo.png")
         frente = baixado(dArte, "frente") ?: bmp(fp + "frente.png")
+        val shaInstalado = dArte?.let { runCatching { File(it, ".sha256").readText() }.getOrNull() }
+        val ajuste = AjustesArte.carregar(assets, cenaId, arte, shaInstalado, fundo.width, fundo.height)
+        ajuste?.bitmap("fundo")?.let { inteira ->
+            fundo.recycle(); fundo = inteira; cenaW = inteira.width.toFloat(); cenaH = inteira.height.toFloat()
+        }
+        ajuste?.bitmap("silhueta")?.let { mascara ->
+            val corrigida = AjustesArte.frente(fundo, mascara)
+            mascara.recycle(); frente.recycle(); frente = corrigida
+        }
         // opcional por ARTE (nem toda cena tem luz pintada) — ver tools/luzes_off.py
-        luzesOff = baixado(dArte, "luzes_off")
-            ?: try { bmp(fp + "luzes_off.png") } catch (e: Exception) { null }
+        luzesOff = if (ajuste != null) null else (baixado(dArte, "luzes_off")
+            ?: try { bmp(fp + "luzes_off.png") } catch (e: Exception) { null })
         sprites = bmp(estiloCfg.arquivo)
         neve = bmp("neve_acumulo.png")
         neveForte = bmp("neve_acumulo_forte.png")
+        neveMapeada = ajuste?.bitmap("neve")
         nevoa = bmp("nevoa.png")
         bandPixel = try { bmp("bandeira_pixel.png") } catch (e: Exception) { null }
         bandClay = try { bmp("bandeira_clay.png") } catch (e: Exception) { null }
@@ -219,10 +231,10 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         // ZONAS POR ARTE: arte com enquadramento próprio (a cabana doodle bate
         // só 0.58 com a base) não pode usar a zona da CENA — o pingo cairia no
         // lugar errado. Se a pasta da arte tem zonas, ela MANDA.
-        val zonasArte = baixado(dArte, "zonas")
+        val zonasArte = ajuste?.bitmap("zonas") ?: baixado(dArte, "zonas")
             ?: try { bmp(fp + "zonas.png") } catch (e: Exception) { null }
         extrairZonas(zonasArte ?: baixado(dCena, "zonas") ?: bmp(cenaCfg.prefixo + "zonas.png"))
-        carregarProf(baixado(dCena, "profundidade")
+        carregarProf(ajuste?.bitmap("profundidade") ?: baixado(dArte, "profundidade") ?: baixado(dCena, "profundidade")
             ?: try { bmp(cenaCfg.prefixo + "profundidade.png") } catch (e: Exception) { null })
         // luzes e saída de fumaça da MARCAÇÃO da cena (cena sem isso cai nas
         // constantes da cabana no Atlas — ver Marcacao.kt)
@@ -231,11 +243,14 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         // mesma precedência do zonas.png: a marcação da ARTE ganha da cena
         val marcaArte = if (zonasArte != null) DadosMarcacao.ler(assets, fp) else DadosMarcacao.VAZIO
         marca = when {
-            zonasBaixado != null -> DadosMarcacao.ler(zonasBaixado.readText())
+            ajuste != null -> ajuste.marca
+            dArte?.let { File(it, "zonas.json").isFile } == true -> DadosMarcacao.ler(File(dArte, "zonas.json").readText())
             marcaArte !== DadosMarcacao.VAZIO -> marcaArte
+            zonasBaixado != null -> DadosMarcacao.ler(zonasBaixado.readText())
             else -> DadosMarcacao.ler(assets, cenaCfg.prefixo)
         }
         marca = AjustesLuzesArte.aplicar(assets, cenaId, arte, marca)
+        if (ajuste != null) { luzesOff?.recycle(); luzesOff = AjustesArte.apagadas(fundo, marca) }
         recorteChuva.reset()
         marca.chuva.forEach { recorteChuva.addRect(it.x0, it.y, it.x1 + 1f, it.y + 1f, Path.Direction.CW) }
         recorteTf = null
@@ -258,7 +273,18 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         fogBanks.clear(); leaves.clear(); wisps.clear(); puffs.clear()
         bolt = null; snowAccum = 0f; roofAcc = 0f; lakeAcc = 0f; lastTs = 0L
         initStars()
-        if (cenaCfg.vagalumes) initFireflies() else fireflies.clear()
+        if (cenaCfg.vagalumes) {
+            initFireflies()
+        } else {
+            fireflies.clear()
+        }
+        abelhas.clear()
+        if (cenaId == "cabana") {
+            repeat(4) {
+                abelhas.add(Firefly(cenaW * (.1f + rnd.nextFloat() * .45f), cenaH * (.78f + rnd.nextFloat() * .13f),
+                    rnd.nextFloat() * 6.283f, 14f + rnd.nextFloat()*9f, rnd.nextFloat()*6.283f, 15f))
+            }
+        }
         carregarRemos(assets, fp)
         vidro = if (!cenaCfg.vidro) null else
             baixado(dCena, "vidro") ?: try { bmp(cenaCfg.prefixo + "vidro.png") } catch (e: Exception) { null }
@@ -422,6 +448,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         if (::sprites.isInitialized) sprites.recycle()
         if (::neve.isInitialized) neve.recycle()
         if (::neveForte.isInitialized) neveForte.recycle()
+        neveMapeada?.recycle(); neveMapeada = null
         if (::nevoa.isInitialized) nevoa.recycle()
         aoMask?.recycle(); aoMask = null
         lmBmp?.recycle(); lmBmp = null; lmCv = null
@@ -649,6 +676,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         desenharFeixe(canvas, tf, escuro, ts)
         desenharLuzes(canvas, tf, escuro, ts)
         desenharVagalumes(canvas, tf, escuro)
+        desenharAbelhas(canvas, tf, escuro)
 
         // clarão do raio (fura a escuridão)
         if (flash > 0f) {
@@ -675,6 +703,10 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         }
         if (clouds.isEmpty()) initClouds()
         updateFireflies(dt)
+        for (f in abelhas) {
+            f.ang += sin(f.fase * .13f) * dt
+            VooParticulas.avancar(f, dt, cenaW*.08f, cenaH*.76f, cenaW*.60f, cenaH*.93f)
+        }
         updateCadente(dt, escuro)
         updateFumaca(dt)
         updateVento(dt)
@@ -765,7 +797,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     // ─────────────────────────────────────────────────────────────────
     private fun desenharSol(c: Canvas, tf: Tf) {
         if (estado.clima != "seco") return
-        val A = cenaCfg.astros; val S = cenaCfg.solDe(arteId)
+        val A = astrosDaArte(); val S = cenaCfg.solDe(arteId)
         val t = (estado.hora - estado.nascer) / (estado.por - estado.nascer)
         if (t < -0.02f || t > 1.02f) return
         val ix = A.x1 + (A.x0 - A.x1) * t              // nasce à direita
@@ -785,6 +817,9 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         }
         setA(pSprite, 1f)
     }
+
+    private fun astrosDaArte(): Astros = if (cenaW == cenaCfg.cenaW) cenaCfg.astros else
+        Astros(cenaCfg.astros.x0 / cenaCfg.cenaW * cenaW, cenaCfg.astros.x1 / cenaCfg.cenaW * cenaW)
 
     private fun luaProgresso(h: Float): Float? {
         val por = estado.por; val nascer = estado.nascer
@@ -807,7 +842,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         if (escuro < 0.25f) return
         if (!::frente.isInitialized || frente.isRecycled) return
         val t = luaProgresso(estado.hora) ?: return
-        val A = cenaCfg.astros; val L = cenaCfg.luaDe(arteId)
+        val A = astrosDaArte(); val L = cenaCfg.luaDe(arteId)
         val ix = A.x1 + (A.x0 - A.x1) * t              // nasce à direita, põe à esquerda
         val (yb, yp) = arcoVisivel(tf, c.height.toFloat(), L.yBase, L.yPico,
                                    Atlas["lua_4"].h * L.escala / 2f,
@@ -1226,6 +1261,13 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private fun nivelNeve(): Float = ((estado.dropCount - 60) / 120f).coerceIn(0f, 1f)
 
     private fun desenharAcumulo(c: Canvas, tf: Tf) {
+        neveMapeada?.let { mapeada ->
+            if (snowAccum > .01f) {
+                setA(pSmooth, snowAccum * (.6f + .3f * (estado.dropCount / 180f).coerceIn(0f,1f)))
+                blitFull(c, mapeada, tf, pSmooth); setA(pSmooth, 1f)
+            }
+            return
+        }
         if (!cenaCfg.temAcumuloNa(arteId)) return          // acúmulo é overlay próprio da cabana
         if (snowAccum <= 0.01f) return
         pSmooth.xfermode = null
@@ -1475,7 +1517,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private fun initFireflies() {
         fireflies.clear()
         if (!vagalumesPermitidos()) return
-        val r = Random(777)
+        val r = Random(777 xor cenaId.hashCode() xor arteId.hashCode())
         val a = cenaCfg.areaVagalumes
         repeat(a.quantidade.coerceIn(0, 12)) {
             fireflies.add(Firefly(cenaW * (a.x0 + r.nextFloat() * (a.x1 - a.x0)),
@@ -1488,9 +1530,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         val a = cenaCfg.areaVagalumes
         for (f in fireflies) {
             f.ang += (rnd.nextFloat() - 0.5f) * 2.4f * dt
-            f.x = (f.x + cos(f.ang) * f.vel * dt).coerceIn(a.x0 * cenaW, a.x1 * cenaW)
-            f.y = (f.y + sin(f.ang) * f.vel * dt * 0.6f).coerceIn(a.y0 * cenaH, a.y1 * cenaH)
-            f.fase += f.velFase * dt
+            VooParticulas.avancar(f, dt, a.x0*cenaW, a.y0*cenaH, a.x1*cenaW, a.y1*cenaH)
         }
     }
     private fun desenharVagalumes(c: Canvas, tf: Tf, escuro: Float) {
@@ -1499,10 +1539,27 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         val sp = Atlas.get("vagalume"); pSprite.xfermode = ADD
         for (f in fireflies) {
             val b = 0.35f + 0.65f * max(0f, sin(f.fase)); val sc = tf.s * 1.3f
+            val x = tf.ox + f.x*tf.s; val y = tf.oy + f.y*tf.s
+            pGlow.shader = RadialGradient(x, y, max(2f, 9f*tf.s),
+                Color.argb((65*escuro*b).toInt(), 204, 255, 122), Color.TRANSPARENT, Shader.TileMode.CLAMP)
+            c.drawCircle(x, y, max(2f, 9f*tf.s), pGlow); pGlow.shader = null
             setA(pSprite, min(1f, escuro * b))
             blit(c, sp, tf.ox + f.x * tf.s - sp.w * sc / 2, tf.oy + f.y * tf.s - sp.h * sc / 2, sp.w * sc, sp.h * sc, pSprite)
         }
         pSprite.xfermode = null; setA(pSprite, 1f)
+    }
+    private fun desenharAbelhas(c: Canvas, tf: Tf, escuro: Float) {
+        if (abelhas.isEmpty() || !estado.premium || escuro > .12f || estado.clima != "seco" ||
+            estado.temp < 14f || estado.vento > 20f || estado.nevoa > .5f) return
+        val s = max(.6f, tf.s)
+        for (f in abelhas) {
+            val x=tf.ox+f.x*tf.s; val y=tf.oy+f.y*tf.s
+            pFill.xfermode=null; pFill.color=Color.argb(180, 230, 243, 255)
+            val asa=1.2f+1.4f*kotlin.math.abs(sin(f.fase))
+            c.drawOval(x-2*s,y-asa*s-2*s,x+2*s,y,pFill)
+            pFill.color=Color.rgb(244, 194, 54); c.drawOval(x-2.6f*s,y-s,x+2.6f*s,y+s,pFill)
+            pFill.color=Color.rgb(52, 42, 28); c.drawRect(x-.5f*s,y-s,x+.5f*s,y+s,pFill)
+        }
     }
     private fun updateCadente(dt: Float, escuro: Float) {
         if (escuro < 0.5f || !estado.premium) { cadente = null; cadenteTimer = 6f; return }
@@ -1998,7 +2055,9 @@ class EffectEngine(val estado: SceneState = SceneState()) {
      *  que tipo — ver [LuzCena.modo]. Porte do index.js. */
     private fun luzOsc(l: LuzCena, ts: Long): Float {
         val t = ts / 1000f
-        if (l.modo == "aleatoria") return luzAleatoria(l) * (0.85f + 0.15f * sin(t * 1.3f + l.vx))
+        if (l.modo == "aleatoria") {
+            return luzAleatoria(l) * (0.85f + 0.15f * sin(t * 1.3f + l.vx))
+        }
         // FOGUEIRA: chama, não lâmpada. Três senoides incomensuráveis somadas
         // nunca repetem o desenho — é o que separa fogo de pulso eletrônico.
         if (l.modo == "fogueira") {

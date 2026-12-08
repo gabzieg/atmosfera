@@ -10,9 +10,11 @@ Rafael informou diretamente que o teste adulto/Brasil está em andamento há qua
 
 **Laboratório em 07/12:** Rafael pediu APK atualizado para BlueStacks e escolheu o catálogo completo offline. [Receita, controles e roteiro](LABORATORIO-BLUESTACKS-2026-12-07.md). A prévia tem seleção independente do wallpaper; instalação e aceite visual pelo dono continuam pendentes no acompanhamento 6.10.
 
+**Guia 2 em 08/12:** Rafael autorizou corrigir o feedback de Cabana e Casa da Bruxa e determinou **retestar essas correções apenas ao fim da passagem pelos demais cenários**. Correções e verificações automáticas seguem nesta branch; prioridade de uso é continuar o catálogo no APK já instalado. [Tratamento do feedback](FEEDBACK-GUIA2-2026-12-08.md) e [inventário das 34 cenas sem marcação manual comprovada](evidencias/guia2-2026-12-08/MAPEAMENTO.md). Origem manual da cena base não comprova alinhamento/aceite de todas as artes.
+
 Acompanhamento do feedback **6.10**, sem fila paralela: [resultado dos dez itens, arquivos, verificações e aceites restantes](AJUSTES-TERRA-2026-12-01.md); [proposta concreta de coleções](PROPOSTA-PACOTES-2026-12-01.md), retomada do estudo9.10 somente por este pedido, sem ativação comercial. Correções locais implementadas não significam aceite visual em aparelho ou nova distribuição.
 
-**Próxima ação desta retomada:** executar o roteiro visual do relatório em um aparelho/AVD autorizado com o APK debug desta worktree e registrar os aceites por item. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
+**Próxima ação desta retomada:** continuar a primeira passagem de testes pelos demais cenários; **depois**, retestar as correções da Guia 2 em candidato atualizado e registrar os aceites por arte. Testes automáticos não encerram esse reteste visual. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
 
 <a id="estado-vigente--08112026"></a>
 
