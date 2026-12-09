@@ -8,6 +8,8 @@ import org.json.JSONObject
 
 /** Mapas corretivos pequenos por arte; o original e o pack remoto permanecem intactos. */
 class AjusteArte(private val assets: AssetManager, private val pasta: String, val json: String) {
+    val mapaConferido: Boolean = JSONObject(json).optBoolean("mapaConferido", true)
+    val apagarVidrosDuranteDia: Boolean = JSONObject(json).optBoolean("apagarVidrosDuranteDia", true)
     val marca: DadosMarcacao get() = DadosMarcacao.ler(json)
     fun bitmap(nome: String): Bitmap? = runCatching {
         assets.open("$pasta/$nome.png").use { BitmapFactory.decodeStream(it) }
@@ -32,26 +34,40 @@ object AjustesArte {
     /** RGB da própria arte, alpha do seu mapa; nunca pinta a silhueta de outra variante. */
     internal fun frente(fundo: Bitmap, mascara: Bitmap): Bitmap {
         require(fundo.width == mascara.width && fundo.height == mascara.height)
-        val px = IntArray(fundo.width * fundo.height); val m = IntArray(px.size)
-        fundo.getPixels(px, 0, fundo.width, 0, 0, fundo.width, fundo.height)
-        mascara.getPixels(m, 0, fundo.width, 0, 0, fundo.width, fundo.height)
-        for (i in px.indices) px[i] = (px[i] and 0x00FFFFFF) or (Color.red(m[i]) shl 24)
-        return Bitmap.createBitmap(px, fundo.width, fundo.height, Bitmap.Config.ARGB_8888)
+        val w=fundo.width; val h=fundo.height
+        val resultado=Bitmap.createBitmap(w,h,Bitmap.Config.ARGB_8888)
+        // Blocos pequenos evitam duas cópias inteiras da arte no heap durante a troca.
+        val px=IntArray(w*32); val m=IntArray(px.size)
+        var y=0
+        while(y<h) {
+            val linhas=minOf(32,h-y)
+            fundo.getPixels(px,0,w,0,y,w,linhas)
+            mascara.getPixels(m,0,w,0,y,w,linhas)
+            for(i in 0 until w*linhas) px[i]=(px[i] and 0x00FFFFFF) or (Color.red(m[i]) shl 24)
+            resultado.setPixels(px,0,w,0,y,w,linhas)
+            y+=linhas
+        }
+        return resultado
     }
 
     /** Apaga somente vidro quente mapeado, preservando molduras e a textura da arte atual. */
     internal fun apagadas(fundo: Bitmap, marca: DadosMarcacao): Bitmap {
-        val w = fundo.width; val h = fundo.height; val original = IntArray(w * h); val out = IntArray(w * h)
-        fundo.getPixels(original, 0, w, 0, 0, w, h)
+        val w = fundo.width; val h = fundo.height
+        val resultado=Bitmap.createBitmap(w,h,Bitmap.Config.ARGB_8888)
         for (l in marca.luzes) {
             val x0 = l.vx.toInt().coerceIn(0, w); val x1 = (l.vx + l.vw).toInt().coerceIn(0, w)
             val y0 = l.vy.toInt().coerceIn(0, h); val y1 = (l.vy + l.vh).toInt().coerceIn(0, h)
-            for (y in y0 until y1) for (x in x0 until x1) {
-                val c = original[y * w + x]; val r = Color.red(c); val g = Color.green(c); val b = Color.blue(c)
+            val lw=x1-x0; val lh=y1-y0
+            if(lw<=0 || lh<=0) continue
+            val original=IntArray(lw*lh);val out=IntArray(original.size)
+            fundo.getPixels(original,0,lw,x0,y0,lw,lh)
+            for (i in original.indices) {
+                val c = original[i]; val r = Color.red(c); val g = Color.green(c); val b = Color.blue(c)
                 if (r > 100 && g > 75 && r > b * 1.12f && g > b * 1.10f)
-                    out[y * w + x] = Color.rgb((r * .72f).toInt(), (g * .72f).toInt(), (b * .78f).toInt())
+                    out[i] = Color.rgb((r * .72f).toInt(), (g * .72f).toInt(), (b * .78f).toInt())
             }
+            resultado.setPixels(out,0,lw,x0,y0,lw,lh)
         }
-        return Bitmap.createBitmap(out, w, h, Bitmap.Config.ARGB_8888)
+        return resultado
     }
 }

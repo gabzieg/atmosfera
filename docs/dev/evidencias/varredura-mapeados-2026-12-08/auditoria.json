@@ -1,0 +1,3750 @@
+{
+  "resumo": {
+    "cenarios": 35,
+    "artes": 172,
+    "fontes_incompativeis": 0,
+    "mapas_individuais_faltando_no_pack": 157,
+    "silhuetas_diferentes_mais_1pct": 130
+  },
+  "artes": [
+    {
+      "cena": "aldeiajapao",
+      "arte": "aqua",
+      "sha256Pack": "cb1d72c22604841092cdc4c9d362bd7a13b6eca20deceabb64870ed00c4dd6ec",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.135,
+      "fracao_silhueta_diferente": 0.02869,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "pixel",
+      "sha256Pack": "b7e6edfced6acde0b56e87150ee0b6b7ebbca470ba0373f4c20fc90630f0373f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8172,
+      "fracao_silhueta_diferente": 0.0036,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "ukiyoe",
+      "sha256Pack": "eb2491ddd8d006b17f2ed0b4e84b22855626ce2c2a5831cfb27ea9359a2aff2f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.2792,
+      "fracao_silhueta_diferente": 0.02499,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "vangogh",
+      "sha256Pack": "13e8a078ad5a942b5e45c1c8bce911acf4ef5002d407d515f7d603ece76407ad",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.948,
+      "fracao_silhueta_diferente": 0.02635,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "apefino",
+      "arte": "aqua",
+      "sha256Pack": "3a7185fea5e7072666e4c13bd2dc56fafbf87b2fb176987da1221fa88683cfe8",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0501,
+      "fracao_silhueta_diferente": 0.05626,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "apefino",
+      "arte": "clay",
+      "sha256Pack": "99507c3aa5df8474365da22fb055eacf7146666ef8c9efb2e52734c64bcc0324",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7235,
+      "fracao_silhueta_diferente": 0.0585,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "apefino",
+      "arte": "pixel",
+      "sha256Pack": "6e5922ca39cd6405ca8bac1a19deb383ef915b40d005c54464e4139d956b16bc",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.5303,
+      "fracao_silhueta_diferente": 0.01031,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "apefino",
+      "arte": "ukiyoe",
+      "sha256Pack": "0267f7f08a3d20a481ce8f6287db3caed5e2141cd079a3c56d54b0199d12aff1",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.8894,
+      "fracao_silhueta_diferente": 0.03551,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "apefino",
+      "arte": "vangogh",
+      "sha256Pack": "f67361cef434adcb48fd41f5ed5599e431489964c8369480ee559c76dc1c03e0",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.3784,
+      "fracao_silhueta_diferente": 0.05506,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "babilonia",
+      "arte": "clay",
+      "sha256Pack": "07f7d09c59eda858bbcdf76b974efca850bc85da0eedf31eb388ebbea27dc0f8",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0268,
+      "fracao_silhueta_diferente": 0.02972,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "babilonia",
+      "arte": "papelmache",
+      "sha256Pack": "88a1ce0959161e3e6a3847394c2d323c66dc782c5010f6d9bfc291584e1e7366",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1524,
+      "fracao_silhueta_diferente": 0.04822,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "babilonia",
+      "arte": "pixel",
+      "sha256Pack": "5a953e85818276f8d57d4e16615925b5ed430f3eae841c1f5c73bf1055adb59f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.173,
+      "fracao_silhueta_diferente": 0.00185,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "babilonia",
+      "arte": "pixel2",
+      "sha256Pack": "7564819bc38a804287d2d939d8a7be6581f996296f7459b98db793aa3b394d16",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.0024,
+      "fracao_silhueta_diferente": 0.0524,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "baobas",
+      "arte": "aqua",
+      "sha256Pack": "99e13972b3a9110486a5faae90e3b94a341f0f93e3ebce31c61f3d8c259cbdd4",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.4451,
+      "fracao_silhueta_diferente": 0.04589,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "baobas",
+      "arte": "papelmache",
+      "sha256Pack": "cef3c826b04b5e64b15cbfda9c7add22b3cafe58736e9b3d53a6c1ebdb37593b",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9619,
+      "fracao_silhueta_diferente": 0.02925,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "baobas",
+      "arte": "pixel",
+      "sha256Pack": "a0c9b373284c7f1a74dda6f9b7ed0732de6ca4759c93c7376095b4a64a9af5c2",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7045,
+      "fracao_silhueta_diferente": 0.00269,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "baobas",
+      "arte": "ukiyoe",
+      "sha256Pack": "3d0eb399caa9336d7e558ad045f4949a6a5e92bcea438b1d738d2a9ca41e4744",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.7707,
+      "fracao_silhueta_diferente": 0.03479,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "baobas",
+      "arte": "vangogh",
+      "sha256Pack": "3ae2c923b4c14a29bdc0f557a09d119925274d6c408856d53dfd569745b170c1",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.6599,
+      "fracao_silhueta_diferente": 0.04267,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "beco",
+      "arte": "chibi",
+      "sha256Pack": "7fd82ab445e1dcfad01c5855e3ed6b9c56c978bb3482b943be92a41a4eb01107",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.6483,
+      "fracao_silhueta_diferente": 0.02383,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 13,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "beco",
+      "arte": "impressionista",
+      "sha256Pack": "c347bc6a68503ef9a9ccc70b42fbb7f54356fe47158adbb38cdf889e896dfc66",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.9159,
+      "fracao_silhueta_diferente": 0.02619,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 13,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "beco",
+      "arte": "kodomo",
+      "sha256Pack": "3d9bf24b11b7580ea265282e26da0bbcfea8963d99c0864b19c3f6e64ad0b3ea",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.0796,
+      "fracao_silhueta_diferente": 0.02418,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 13,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "beco",
+      "arte": "noite",
+      "sha256Pack": "1cc657ba1ae4cab73c89604341a51534053921dfbf5c04db31fe2ba14f2837c5",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0933,
+      "fracao_silhueta_diferente": 0.02324,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 13,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "beco",
+      "arte": "pixel",
+      "sha256Pack": "02c1a2f7f2240fabc87d3c07d7ee69af6315e56ce393647ec0c26772d27b828a",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.2194,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 13,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "beco",
+      "arte": "seinen",
+      "sha256Pack": "22fb8b9e412f2dc7bfc0c1c285c9b9ff2dd09cebff2f28f5de9128c2fb96ae06",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1505,
+      "fracao_silhueta_diferente": 0.02113,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 13,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "beco",
+      "arte": "ukiyoe",
+      "sha256Pack": "3ef959005185a5e767ec26899949de5a27a40aafaf7d0f6376a6dd25fa2445f0",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.1708,
+      "fracao_silhueta_diferente": 0.02042,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 13,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "aqua",
+      "sha256Pack": "bf0c0bd1004597850258f101b1afecece582c95f76385f9a45cad3ab2025b456",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1028,
+      "fracao_silhueta_diferente": 0.05782,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "clay",
+      "sha256Pack": "940c3aa6a7ffcab945930730c91c977d63283878884d367135d77afd609afb88",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.862,
+      "fracao_silhueta_diferente": 0.04887,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "pixel",
+      "sha256Pack": "4ae66feda7913efb826a357b44642d70e6fe178c19feb159bc7e94fb34d0e081",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8128,
+      "fracao_silhueta_diferente": 0.03974,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "ukiyoe",
+      "sha256Pack": "e7d9984e1dc72820f5b654e09781ed018a09579920f30911ef336ee533ebf2aa",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.7907,
+      "fracao_silhueta_diferente": 0.05477,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "vangogh",
+      "sha256Pack": "55b00e0aa5e5fbcbfcae156d08068ae0b30cfda5759e24bb3d419924fffc0aa9",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.4164,
+      "fracao_silhueta_diferente": 0.05014,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "16bits",
+      "sha256Pack": "32e4c3a0a0abafcbdab6b0487a314f37dfd35915c096de3ccace39767cfc3d73",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.049,
+      "fracao_silhueta_diferente": 0.05558,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "16bits2",
+      "sha256Pack": "656c1678e4a70ae784df92bcd59b30540063f9d4ed0ec85ba32aae6d3eec0b31",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9655,
+      "fracao_silhueta_diferente": 0.05359,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "clay",
+      "sha256Pack": "9d46fb4f8d3ddec3a756089759b36eded7ba53e27c8c208dae0fe775bca10b5a",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7795,
+      "fracao_silhueta_diferente": 0.07007,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "needlefelting",
+      "sha256Pack": "94c36a78e80f433d9d3343927dbb6237000896a0f6a9b9f5bb792805e4c43f33",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1163,
+      "fracao_silhueta_diferente": 0.09332,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "papelmache",
+      "sha256Pack": "2740d81d8fc934572bf12842d7dbe93ddd53def4eab2c09a665ced108a064c2f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0594,
+      "fracao_silhueta_diferente": 0.08911,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "bruxa",
+      "arte": "pixel",
+      "sha256Pack": "404556ebd1e8d7b4bbff2ed60ea7277a64ee0f5452b171d5e506e44cbf0f34f5",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.5311,
+      "fracao_silhueta_diferente": 0.01989,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana",
+      "arte": "aqua",
+      "sha256Pack": "23400dcd0fdc7851e31f5e378fa90c1e9bba1d8dfc4341a7315c034f71554808",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1373,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana",
+      "arte": "clay",
+      "sha256Pack": "79b823ca09b9deddd57608c76e05dfe10066d886b39bba1d595cd63c19218a38",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7336,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana",
+      "arte": "doodle",
+      "sha256Pack": "574e782f500d7933bf33ffaba716c7b1d18a8b7de386a771193708982af8333f",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 5.0289,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1538
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana",
+      "arte": "needlefelting",
+      "sha256Pack": "ebfc757a3e86f0711ea6215a165b9a4c286dc490313141a51c88a0ace4dcdc34",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.351,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana",
+      "arte": "pixel",
+      "sha256Pack": "efcbae209500b01f2090c52676d6546583a6cb21c5152ef3bdc39d7a1d016281",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.6055,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana",
+      "arte": "ukiyoe",
+      "sha256Pack": "fa5653f21f8d98156824a31089a26da7b76b0f0ef3705dda286b55f279585c86",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1317,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": true,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana2",
+      "arte": "pixel",
+      "sha256Pack": "df50062c6846e8559f6cbba007663f6f62edd4eeab7add6e65d0b01c9426c2bc",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.885,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1538
+      ],
+      "luzes_fonte": 6,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana2",
+      "arte": "poly2",
+      "sha256Pack": "d66cfc58483870eb1b2023c56ddb1b73e6884f44bda28ee19afe5b64a30969bb",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.6072,
+      "fracao_silhueta_diferente": 0.16514,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana2",
+      "arte": "ukiyoe",
+      "sha256Pack": "1674289c5e5ec082348e4c8abe11fdd52710dc39ea64bc7b72239c985e2d3928",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1317,
+      "fracao_silhueta_diferente": 0.04444,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cabana2",
+      "arte": "ukiyogpt",
+      "sha256Pack": "18812f030a4436defcb17b8f2bd4df1173dd1164cc98c135a4eec17ec979e80f",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.6491,
+      "fracao_silhueta_diferente": 0.01243,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "aqua",
+      "sha256Pack": "9505487f191bbc6580e44a4fd9246fff7fed8eff3854b645f4edb7756493e93d",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.3968,
+      "fracao_silhueta_diferente": 0.0961,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "clay",
+      "sha256Pack": "e45bb934a0b15c1a719933cc9ffb626072100469a81db80449cbf52380a1f892",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8852,
+      "fracao_silhueta_diferente": 0.10232,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "pixel",
+      "sha256Pack": "28d02802132faeafb1a36d528624460c2b85f01109d688b77adbb8556ac674aa",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.088,
+      "fracao_silhueta_diferente": 0.07474,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "ukiyoe",
+      "sha256Pack": "e38adb8001e3b0b5da7a60fc4d78242f2ad3e1aa0a2f6f47dde43d5d61e5a336",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.9703,
+      "fracao_silhueta_diferente": 0.09395,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "vangogh",
+      "sha256Pack": "b993b2227999cc114ca7acde965e71f2aaf9cc3b55a185613d00fc79b58ed16a",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.9126,
+      "fracao_silhueta_diferente": 0.09278,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "aqua",
+      "sha256Pack": "530a5a22a722edc6b0e85c927c32f01b51d08af09da35ce0f21c4d4ecc2f189f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.4668,
+      "fracao_silhueta_diferente": 0.16045,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 3,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "pixel",
+      "sha256Pack": "307c1cfe35804ab91ef03a5a8b4d287fbcc8b9d41a5b6fa15e80789607545ffd",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.6349,
+      "fracao_silhueta_diferente": 0.1575,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 3,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "ukiyoe",
+      "sha256Pack": "299c39adc253585aaa7e114e4ca4afba922b011f8210ae6ffb67670ef124d3ee",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.9348,
+      "fracao_silhueta_diferente": 0.17698,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 3,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "vangogh",
+      "sha256Pack": "c18f4eba1f057636e358c3fe513302e5df319a56026b04ca3565b312fdd16aa1",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.2916,
+      "fracao_silhueta_diferente": 0.16358,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 3,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "camboja",
+      "arte": "aqua",
+      "sha256Pack": "578411c535574da06ecba08681cfe23ff891d3f660da4f22c7c22ea16d7b181b",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.4094,
+      "fracao_silhueta_diferente": 0.03634,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 9,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "camboja",
+      "arte": "pixel",
+      "sha256Pack": "3980465340223489143519631e58727a8cf927e5d745d7c1ca610c5b82b4c6d9",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.6353,
+      "fracao_silhueta_diferente": 0.03498,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 9,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "camboja",
+      "arte": "ukiyoe",
+      "sha256Pack": "b9a20f44603ddcaf561bb1435658d9f41adf3a7e887f68bdbf8a56af0e0c8593",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.4739,
+      "fracao_silhueta_diferente": 0.04379,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 9,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "camboja",
+      "arte": "vangogh",
+      "sha256Pack": "c7d56f4175625b37c449fc13cbd80997eb56b5378f0468fdd56c29bd599f4296",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.5837,
+      "fracao_silhueta_diferente": 0.0458,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 9,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "castelo",
+      "arte": "clay",
+      "sha256Pack": "92d4bbde5a8d7b78cbd3c02b85e0ff518a4d3d33fa51e6e66ecbe8fd3df75f07",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0038,
+      "fracao_silhueta_diferente": 0.13828,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 51,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "castelo",
+      "arte": "doodle",
+      "sha256Pack": "e9274e7f39efcc879cfa23fe00b66136492a03f933ed0b4535366a1f8f3df1ba",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7708,
+      "fracao_silhueta_diferente": 0.14193,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 49,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "castelo",
+      "arte": "doodle2",
+      "sha256Pack": "b98a76a3b87ff6ad349cd209c19b7013321c167dbdd2a3a6bcb58b1ba86cd3f8",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.2619,
+      "fracao_silhueta_diferente": 0.14255,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 50,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "castelo",
+      "arte": "needlefelting",
+      "sha256Pack": "8592c8021772cb1ba0c57ab5cf5445dc512a725c714d82fa21e5f893e3a9037d",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9918,
+      "fracao_silhueta_diferente": 0.12077,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 51,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "castelo",
+      "arte": "papelmache",
+      "sha256Pack": "71986c62f0e7d06eac56646918faf2c27c1c4eb2d06d5c729085cdb592d19830",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.6635,
+      "fracao_silhueta_diferente": 0.13028,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 51,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "castelo",
+      "arte": "pixel",
+      "sha256Pack": "c3b497ff235839e0da481ea15a74149527e725b07f2d844a3dc64c83b687bb3f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.3924,
+      "fracao_silhueta_diferente": 0.10395,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 51,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "caverna",
+      "arte": "aqua",
+      "sha256Pack": "04ba8e2130528ebc8a36c4ee35b6125be5cb98219de69c373ccf6858a08bf81e",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.4536,
+      "fracao_silhueta_diferente": 0.03784,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "caverna",
+      "arte": "pixel",
+      "sha256Pack": "90bfc59df38c1b716c048a3497bbf5868cc8e4a4a83f84f83d5c68c3551dfe5f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7643,
+      "fracao_silhueta_diferente": 0.00097,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "caverna",
+      "arte": "ukiyoe",
+      "sha256Pack": "16ac469ee569e97406bb14c7088f9fc3c36a9de26710bae0c8308a8325fe062c",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.9082,
+      "fracao_silhueta_diferente": 0.0296,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "caverna",
+      "arte": "vangogh",
+      "sha256Pack": "7994ffc58805e9740be9f905764c7ec7d1e9b6e61c91582769d3cef52be4f552",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.0658,
+      "fracao_silhueta_diferente": 0.02533,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "duomo",
+      "arte": "aqua",
+      "sha256Pack": "41f6e62f603d31b67690608236d4d9dffbf0c7d45260a64d832c579d567931c5",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.3319,
+      "fracao_silhueta_diferente": 0.02038,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "duomo",
+      "arte": "pixel",
+      "sha256Pack": "2d948bf2851306959eb364ae800f9850f03f3cd9f73dbc2669d35005c5a65f19",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8469,
+      "fracao_silhueta_diferente": 0.01106,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "duomo",
+      "arte": "ukiyoe",
+      "sha256Pack": "f99c6a7a386f5cc456b9be8cd4a943e4f1ec1789001ff36720b73ee4f9bffabf",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.97,
+      "fracao_silhueta_diferente": 0.02384,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "duomo",
+      "arte": "vangogh",
+      "sha256Pack": "4e47906eea7833c9897a9e6df11b4f2a1bdac92021f76cb031ac3e8ff14c67fa",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.9362,
+      "fracao_silhueta_diferente": 0.03476,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "elfico",
+      "arte": "cartoon",
+      "sha256Pack": "8334a8e2a1528840e3264ecfece6a2d5429d526b3e98bbd2e9dea10ed51ecb02",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.042,
+      "fracao_silhueta_diferente": 0.04699,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "elfico",
+      "arte": "clay",
+      "sha256Pack": "62a93e95dae48b855fd84060fe82286c5715e9fa6244615a51d22eb7742f8769",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.926,
+      "fracao_silhueta_diferente": 0.04207,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "elfico",
+      "arte": "gizcera",
+      "sha256Pack": "5c33c7c351543c26e27861e27819731265aaa9c36afd27e9959d3c9d31792ec9",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.8119,
+      "fracao_silhueta_diferente": 0.0534,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "elfico",
+      "arte": "lowpoly",
+      "sha256Pack": "7d0b62622d6af4dbe1ce7fbafcb7c79da6a77cc1b78d1c457baf2a5cf805c52b",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.5557,
+      "fracao_silhueta_diferente": 0.046,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "elfico",
+      "arte": "pixel",
+      "sha256Pack": "3b7204c8815825c65c2142ef2d1101f79f92c977610ad1aef3918211852a61a8",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0955,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "elfico",
+      "arte": "sfumato",
+      "sha256Pack": "42cf7f928a5fa34107c84045101d505a5e03c79cf38d7cc4c289c3f2b6392d94",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.5963,
+      "fracao_silhueta_diferente": 0.04631,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "elfico",
+      "arte": "vangogh",
+      "sha256Pack": "19fd84465b5e754b3ecc3fa35c87c0f40993c1ce1143706d503bb10e2e9bf68d",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.2433,
+      "fracao_silhueta_diferente": 0.04098,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "gizcera",
+      "sha256Pack": "b35e1b5d143052947eade3047988653dfae5ab518e8e46a99c398cca49b9e906",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.5418,
+      "fracao_silhueta_diferente": 0.03127,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "needlefelting",
+      "sha256Pack": "7185f3ffeb9b08d3ba9164b75d6d2a3367df3ef3e805fed83afa4a9db32b06ab",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8461,
+      "fracao_silhueta_diferente": 0.01184,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "pixel",
+      "sha256Pack": "8a36ec4870288dfe048ae5ca0ccf6b8bffda03e6c1b79f5eec84d53261a90ce6",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.4069,
+      "fracao_silhueta_diferente": 0.00188,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "ukiyoe",
+      "sha256Pack": "e052084ceadc19b9262ea693b007a262240368e628f991503477a505ab7a5e8e",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.5894,
+      "fracao_silhueta_diferente": 0.0191,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "vangogh",
+      "sha256Pack": "77460d623d40ad917fea2e7e31d19531b4483583311237204cd965ed0faf95b3",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.8144,
+      "fracao_silhueta_diferente": 0.03405,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "esfinge",
+      "arte": "xilogravura",
+      "sha256Pack": "900b829c81010ecb5222d4715910d13b8c6e52572693d37737afdedec2784d75",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 5.1197,
+      "fracao_silhueta_diferente": 0.03283,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 2,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "estrada",
+      "arte": "aqua",
+      "sha256Pack": "1fa9642d8363d4ba1f583f55329db4328d971a72e7e657238b677cadbc2298a6",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.4322,
+      "fracao_silhueta_diferente": 0.05473,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "estrada",
+      "arte": "pixel",
+      "sha256Pack": "d721ebfc7203620b4b5af1fc183f46ae0a3b3a7bd4d297de62ddf82b831cf480",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9346,
+      "fracao_silhueta_diferente": 0.03382,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "estrada",
+      "arte": "ukiyoe",
+      "sha256Pack": "afdd7d583ec02d5f7b41a0037700a26680f0a76e0da2b221b20478a4f2c4b60a",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.8513,
+      "fracao_silhueta_diferente": 0.03667,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "estrada",
+      "arte": "vangogh",
+      "sha256Pack": "8a6156d6d57c1771d16121320823be57313598e59c65bf211ef9f39212a971d1",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.7316,
+      "fracao_silhueta_diferente": 0.06071,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "farol",
+      "arte": "aqua",
+      "sha256Pack": "668f2152a667ee540e72d15a75eb6de3e92bc3228576f093ee0c3500c612f294",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.4008,
+      "fracao_silhueta_diferente": 0.00755,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 11,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "farol",
+      "arte": "pixel",
+      "sha256Pack": "958b2129926323c4fd944bb5f2583d23552c479842e496fa5850bbc5a322c004",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7272,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 11,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "farol",
+      "arte": "ukiyoe",
+      "sha256Pack": "395f0eda95a93ed8b30ce9c988e04dd4ffd1c7c40783c0a86ac339fc6a5bef6a",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.5706,
+      "fracao_silhueta_diferente": 0.00599,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 10,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "farol",
+      "arte": "vangogh",
+      "sha256Pack": "1e606fb7eda1f822b7ed54c24562be8384f167720ed963fa6fc9125e3cf3452e",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.7526,
+      "fracao_silhueta_diferente": 0.00197,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 11,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "fiordes",
+      "arte": "clay",
+      "sha256Pack": "fb0117e20a715bf9b9da19733185f0434a180944fd347f3c8d77482ba8c77f28",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 0.0,
+      "fracao_silhueta_diferente": 0.02615,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 88,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "fiordes",
+      "arte": "pixel",
+      "sha256Pack": "9218cb865cc54494eebfd19f3c3f009b0bf7ac8134d4b8a77a6ba5c05c78e21c",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9692,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 88,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "heroi",
+      "arte": "pixel",
+      "sha256Pack": "9ac3a993f7164733e18f7f5f7df41695dc56668fe6f1f98080a60977303a8708",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7579,
+      "fracao_silhueta_diferente": 0.00824,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 3,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "jardim",
+      "arte": "clay",
+      "sha256Pack": "be889393828522ab226639b185e08a9607f081c5875e75efc3aca828a03db999",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0642,
+      "fracao_silhueta_diferente": 0.02459,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "jardim",
+      "arte": "doodle",
+      "sha256Pack": "fb8661f33ccf32a9e17968427a1d827aa2de5bd017b6e88ecb7b60583b317c1b",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.9963,
+      "fracao_silhueta_diferente": 0.03812,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "jardim",
+      "arte": "needlefelting",
+      "sha256Pack": "f085daaec1be34c4ecf1653447343abbbeb8b4e621fb1e80fb0313ba5786251c",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1397,
+      "fracao_silhueta_diferente": 0.02713,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "jardim",
+      "arte": "pixel",
+      "sha256Pack": "9299613e48412899d727d7dbcce6ecc6c50001239a0317e35644d25e9856658b",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.9734,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "jardim",
+      "arte": "pixel2",
+      "sha256Pack": "d3bce9d05ac2475efe36ad81b938c548a3929b20e8707e962ed96449d3922ee1",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.4887,
+      "fracao_silhueta_diferente": 0.09536,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "jardim",
+      "arte": "ukiyoe",
+      "sha256Pack": "ae26082eee7a1e7d62ba899856cf25fa1881cfe028b18baacf8c31cd5da52441",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1679,
+      "fracao_silhueta_diferente": 0.02711,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 8,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "lavanda",
+      "arte": "aqua",
+      "sha256Pack": "f419c250b34dc86ff00e9f85fa9551ed16967194f76a04b1277ef4dbb5846f12",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.3249,
+      "fracao_silhueta_diferente": 0.04041,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 7,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "lavanda",
+      "arte": "pixel",
+      "sha256Pack": "2c755343158f137ff9330b1c7cdc4210d6f1c171e060b3865e04d621188d3085",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.1511,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 7,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "lavanda",
+      "arte": "ukiyoe",
+      "sha256Pack": "7d04352bbc1d463aced0a070fa0dd944bd6dc42ef99054723dbe983b3624eab6",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.455,
+      "fracao_silhueta_diferente": 0.01147,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 7,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "lavanda",
+      "arte": "vangogh",
+      "sha256Pack": "17ae85b1a5dfb0aa5e312977bbb4e4ee89a4288843a7aa12fbbcb267929aee7a",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.4017,
+      "fracao_silhueta_diferente": 0.02409,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 7,
+      "fumaca_fonte": 1,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "muralha",
+      "arte": "clay",
+      "sha256Pack": "b760b2555d0351204b08d37203543ed0bb5b8446500d660d8a9656e6234ef1c6",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8802,
+      "fracao_silhueta_diferente": 0.00286,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "muralha",
+      "arte": "doodle",
+      "sha256Pack": "317c3dbc9bf3b8869b2cf1e7227ea7e8ee7858931e44caf08c17e21d92be21a0",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.9706,
+      "fracao_silhueta_diferente": 0.00745,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "muralha",
+      "arte": "doodleinf",
+      "sha256Pack": "4abf33eb6af9818d24adc55abb362ebad049918c2cd7e88233845d300696e29b",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 5.2029,
+      "fracao_silhueta_diferente": 0.03652,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "muralha",
+      "arte": "pixel",
+      "sha256Pack": "834630c5f8a540e1e5060cf73316e9295a4660e878945e8a3c39417a573ffc2c",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9955,
+      "fracao_silhueta_diferente": 0.00059,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "muralha",
+      "arte": "pixel2",
+      "sha256Pack": "b7d491b918a607f6b2773c3aae0fa488d8bb28236e5b8cfa81217e8fdad31398",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.9109,
+      "fracao_silhueta_diferente": 0.02166,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "muralha",
+      "arte": "point",
+      "sha256Pack": "5c12fd373f3057e42c65efa14d56afcfa5533e641eb75dcd9899d75289656372",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.7943,
+      "fracao_silhueta_diferente": 0.00256,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "muralha",
+      "arte": "point2",
+      "sha256Pack": "a44f2112a811b0f265f07f8025ff632797c02194cb0b9b8bad0fa53dcbf01a37",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 5.0248,
+      "fracao_silhueta_diferente": 0.01263,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "muralha",
+      "arte": "vangogh",
+      "sha256Pack": "42a88cdece97c23fdc3552ec63d775d9b7c799928632322a670c29b192a77ce1",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.7962,
+      "fracao_silhueta_diferente": 0.04727,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "oasis",
+      "arte": "clay",
+      "sha256Pack": "b1f270f7beee3f1ae512791ffddb5cc85a3dc277dab8df5f6e5cd1c24c307f9d",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0567,
+      "fracao_silhueta_diferente": 0.0868,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "oasis",
+      "arte": "clay2",
+      "sha256Pack": "48d7c6c227be1ef6004c08cccf9275dff088710f76944ffff8e070467bbd857a",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.843,
+      "fracao_silhueta_diferente": 0.0539,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "oasis",
+      "arte": "gizcera",
+      "sha256Pack": "374adbd9cc7ed0dbb8878cf12e7dc030a613daf3520fdee3e49749554582704d",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.6025,
+      "fracao_silhueta_diferente": 0.08813,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "oasis",
+      "arte": "papercutout",
+      "sha256Pack": "cbad9e97c11458eb2c531554e3e887550624ef082f970181cf211d6a112bf0ca",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.2932,
+      "fracao_silhueta_diferente": 0.08131,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "oasis",
+      "arte": "pixel",
+      "sha256Pack": "0cd15c73fa47d79dccfe15af3efae11565099f4a6d24abc4e4c357a490321764",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.6022,
+      "fracao_silhueta_diferente": 0.00058,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 11,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "oasis",
+      "arte": "pixel2",
+      "sha256Pack": "520dc6521c7c7bbafddb7ef291bd4485458fcbbd909c7c91d23adbe6be25a60c",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0075,
+      "fracao_silhueta_diferente": 0.00857,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "oasis",
+      "arte": "xilogravura",
+      "sha256Pack": "a1507c1205cf1cc7e32a2c675fd17c553a1148373490be4b7e0e98df61f5a8a2",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.2677,
+      "fracao_silhueta_diferente": 0.10932,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "pantano",
+      "arte": "aqua",
+      "sha256Pack": "f53ad31b448163187387b685e60d153229119fb6b5d13b55df621d243cd4e376",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.6963,
+      "fracao_silhueta_diferente": 0.01789,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "pantano",
+      "arte": "pixel",
+      "sha256Pack": "2feab3ef61f4ada0ae4a149eb28a56bb261a5856526ee4b04a2998a1201660fa",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.2068,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "pantano",
+      "arte": "ukiyoe",
+      "sha256Pack": "8c1a9231f999578ea51569ee58ab2db7acc73ae10930c11731db748083ef2b0c",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.8189,
+      "fracao_silhueta_diferente": 0.02172,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "pantano",
+      "arte": "vangogh",
+      "sha256Pack": "1f083938bdac8a910e1509345bc8fe2dfa880087f78e30d6b0206f74100b151e",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.2898,
+      "fracao_silhueta_diferente": 0.02158,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 5,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "cozy",
+      "sha256Pack": "6707c55475069129df3113f4d00b4b603ce272d28f9df4b3f10c31f4f317c9ff",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.2188,
+      "fracao_silhueta_diferente": 0.13356,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "iso",
+      "sha256Pack": "e413a09500bffeb6c14faecea9376cf14bd438663fd04268ba6e268811c7ecd9",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.5709,
+      "fracao_silhueta_diferente": 0.18654,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "needlefelting",
+      "sha256Pack": "ab14b9198bef6159adc0a224e53aad6d613ed5323e998908b42a8e4688329dc8",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0245,
+      "fracao_silhueta_diferente": 0.04914,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 16,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "papercutout",
+      "sha256Pack": "5778803f3247d42d003a3333f271d5244c4a800f8dbefbc9229b5a47539bc26e",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.3272,
+      "fracao_silhueta_diferente": 0.19901,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "pixel",
+      "sha256Pack": "cb61fe64480c5c2252d148595a65afc84e060aa2dc6782b204f6e7bcf579fa18",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.674,
+      "fracao_silhueta_diferente": 0.00164,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 17,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "postapoc",
+      "arte": "vangogh",
+      "sha256Pack": "6e6518cf0b4fc1527c158a166a372975e478a585178a8449027398a217e7e32b",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.855,
+      "fracao_silhueta_diferente": 0.10191,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "praia",
+      "arte": "aqua",
+      "sha256Pack": "8a950435f3c0e7a52da4b369ad04f8b3f7ef41ab78751c8ed4f837e15c9ce144",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.1757,
+      "fracao_silhueta_diferente": 0.03653,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "praia",
+      "arte": "pixel",
+      "sha256Pack": "eea23d27984212f30467ff3fdb824dd8a011f9a9c476a72fe984eea6c50ad4cc",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.1064,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "praia",
+      "arte": "ukiyoe",
+      "sha256Pack": "27bbc9c7a8ba97ee34257efa75d1cacba88da55b8816459b690a020e61563a83",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.2733,
+      "fracao_silhueta_diferente": 0.07749,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "praia",
+      "arte": "vangogh",
+      "sha256Pack": "4ab14034da43c8467b75c652ecc89749353946696ed8cc9d53aaa599b92f5936",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.8179,
+      "fracao_silhueta_diferente": 0.0313,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        688,
+        1536
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "16bits",
+      "sha256Pack": "bc516d172643cb0d9fae247e1e17883d1448ab1fe8c319dbfd8931fdfb812e60",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8854,
+      "fracao_silhueta_diferente": 0.00068,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 9,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "clay",
+      "sha256Pack": "d16c29cdbd85cc609e5da280f66db76eba9fcecd652403b901b6dc2c7ffe686e",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7703,
+      "fracao_silhueta_diferente": 0.06015,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 9,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "papelmache",
+      "sha256Pack": "faa972c61174c2dc1ef2418aef526f3dadf17905dc165eeeea235f054d7e90ba",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9914,
+      "fracao_silhueta_diferente": 0.06078,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 9,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "pixel",
+      "sha256Pack": "f2b421c90444bb3a9a755850034c6a68eaf79bb0a075e481380d235ef9e200ba",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.4748,
+      "fracao_silhueta_diferente": 0.02455,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 9,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "savana",
+      "arte": "clay",
+      "sha256Pack": "eb2d223b4b36c7e77a6cec5f52965278b13bf42bac8c7ebd0188b95fa91e0112",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.588,
+      "fracao_silhueta_diferente": 0.01594,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "savana",
+      "arte": "impressionista",
+      "sha256Pack": "42c4c5b1e8c56ffccf22bd6777ebfcbacc6c1e4e4aae7fb145a24b917e1c6a90",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.5637,
+      "fracao_silhueta_diferente": 0.04948,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "savana",
+      "arte": "papelmache",
+      "sha256Pack": "7a5d32ba3c4223de562e72b3ce17fe2d24746ac3c38497afeb89481f3bd5a9af",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.97,
+      "fracao_silhueta_diferente": 0.10351,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "savana",
+      "arte": "pixel",
+      "sha256Pack": "b61b1e13f6414e199d11591a90b5f57b120fd40ee3d751b7e6415b6f6b331f43",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.6541,
+      "fracao_silhueta_diferente": 0.00368,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "savana",
+      "arte": "point",
+      "sha256Pack": "417127d28981a9989fd2e3c2396763fc9b6250301515c020fe76cdfbf3b64018",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 5.1763,
+      "fracao_silhueta_diferente": 0.08854,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "savana",
+      "arte": "rupestre",
+      "sha256Pack": "c3dea723bfd2014023975deb37db64a68fbd05ec38a7eee526d9d6788780773c",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.3428,
+      "fracao_silhueta_diferente": 0.11993,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "savana",
+      "arte": "ukiyoe",
+      "sha256Pack": "e0f963c2807bdacdc057d9451c85b02a8e7dd06e3854ce5446cbfc961e18b226",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.5058,
+      "fracao_silhueta_diferente": 0.09868,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "tanque",
+      "arte": "needlefelting",
+      "sha256Pack": "f3bc6907d132f097da9ec993510923f20dcba5cf82d3a2ab869eb8e0a69fc5f0",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8884,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "tanque",
+      "arte": "pixel",
+      "sha256Pack": "486124ff49878f1c9766d971ffd88410d1df3422a0568290e25d2af3be21838a",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.4127,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "tanque",
+      "arte": "pixelart",
+      "sha256Pack": "664c6a503bf9fdc46c645936b705cfbb4b7ff1cb271f5d334629cfc6952b2f6a",
+      "dimensoes": [
+        688,
+        1536
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9794,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": false,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": null,
+      "luzes_fonte": null,
+      "fumaca_fonte": null,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "templo",
+      "arte": "clay",
+      "sha256Pack": "9cd341802f336ef01211acb49e405b30f81cb09299db6757c56423f0614e7a2b",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.8702,
+      "fracao_silhueta_diferente": 0.01836,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "templo",
+      "arte": "cozy",
+      "sha256Pack": "325d9a6d95da26127405f610feaff6ffdc2eb5d1a74165e7b9cbfe8125abf2d1",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9239,
+      "fracao_silhueta_diferente": 0.01697,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "templo",
+      "arte": "lowpoly",
+      "sha256Pack": "d88965197cd9c15feffbe6f714eb413c2c0006bd03ac1a7005f9ee5c1ba99c69",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.5898,
+      "fracao_silhueta_diferente": 0.08917,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 3,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "templo",
+      "arte": "pixel",
+      "sha256Pack": "6be3b79174addb5d01e28c5ba6079104882120ec83309363f968e375cd1982fb",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.6821,
+      "fracao_silhueta_diferente": 0.0005,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "templo",
+      "arte": "point",
+      "sha256Pack": "e52e5acd7dcc0d4be6de1a08eeafb7387210fb99e2876b8ab2368592a86733ff",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 4.3657,
+      "fracao_silhueta_diferente": 0.02484,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "templo",
+      "arte": "point2",
+      "sha256Pack": "004c67f29cbfda44c35261695e047a041437cb95a299a5e71fd1842a6fce28c4",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 5.7304,
+      "fracao_silhueta_diferente": 0.06892,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "templo",
+      "arte": "ukiyoe",
+      "sha256Pack": "10b54d725d576ee01733f67dd5726db6e6d911b4d245897a9fe27a7eb15c3d80",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.9258,
+      "fracao_silhueta_diferente": 0.02171,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "templo",
+      "arte": "vivid",
+      "sha256Pack": "62f3ba9f75e9e74a1a700a0517af8df56d5632ec9575b7aa28b56ddb2817e47c",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7839,
+      "fracao_silhueta_diferente": 0.06514,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 4,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "trincheira",
+      "arte": "16bits",
+      "sha256Pack": "30fee50856f6ab5e12234325dfff1c76d79beb48eb7d67f89ed55963855baf1f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0105,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 1,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "trincheira",
+      "arte": "8bits",
+      "sha256Pack": "19f39e37307cf370192429c9ddd67bba1d4384a933b2e8232c417215ffe3509f",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0523,
+      "fracao_silhueta_diferente": 0.03196,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 1,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "trincheira",
+      "arte": "clay",
+      "sha256Pack": "683f9a7328a13605a882c0643c64debd6e1d618165033d5808fcb0230982cfeb",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.6202,
+      "fracao_silhueta_diferente": 0.03087,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 1,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "trincheira",
+      "arte": "pixel",
+      "sha256Pack": "d4ddb1cfaa77b0a33a2a388aceffe4ed3918105158d0dddf48ba639c7fa12339",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.3929,
+      "fracao_silhueta_diferente": 0.01545,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 1,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "vale",
+      "arte": "cartoon",
+      "sha256Pack": "838a3e916bcec50d4fffebb28f1cad276e76e2f41bb37c83e4311fc08f7252b4",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.0998,
+      "fracao_silhueta_diferente": 0.05133,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 23,
+      "fumaca_fonte": 3,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "vale",
+      "arte": "clay",
+      "sha256Pack": "57484cb4d2cf160144f7203e1d9e63d8ce2ec773ca47dbaba86da5b488337bc3",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7438,
+      "fracao_silhueta_diferente": 0.06631,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 23,
+      "fumaca_fonte": 3,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "vale",
+      "arte": "impressionista",
+      "sha256Pack": "0e9eabb995c077c19a94e133c63bd469690bd1b1fd4f2a5cc0c58d70b08da10a",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.6362,
+      "fracao_silhueta_diferente": 0.04639,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 23,
+      "fumaca_fonte": 3,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "vale",
+      "arte": "lowpoly",
+      "sha256Pack": "10c1d197e8d84831aac26d04cd39aefad6b1a4acc8112bd607d91652a80d49ab",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7204,
+      "fracao_silhueta_diferente": 0.01249,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 23,
+      "fumaca_fonte": 3,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "vale",
+      "arte": "papercutout",
+      "sha256Pack": "73987a7509bee00d7b312c698e660df57b4b86b466bfa1ac46b3d1bb9d5d73c3",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.9328,
+      "fracao_silhueta_diferente": 0.01316,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 23,
+      "fumaca_fonte": 3,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "vale",
+      "arte": "pixel",
+      "sha256Pack": "231a7b487230d656df83e20a7f8623479810566295dcc6bfdb00f30816a031a5",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7878,
+      "fracao_silhueta_diferente": 0.00045,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        1086,
+        1448
+      ],
+      "luzes_fonte": 23,
+      "fumaca_fonte": 3,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "aqua",
+      "sha256Pack": "6bc0ccd1d454dca7c6b272dcd8389f2544125277206f432cf947ab9acbaa09b3",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.3738,
+      "fracao_silhueta_diferente": 0.00838,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "pixel",
+      "sha256Pack": "fcc9c76724926f951ae3358316fe474d5c812ba856f34e91730cf6fa21c8182b",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 1.7255,
+      "fracao_silhueta_diferente": 0.0,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "ukiyoe",
+      "sha256Pack": "2f0d59c3933bb1ff80195464a9b9a6d383a52bbbc744ecdef67276da169ef911",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 2.8991,
+      "fracao_silhueta_diferente": 0.0269,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "vangogh",
+      "sha256Pack": "bd630c0bc286755375ae62ac35120c8c1e5389ab9a20013e7fb4d7f9701b4fb3",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "fonte_corresponde_ao_pack": true,
+      "erro_medio_RGB_fonte_pack": 3.3309,
+      "fracao_silhueta_diferente": 0.00819,
+      "mapa_proprio_fonte": true,
+      "mapa_proprio_no_pack": false,
+      "dimensoes_mapa_fonte": [
+        841,
+        1870
+      ],
+      "luzes_fonte": 0,
+      "fumaca_fonte": 0,
+      "ajuste_anterior": false,
+      "aceite_visual": "não inferido"
+    }
+  ]
+}

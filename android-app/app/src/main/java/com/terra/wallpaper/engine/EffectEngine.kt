@@ -96,6 +96,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
 
     // ── Marcação da cena (luzes/fumaça mapeadas à mão) ──────────────
     private var marca: DadosMarcacao = DadosMarcacao.VAZIO
+    private var fatorImpactosArte = 1f
     /** Tem luz? A cabana tem as constantes; as outras, o que foi marcado. */
     private fun temLuzes() = cenaCfg.luzesCabana || marca.luzes.isNotEmpty()
     private fun temFumaca() = cenaCfg.chamine || marca.fumaca.isNotEmpty()
@@ -205,6 +206,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         frente = baixado(dArte, "frente") ?: bmp(fp + "frente.png")
         val shaInstalado = dArte?.let { runCatching { File(it, ".sha256").readText() }.getOrNull() }
         val ajuste = AjustesArte.carregar(assets, cenaId, arte, shaInstalado, fundo.width, fundo.height)
+        val ajusteMapa = ajuste?.takeIf { it.mapaConferido }
         ajuste?.bitmap("fundo")?.let { inteira ->
             fundo.recycle(); fundo = inteira; cenaW = inteira.width.toFloat(); cenaH = inteira.height.toFloat()
         }
@@ -213,12 +215,12 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             mascara.recycle(); frente.recycle(); frente = corrigida
         }
         // opcional por ARTE (nem toda cena tem luz pintada) — ver tools/luzes_off.py
-        luzesOff = if (ajuste != null) null else (baixado(dArte, "luzes_off")
+        luzesOff = if (ajusteMapa != null) null else (baixado(dArte, "luzes_off")
             ?: try { bmp(fp + "luzes_off.png") } catch (e: Exception) { null })
         sprites = bmp(estiloCfg.arquivo)
         neve = bmp("neve_acumulo.png")
         neveForte = bmp("neve_acumulo_forte.png")
-        neveMapeada = ajuste?.bitmap("neve")
+        neveMapeada = ajusteMapa?.bitmap("neve")
         nevoa = bmp("nevoa.png")
         bandPixel = try { bmp("bandeira_pixel.png") } catch (e: Exception) { null }
         bandClay = try { bmp("bandeira_clay.png") } catch (e: Exception) { null }
@@ -231,10 +233,10 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         // ZONAS POR ARTE: arte com enquadramento próprio (a cabana doodle bate
         // só 0.58 com a base) não pode usar a zona da CENA — o pingo cairia no
         // lugar errado. Se a pasta da arte tem zonas, ela MANDA.
-        val zonasArte = ajuste?.bitmap("zonas") ?: baixado(dArte, "zonas")
+        val zonasArte = ajusteMapa?.bitmap("zonas") ?: baixado(dArte, "zonas")
             ?: try { bmp(fp + "zonas.png") } catch (e: Exception) { null }
         extrairZonas(zonasArte ?: baixado(dCena, "zonas") ?: bmp(cenaCfg.prefixo + "zonas.png"))
-        carregarProf(ajuste?.bitmap("profundidade") ?: baixado(dArte, "profundidade") ?: baixado(dCena, "profundidade")
+        carregarProf(ajusteMapa?.bitmap("profundidade") ?: baixado(dArte, "profundidade") ?: baixado(dCena, "profundidade")
             ?: try { bmp(cenaCfg.prefixo + "profundidade.png") } catch (e: Exception) { null })
         // luzes e saída de fumaça da MARCAÇÃO da cena (cena sem isso cai nas
         // constantes da cabana no Atlas — ver Marcacao.kt)
@@ -243,14 +245,20 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         // mesma precedência do zonas.png: a marcação da ARTE ganha da cena
         val marcaArte = if (zonasArte != null) DadosMarcacao.ler(assets, fp) else DadosMarcacao.VAZIO
         marca = when {
-            ajuste != null -> ajuste.marca
+            ajusteMapa != null -> ajusteMapa.marca
             dArte?.let { File(it, "zonas.json").isFile } == true -> DadosMarcacao.ler(File(dArte, "zonas.json").readText())
             marcaArte !== DadosMarcacao.VAZIO -> marcaArte
             zonasBaixado != null -> DadosMarcacao.ler(zonasBaixado.readText())
             else -> DadosMarcacao.ler(assets, cenaCfg.prefixo)
         }
         marca = AjustesLuzesArte.aplicar(assets, cenaId, arte, marca)
-        if (ajuste != null) { luzesOff?.recycle(); luzesOff = AjustesArte.apagadas(fundo, marca) }
+        fatorImpactosArte = if (ajusteMapa == null) 1f else org.json.JSONObject(ajusteMapa.json)
+            .optDouble("fatorImpactos", 1.0).toFloat().coerceIn(.1f, 1f)
+        if (ajusteMapa != null) {
+            luzesOff?.recycle()
+            luzesOff = if (ajusteMapa.apagarVidrosDuranteDia && marca.luzes.isNotEmpty())
+                AjustesArte.apagadas(fundo, marca) else null
+        }
         recorteChuva.reset()
         marca.chuva.forEach { recorteChuva.addRect(it.x0, it.y, it.x1 + 1f, it.y + 1f, Path.Direction.CW) }
         recorteTf = null
@@ -279,15 +287,17 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             fireflies.clear()
         }
         abelhas.clear()
-        if (cenaId == "cabana") {
+        if (cenaId in setOf("cabana", "jardim", "lavanda", "esfinge")) {
             repeat(4) {
-                abelhas.add(Firefly(cenaW * (.1f + rnd.nextFloat() * .45f), cenaH * (.78f + rnd.nextFloat() * .13f),
+                val topo = if (cenaId == "jardim") .62f else .76f
+                abelhas.add(Firefly(cenaW * (.08f + rnd.nextFloat() * .80f), cenaH * (topo + rnd.nextFloat() * .14f),
                     rnd.nextFloat() * 6.283f, 14f + rnd.nextFloat()*9f, rnd.nextFloat()*6.283f, 15f))
             }
         }
         carregarRemos(assets, fp)
         vidro = if (!cenaCfg.vidro) null else
-            baixado(dCena, "vidro") ?: try { bmp(cenaCfg.prefixo + "vidro.png") } catch (e: Exception) { null }
+            ajusteMapa?.bitmap("vidro") ?: baixado(dArte, "vidro") ?: baixado(dCena, "vidro")
+                ?: try { bmp(cenaCfg.prefixo + "vidro.png") } catch (e: Exception) { null }
         escorridos.clear(); grudadas.clear()
         if (vidro != null) initEscorridos()
         pronto = true
@@ -451,6 +461,8 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         neveMapeada?.recycle(); neveMapeada = null
         if (::nevoa.isInitialized) nevoa.recycle()
         aoMask?.recycle(); aoMask = null
+        vidro?.recycle(); vidro = null
+        vidroBmp?.recycle(); vidroBmp = null; vidroCv = null
         lmBmp?.recycle(); lmBmp = null; lmCv = null
         luaBmp?.recycle(); luaBmp = null; luaCv = null
         cadenteBmp?.recycle(); cadenteBmp = null; cadenteCv = null
@@ -654,7 +666,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         // Tint da hora (multiply) sobre tudo. De noite, numa cena COM luz
         // mapeada, o mesmo multiply passa a ser o MAPA DE LUZ — é o que acende
         // a parede em volta do lampião em vez de só somar brilho por cima.
-        val tc = tintColor(estado.hora)
+        val tc = IluminacaoAmbiente.ajustar(cenaId, escuro, tintColor(estado.hora))
         if (escuro >= 0.12f && marca.luzes.isNotEmpty()) {
             desenharMapaLuz(canvas, tf, escuro, ts, cw, ch, tc)
         } else if (tc[0] != 255 || tc[1] != 255 || tc[2] != 255) {
@@ -705,7 +717,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         updateFireflies(dt)
         for (f in abelhas) {
             f.ang += sin(f.fase * .13f) * dt
-            VooParticulas.avancar(f, dt, cenaW*.08f, cenaH*.76f, cenaW*.60f, cenaH*.93f)
+            VooParticulas.avancar(f, dt, cenaW*.05f, cenaH*(if(cenaId=="jardim") .60f else .74f), cenaW*.95f, cenaH*.94f)
         }
         updateCadente(dt, escuro)
         updateFumaca(dt)
@@ -1126,8 +1138,8 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         c.restoreToCount(save)
     }
     private fun updateImpactSpawners(dt: Float) {
-        roofAcc += estado.roofRate * cenaCfg.taxaParcial * dt
-        lakeAcc += estado.lakeRate * cenaCfg.taxaCompleto * dt
+        roofAcc += estado.roofRate * cenaCfg.taxaParcial * fatorImpactosArte * dt
+        lakeAcc += estado.lakeRate * cenaCfg.taxaCompleto * fatorImpactosArte * dt
         while (roofAcc >= 1) { spawnImpact(roofPts, Atlas.seqTelhado); roofAcc -= 1 }
         while (lakeAcc >= 1) { spawnImpact(lakePts, Atlas.seqLago); lakeAcc -= 1 }
     }
@@ -1311,7 +1323,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     }
     private fun initStars() {
         stars.clear(); val r = Random(20260704)
-        val ceuAlt = cenaH * 0.13f               // estrelas no céu alto da cena
+        val ceuAlt = cenaH * (if (cenaId == "esfinge") .46f else .13f)
         for (i in 0 until 90) {
             val twinkle = r.nextFloat() < 0.4f
             stars.add(Star(r.nextFloat() * cenaW, r.nextFloat() * ceuAlt + 8,
@@ -1504,6 +1516,8 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         if (escuro < 0.15f) return
         pSprite.xfermode = null
         for (s in stars) {
+            // Estrela baixa continua atrás da pirâmide/folhagem da arte ativa.
+            if (!ceuLivre(s.x, s.y, 4f)) continue
             var a = s.base * escuro
             if (s.twinkle) a *= 0.45f + 0.55f * (0.5f + 0.5f * sin(ts / 1000f * s.vel + s.fase))
             if (a < 0.02f) continue
@@ -1549,7 +1563,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         pSprite.xfermode = null; setA(pSprite, 1f)
     }
     private fun desenharAbelhas(c: Canvas, tf: Tf, escuro: Float) {
-        if (abelhas.isEmpty() || !estado.premium || escuro > .12f || estado.clima != "seco" ||
+        if (abelhas.isEmpty() || !estado.premium || escuro > .12f || estado.clima == "chuva" ||
             estado.temp < 14f || estado.vento > 20f || estado.nevoa > .5f) return
         val s = max(.6f, tf.s)
         for (f in abelhas) {
@@ -1557,9 +1571,19 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             pFill.xfermode=null; pFill.color=Color.argb(180, 230, 243, 255)
             val asa=1.2f+1.4f*kotlin.math.abs(sin(f.fase))
             c.drawOval(x-2*s,y-asa*s-2*s,x+2*s,y,pFill)
-            pFill.color=Color.rgb(244, 194, 54); c.drawOval(x-2.6f*s,y-s,x+2.6f*s,y+s,pFill)
+            pFill.color=if(cenaId=="esfinge") Color.rgb(86,80,64) else Color.rgb(244, 194, 54)
+            c.drawOval(x-2.6f*s,y-s,x+2.6f*s,y+s,pFill)
             pFill.color=Color.rgb(52, 42, 28); c.drawRect(x-.5f*s,y-s,x+.5f*s,y+s,pFill)
         }
+    }
+    private fun ceuLivre(x: Float, y: Float, raio: Float): Boolean {
+        if (!::frente.isInitialized || frente.isRecycled) return false
+        val x0=(x-raio).toInt(); val x1=(x+raio).toInt()
+        val y0=(y-raio).toInt(); val y1=(y+raio).toInt()
+        if (x0<0 || y0<0 || x1>=frente.width || y1>=frente.height) return false
+        return Color.alpha(frente.getPixel(x.toInt(),y.toInt()))<64 &&
+            Color.alpha(frente.getPixel(x0,y0))<64 && Color.alpha(frente.getPixel(x1,y0))<64 &&
+            Color.alpha(frente.getPixel(x0,y1))<64 && Color.alpha(frente.getPixel(x1,y1))<64
     }
     private fun updateCadente(dt: Float, escuro: Float) {
         if (escuro < 0.5f || !estado.premium) { cadente = null; cadenteTimer = 6f; return }
@@ -2055,6 +2079,9 @@ class EffectEngine(val estado: SceneState = SceneState()) {
      *  que tipo — ver [LuzCena.modo]. Porte do index.js. */
     private fun luzOsc(l: LuzCena, ts: Long): Float {
         val t = ts / 1000f
+        if (l.modo == "fenda") {
+            return .35f + .025f * sin(t * 1.1f + l.vx)
+        }
         if (l.modo == "aleatoria") {
             return luzAleatoria(l) * (0.85f + 0.15f * sin(t * 1.3f + l.vx))
         }
@@ -2357,7 +2384,14 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             val dw = sp.w * tf.s * l.esc; val dh = sp.h * tf.s * l.esc
             c.save(); c.translate(tf.ox + l.x * tf.s, tf.oy + y * tf.s)
             c.rotate(Math.toDegrees(l.rot.toDouble()).toFloat())
-            blit(c, sp, -dw / 2, -dh / 2, dw, dh, pSprite); c.restore()
+            if (cenaId == "lavanda") {
+                pFill.xfermode = null; pFill.color = Color.argb(205, 156, 112, 204)
+                val raio = max(1f, dw * .22f)
+                c.drawOval(-raio, -raio*.55f, raio, raio*.55f, pFill)
+            } else {
+                blit(c, sp, -dw / 2, -dh / 2, dw, dh, pSprite)
+            }
+            c.restore()
         }
     }
     /**

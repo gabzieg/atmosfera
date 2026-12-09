@@ -1,0 +1,3522 @@
+{
+  "data_cliente": "2026-12-08 America/Sao_Paulo",
+  "gate": "testDebugUnitTest lintDebug assembleDebug",
+  "resultado": "BUILD SUCCESSFUL",
+  "testes": {
+    "tests": 155,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 30
+  },
+  "lint": {
+    "Error": 0,
+    "Fatal": 0,
+    "Warning": 53,
+    "Hint_XML": 4,
+    "resumo_Gradle": "53 warnings, 2 hints; baseline preservado"
+  },
+  "baseline_alterado": false,
+  "revisao_independente": "sem P1/P2 após correção de continuidade do luar e descarte de vidro",
+  "apk_verificacao": {
+    "bytes": 133655030,
+    "sha256": "43dcd6bbc3696a019639564a70ddaa35a7e7ca6e713d6d3703a0d01fa1fb4a93",
+    "assets_conferidos": 698,
+    "assets": [
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__aqua/ajuste.json",
+        "bytes": 1040,
+        "sha256": "bd5f9309a66775998f1a64a4564cc30cd33a4e29cbaf6211b880bb8f2bd15962"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__aqua/profundidade.png",
+        "bytes": 100663,
+        "sha256": "f4eb778709a73c27ee2e6d61736da684678469d7ff3716e648d64889a6af420d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__aqua/silhueta.png",
+        "bytes": 15406,
+        "sha256": "80ce282ae3e7e13a963c74f4aa0431db08b7720c7a4f6db17e2103d3c0a2ef4a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__aqua/zonas.png",
+        "bytes": 6940,
+        "sha256": "eb9452a899de7283d53b4463c31b3f5b7a625db15df42f229ff0e8a0bf8f8f9c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__pixel/ajuste.json",
+        "bytes": 881,
+        "sha256": "928b43bfe3a5dd084abc95d397a20acd04f600793dd4337c788bf4b9062d3665"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__pixel/profundidade.png",
+        "bytes": 82010,
+        "sha256": "6ab937549e2f02bab2971bab46e372156c44c4133e7ecf5f9139d0e13d48a173"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__pixel/silhueta.png",
+        "bytes": 8278,
+        "sha256": "ac9d9d9941dbdef73ab5ee00b02d5729a3879519c49b9e7a98cd12459825af90"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__pixel/zonas.png",
+        "bytes": 6870,
+        "sha256": "5195180f075a08bdf5178ec682a9f544da9cb22aa2426587fa573004b5c014f8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__ukiyoe/ajuste.json",
+        "bytes": 1043,
+        "sha256": "fceec728256774370309cabfb0607104a70f588b63f5df4167ae18eac19e49e7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__ukiyoe/profundidade.png",
+        "bytes": 91679,
+        "sha256": "3c290135795da48c96ecc4f6bcf09c2aceccefae48727d65fe659a98bd9dfbac"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__ukiyoe/silhueta.png",
+        "bytes": 13007,
+        "sha256": "eb229aa1a05447a6222cd72cd6ccbb153b9986111ef43ad338cfa35e642fb65f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__ukiyoe/zonas.png",
+        "bytes": 6565,
+        "sha256": "11c95d90737187fe134356b4ee4ec05a02422d0f3108de0198e93d52fcb24216"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__vangogh/ajuste.json",
+        "bytes": 1038,
+        "sha256": "50e237da88629afd6a4744d622dab6481ed95d6694b332e15decf453dbba84a2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__vangogh/profundidade.png",
+        "bytes": 98975,
+        "sha256": "e691ce83bc43a89c472559115cb4dee3adbbe0d497682bce8290039b6d0aa247"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__vangogh/silhueta.png",
+        "bytes": 13248,
+        "sha256": "857d81cd5172aba84647823fad5d4e053fbe5de6090cdc13232507cf60661ac8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/aldeiajapao__vangogh/zonas.png",
+        "bytes": 6878,
+        "sha256": "70238d20c1395885105c2debaa26573b2e7201e5a465e8bb6f50e7a0f00c156f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__aqua/ajuste.json",
+        "bytes": 44144,
+        "sha256": "6583c9c467202913e2d7c166b7640b45386c734452dd183ab41f8e1efbd62877"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__aqua/profundidade.png",
+        "bytes": 81958,
+        "sha256": "8a54af87e690b1b29480a443f45973780642d35361567b94af70bf74931741b3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__aqua/silhueta.png",
+        "bytes": 9365,
+        "sha256": "66783309d91f0d49d5794f56763a22559399915772acea39fc5417f1deca3182"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__aqua/vidro.png",
+        "bytes": 12049,
+        "sha256": "62af39463937947d914ca0e4792465b95ba4d10ecb751eac308d6ece5dfbfbae"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__aqua/zonas.png",
+        "bytes": 11241,
+        "sha256": "6af64e8d2cd6feb582074d9ec516638cb67c545fa9e2fbd48ab93a71fae26999"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__clay/ajuste.json",
+        "bytes": 45278,
+        "sha256": "e6d6831ff73700598b2e720a1443a6df327d5a08bddd32c58689935bfe40599b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__clay/profundidade.png",
+        "bytes": 83280,
+        "sha256": "5da6477872c1df075170037b4f413c8b0aa8918a7fd049b14833540cf8f4526c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__clay/silhueta.png",
+        "bytes": 8425,
+        "sha256": "addef39579b32e938d80029a5e543be1dc2c5a9bedd57b3058a67f092a7032ff"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__clay/vidro.png",
+        "bytes": 11964,
+        "sha256": "6cb8816d5e741ba3eaf14fc621e2c2a4ea6d62d3af2e53d729036d329ef5ec0b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__clay/zonas.png",
+        "bytes": 11136,
+        "sha256": "9f8305e7b6e818771df6940023ff25d4096ba40d895b3a7d333ed4c8c2ca1ff1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__pixel/ajuste.json",
+        "bytes": 43718,
+        "sha256": "83adba3fcd0cebf08f4233625c7eae42376e6e3aea393a7688f3b28bddbe989b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__pixel/profundidade.png",
+        "bytes": 70060,
+        "sha256": "89240ae95a26b954e1bd9c8073ddb6da0277969f0bb2b705e198ccf645d037d0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__pixel/silhueta.png",
+        "bytes": 5223,
+        "sha256": "8ddd32eb6b3076bdb0bacd237043ec597380d6329703348dc95c86c4ce90c32c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__pixel/vidro.png",
+        "bytes": 11973,
+        "sha256": "0e012f2f400ce2fe0b107be4de43603ca10bf127d3c35270ff6119eda9be3bbe"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__pixel/zonas.png",
+        "bytes": 11742,
+        "sha256": "7352b5649c359338d8bc41fda043445729baa32eba9d422e936aabe230adbef7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__ukiyoe/ajuste.json",
+        "bytes": 42034,
+        "sha256": "f34228b5869eca640a2188cfdeefdbd5c41015ddbff5f6fc43eca4be74cf06e7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__ukiyoe/profundidade.png",
+        "bytes": 77999,
+        "sha256": "108874a39ecf4f789a350cfcb696b22afc6be41ff72e2f3b81e9d903022dc061"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__ukiyoe/silhueta.png",
+        "bytes": 10364,
+        "sha256": "db8878d971b345cfee6957a8c52d29c93999e8cc23ca252ba5b8bf2279e80355"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__ukiyoe/vidro.png",
+        "bytes": 11823,
+        "sha256": "0a6ac01921466b6bcad37da3965d56dd2297af6bae0907c1553e479b7174550a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__ukiyoe/zonas.png",
+        "bytes": 11134,
+        "sha256": "d18d9912a74b4ff17c1d35b4bc8b6d0b7dab467aaf7497f8ff43907278359f4c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__vangogh/ajuste.json",
+        "bytes": 45359,
+        "sha256": "d602f7f174e84248e62eec6bbb839bde7e46b3d020d5eeb937c3b79be8a54fd0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__vangogh/profundidade.png",
+        "bytes": 90012,
+        "sha256": "e6af4750ba15c12080303ffa4bf2daf9a6f534cb053f7d7604585c093a3f2f73"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__vangogh/silhueta.png",
+        "bytes": 10511,
+        "sha256": "1e470251127931462dd5c192f8017e31feef8111653c1c46c8ab1f115f397364"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__vangogh/vidro.png",
+        "bytes": 12049,
+        "sha256": "d00b38a6797cf5ca5285f27c8dc56f45a45fa4523bfff81e27ed1d131feb244e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/apefino__vangogh/zonas.png",
+        "bytes": 11675,
+        "sha256": "d85a60769933ad543358ed8815586ef3987901e7518761c3d93379c3cd2b730f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__clay/ajuste.json",
+        "bytes": 1840,
+        "sha256": "86b0463a54a3aaf2d41a8f348eded356eaf4ebdac58bc1afe939ce2005fc7d4e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__clay/profundidade.png",
+        "bytes": 100910,
+        "sha256": "b426fb9a661c09645b7022223eb6fa318ef644ca6b16e8f817db7397bb182e2b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__clay/silhueta.png",
+        "bytes": 12321,
+        "sha256": "4b24061aa74354dcd67292ab8067ad6b900f53811f779cf7e5b716697b14b13c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__clay/zonas.png",
+        "bytes": 7942,
+        "sha256": "5a402c6ed2b373151ee8678f574396b26df75b541bf594130ee89462d7c7e686"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__papelmache/ajuste.json",
+        "bytes": 1856,
+        "sha256": "427db0d8809b46380d89275c1e27bfd7b372271080c2ebe38036dce6aeedd0f9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__papelmache/profundidade.png",
+        "bytes": 100937,
+        "sha256": "7b977ad1e7e74c0ddad552c5351e6b00e48a1c73c6709bfebff3c434f475ac6e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__papelmache/silhueta.png",
+        "bytes": 14568,
+        "sha256": "5409a46cb6a88046e0d10793b77cd36fec22a98b15e67e7a21a35d0e7ce7ab57"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__papelmache/zonas.png",
+        "bytes": 7528,
+        "sha256": "f59cff6051df479de96b57f48f105ed39a417d44bc6601fd36c211cbf30f8565"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__pixel/ajuste.json",
+        "bytes": 1741,
+        "sha256": "779290b3494f03e6612b38593cbf7e912466cfa2c358002f5c35929a6827a79b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__pixel/profundidade.png",
+        "bytes": 74912,
+        "sha256": "1bc8ba1695c151cada93fa80c607716ee52822cdeb9b6f6ab322353ef3393a44"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__pixel/silhueta.png",
+        "bytes": 7673,
+        "sha256": "a69e29bc3a9ef6340b3c0096d8a29f37113080ec7d9ccf2ff9e37b1c7abac554"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__pixel/zonas.png",
+        "bytes": 7947,
+        "sha256": "4c0fe8b4234e302314a0a5620cf4ee417819a6cfcfdf2644421027634bfcb9c5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__pixel2/ajuste.json",
+        "bytes": 1846,
+        "sha256": "cf0cb1a689369bff1cd462beee62aa5a57f47d8dd269fb3b2d50d6b43d79498b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__pixel2/profundidade.png",
+        "bytes": 96013,
+        "sha256": "93e54cf75ed468cd40fc4dd7836bc4f45d964345d44ad00c1f5ef8a6281134d4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__pixel2/silhueta.png",
+        "bytes": 17815,
+        "sha256": "3d40d105a53751c10d560b3d2f17f68a50311c661bcb63cd4624a27af7a1f2f0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/babilonia__pixel2/zonas.png",
+        "bytes": 7714,
+        "sha256": "11fb853ef13b66017981af450c7c1dad0d6711c58873deb7ec5e5fe4d67b9c7e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__aqua/ajuste.json",
+        "bytes": 662,
+        "sha256": "8b42842dcd475f7504cac54df790fad1c57fde7b2d7bdee04dbc84ddd96040fa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__aqua/profundidade.png",
+        "bytes": 85008,
+        "sha256": "3b7b4f0eb4469157079a85b372f260c53de4ea6739fa923d06fc362c332279b1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__aqua/silhueta.png",
+        "bytes": 15165,
+        "sha256": "7dc84d0a87ff941ef5e9861eaaf7c40f6eab31fa2ee596125380fd4dd50d7ca2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__aqua/zonas.png",
+        "bytes": 9011,
+        "sha256": "f82c0bed1660c0327f5695c0da2a1ae9bcc94946a23ef0568c2fa7964a83e804"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__papelmache/ajuste.json",
+        "bytes": 662,
+        "sha256": "cec94441cb165219c5efa8959e8e2d810e15ed49617d1226545f386fc8356290"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__papelmache/profundidade.png",
+        "bytes": 83526,
+        "sha256": "963c92d95ca81b55874bdc9fad2dd62e389cf6d46b70423513f2ce361408ff07"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__papelmache/silhueta.png",
+        "bytes": 14223,
+        "sha256": "8b9675efc091195ce90dac10ae3b12df98882ac6994200b86c6761a8a15f529e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__papelmache/zonas.png",
+        "bytes": 8869,
+        "sha256": "9e7a2a45f3bf0b598ee5cf7288c55677c75c50d3a8aa9da4440df6c7e7523dca"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__pixel/ajuste.json",
+        "bytes": 661,
+        "sha256": "b4ecfcb967f28e99a82ff9b88de8a5b1a3eb57e453966ee562d8662e103f33b9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__pixel/profundidade.png",
+        "bytes": 68122,
+        "sha256": "23b6d65ed8b34ea45417952eda464089fb02fc33cbda4c06260d339992747fb4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__pixel/silhueta.png",
+        "bytes": 6801,
+        "sha256": "0b9600acac6e5496ddcbc5e18a857d65b4723c3f6bb9db4d0da2a153caea77d3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__pixel/zonas.png",
+        "bytes": 8959,
+        "sha256": "9ea66d064a31b60617f8b43d15c38e46288e1ebf8b503ad920b1a92b9810a89c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__ukiyoe/ajuste.json",
+        "bytes": 661,
+        "sha256": "2a46192c05ac67f7684261b996c294351a0ea345a13c6e9463920204da3cc848"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__ukiyoe/profundidade.png",
+        "bytes": 84556,
+        "sha256": "61d6eba4174e7fd02c8202c55f94f67ce85c16f60ae89f8319297fd184650f25"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__ukiyoe/silhueta.png",
+        "bytes": 14738,
+        "sha256": "dc81e4b162830ac0bc5753f4390b9c5a66ffc1214e5f55412f64b3d974e36cdc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__ukiyoe/zonas.png",
+        "bytes": 9004,
+        "sha256": "24b6aa21cc353e718d30156a302e9178f6676280bafc45f9efb300d0a010ce19"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__vangogh/ajuste.json",
+        "bytes": 662,
+        "sha256": "a51315e78c0c1d235687824a9ba1a8ad61dc6a2ff5dec7eb8cc5d617e9507802"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__vangogh/profundidade.png",
+        "bytes": 87619,
+        "sha256": "95e5de6f8e0428d205e3240767ccd69f9521932a5aba2226e3e42780e992ce5c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__vangogh/silhueta.png",
+        "bytes": 14772,
+        "sha256": "c45cd7eb43967206c7c6f42dba980445022c2feaa24b217ab145c402795d05d4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/baobas__vangogh/zonas.png",
+        "bytes": 9320,
+        "sha256": "7f94206182c8ec1390d4176685037709d9cd57700f1a258e8ea72af764023d99"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__chibi/ajuste.json",
+        "bytes": 1689,
+        "sha256": "ab95ddf95a09b5b3f699168d56a44b1cc91c503ca550589a769e4ed4c47bdab6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__chibi/profundidade.png",
+        "bytes": 71382,
+        "sha256": "aed005a89c81543f2cc315fbe25188d4b3bde96c9b4e5bb2e5cdb82d12e7eecd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__chibi/silhueta.png",
+        "bytes": 13824,
+        "sha256": "b6483b6b1cb644d927c4cd106c355b400d65202b2255ee68bd8abf8470ce8c59"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__chibi/zonas.png",
+        "bytes": 9536,
+        "sha256": "889b843529d59315951bdcb6a2d3129b3ff9cbca02dab4b708c492157791276b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__impressionista/ajuste.json",
+        "bytes": 1682,
+        "sha256": "c8488367495d9fa9b3d4843e21615ecf203c74531b8df0d0415d98ed626c5fe6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__impressionista/profundidade.png",
+        "bytes": 70407,
+        "sha256": "e68a92cc77904cc205bf14e05a0fd7c4f6ae614fd6ab3c1d840b27f5d2498cff"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__impressionista/silhueta.png",
+        "bytes": 12343,
+        "sha256": "ba2df02f94f42d62d5d3d9f8f779fc8b42285730c66ec0f17e51c841a26ebf56"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__impressionista/zonas.png",
+        "bytes": 9460,
+        "sha256": "b47fd2dae41dd9bd7ee9d5e25cbf103436c6b16934d9a8b6745c182ad37b6cf3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__kodomo/ajuste.json",
+        "bytes": 1684,
+        "sha256": "4d77291bc58696019c812c0f11ced4f993386aaa5c4315ba843436b470457bf3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__kodomo/profundidade.png",
+        "bytes": 73734,
+        "sha256": "9f9f09afeec3ac81c5af2322624965cc9956de0e99e629a344dae22645d7afb7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__kodomo/silhueta.png",
+        "bytes": 12157,
+        "sha256": "7880be6186e0f7d5332572601b52227ae8a74c35771b40f0703f340f7b010879"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__kodomo/zonas.png",
+        "bytes": 9043,
+        "sha256": "da6f1c8429760d76a65b01edb1e991db675e2128ebc9e67b3b902940a29f80c6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__noite/ajuste.json",
+        "bytes": 1677,
+        "sha256": "5356c15709ed4af673a88037d3be232a2d5adb5d1f9b7f42321afa2de61940fb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__noite/profundidade.png",
+        "bytes": 60992,
+        "sha256": "8923c12616c41270b03f9f115fb29f8f170d9bbdc327dfcebba713ddc81eaafe"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__noite/silhueta.png",
+        "bytes": 10314,
+        "sha256": "6c2c5017816758497b99bdc017eddc414c6a7b0deafb581af99c127bb08f9cc0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__noite/zonas.png",
+        "bytes": 9446,
+        "sha256": "b6db0b84c8ab32e21f38e76db211d59dcfa134def51d10c0b55c7727a136735b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__pixel/ajuste.json",
+        "bytes": 1682,
+        "sha256": "97b5ec58121bb16496920ac049d6cb13f00dc50850cd75c71a4a5dc6d33a1b07"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__pixel/profundidade.png",
+        "bytes": 57600,
+        "sha256": "91ae6c76dd0458d0ae35181227d3805a68dd16e00df9a027820dd9530110147b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__pixel/silhueta.png",
+        "bytes": 7659,
+        "sha256": "3430d3bc84343347bac748713dcfbcaeaa47d2315a599611e62cf07f6fa640f7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__pixel/zonas.png",
+        "bytes": 9387,
+        "sha256": "fa6a97b86da41f3bd6d14bcdb7ae82da9971517e332521ecabce55ddf5d1078e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__seinen/ajuste.json",
+        "bytes": 1689,
+        "sha256": "f8026c37a5fe054dc9b0d3d7e25a70a9cae504d5b678b7d2f1a8a78ef4d5ffe2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__seinen/profundidade.png",
+        "bytes": 74849,
+        "sha256": "1a14b56ac089b7f1d2afd73d50be26431e8e3c94274b6014ef4f5f3b4605c983"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__seinen/silhueta.png",
+        "bytes": 14006,
+        "sha256": "a1850e03ae4989b045d17b900c59064a497b81d5eb13e9c65f4de1323c151b09"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__seinen/zonas.png",
+        "bytes": 9167,
+        "sha256": "bd650feee9789f644f51881b0608d53d0970cbf4a70658a316781138518a5d3a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__ukiyoe/ajuste.json",
+        "bytes": 1683,
+        "sha256": "7dbf1ee7f01623462f57449c7919375940f0324026fc6cd50c7dbc1d1b691d26"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__ukiyoe/profundidade.png",
+        "bytes": 71888,
+        "sha256": "15767c62bbccb4975b81ea657498bf1e9c8b3d982844f8c5a74dbf791c4e21e1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__ukiyoe/silhueta.png",
+        "bytes": 12467,
+        "sha256": "f2b91727eb799babf61d9818c5af5412f9e99571fb7513dfe47e435e86d353af"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/beco__ukiyoe/zonas.png",
+        "bytes": 9473,
+        "sha256": "a33a0859d5212a6ecc2d01cd9cec4687dba52b52aa1e2ccf285c0a2e03a2659e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__aqua/ajuste.json",
+        "bytes": 45715,
+        "sha256": "cb10862df75065c1832746719876bf0693f099a5def909f2f5f0dfa963a1cc20"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__aqua/profundidade.png",
+        "bytes": 52531,
+        "sha256": "0d759dcfc009faf591ba1a8fbc7f94bcaa962140340c0858596db2e73ce73095"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__aqua/silhueta.png",
+        "bytes": 10981,
+        "sha256": "984d5d508d2406fd070b55a97afe332b1b957ef62501441bcee2e9e6da7822d1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__aqua/vidro.png",
+        "bytes": 13484,
+        "sha256": "927d1704a4cea4254f7a4a6ed38bc74a69f6bd789a0918af46c1dbf062c72b09"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__aqua/zonas.png",
+        "bytes": 11054,
+        "sha256": "7f9523bd163096dbd10fb6ff97254c13c500fd8835b2780327044ba80bbe6e0a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__clay/ajuste.json",
+        "bytes": 45647,
+        "sha256": "794f344717a8dde286337e3647c1ccf065ec1a9c66348b215c11d3873e27f37c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__clay/profundidade.png",
+        "bytes": 55111,
+        "sha256": "4144a2433a495eeb5a6b37a849ee13ee707b2f0693a6735618a06d49d119fda6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__clay/silhueta.png",
+        "bytes": 14754,
+        "sha256": "538d6ddd6baf44832009169911d92af5d9a704a961901fd1691a6cc493f0b122"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__clay/vidro.png",
+        "bytes": 13453,
+        "sha256": "ccc06a69554e18644cfeee053db9f4be184eeebd794e89e449b62c6046f6a54b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__clay/zonas.png",
+        "bytes": 12682,
+        "sha256": "77e74b78cf2745019b983a975ec0521f7d76b3fef8496195d284b19e0b3a27d9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__pixel/ajuste.json",
+        "bytes": 45625,
+        "sha256": "5ecb2af46117e1f820a385073d3c53921f3e579913cd7e9786988db41023b54c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__pixel/profundidade.png",
+        "bytes": 47872,
+        "sha256": "648c3cde41640b441d5e720cc641d8d6ae2b849ebbcffdd24c59a0ad79f47527"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__pixel/silhueta.png",
+        "bytes": 7518,
+        "sha256": "bdfb94e149ef6dc7670cff1cfabba635c31527cc30eb0784090a39d8530c6fa9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__pixel/vidro.png",
+        "bytes": 13438,
+        "sha256": "af9a51a26276bef8be3a6f29a80faa4d694a86a938518fa999b1ed435047652b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__pixel/zonas.png",
+        "bytes": 12729,
+        "sha256": "044bd35e8ee58783789802404432dee4dbc36a9bd1cb96a6a60a775a7c3d9854"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__ukiyoe/ajuste.json",
+        "bytes": 45815,
+        "sha256": "e0324e22437f4bcbecd1ea181d5bcefb296606260ca1ba8c3b6d72135be23708"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__ukiyoe/profundidade.png",
+        "bytes": 53438,
+        "sha256": "786e0532ed58a9d18a213845377912f31beafe50cbfed12e8160c27b625db64b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__ukiyoe/silhueta.png",
+        "bytes": 12602,
+        "sha256": "b3c0d9ebb3d2087fd13543ad38aabf92155b676d34a57f873a5d55c4f24e3330"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__ukiyoe/vidro.png",
+        "bytes": 13511,
+        "sha256": "418e1d8a028a59e430246f3c4c28caa7c6eff0e82517afca572fb051abcbcb2d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__ukiyoe/zonas.png",
+        "bytes": 11602,
+        "sha256": "e7dd11d810701041a977a280b9db5f1892f4b2f3fe5ee5833408da9d941f74c8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__vangogh/ajuste.json",
+        "bytes": 45741,
+        "sha256": "23c486b88b91cfe423e7a50324f00cd2960e2f4d9c4bb265dd9849bc6d67ba74"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__vangogh/profundidade.png",
+        "bytes": 55471,
+        "sha256": "834cf60a0fe5b51ff60a5b875be5cd6ee2accee8a5e751f0d520b04b8f09f9da"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__vangogh/silhueta.png",
+        "bytes": 32800,
+        "sha256": "a71a3431b905d5622716f982f77566c69d49d15d24fc3efe0291e420055249b1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__vangogh/vidro.png",
+        "bytes": 13548,
+        "sha256": "2b2c8bc4ecf9104a8b38811e78c96b00be4eaae6f1aa6ca0a424b1fcd49c4237"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/biblioteca__vangogh/zonas.png",
+        "bytes": 11235,
+        "sha256": "1085f9bb40b29f2ecb3800a4396157479b4f381221b3b4ef13192e2e3540595b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits/ajuste.json",
+        "bytes": 4014,
+        "sha256": "dab6d68830d8a1d69da8364761ffaa3ab544d7832768bcb831efbf4d1a5b7042"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits/neve.png",
+        "bytes": 19972,
+        "sha256": "13c529897a4fe1dc408e3c1bfe07d4665f506aa74b611697e53c8a445984a996"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits/profundidade.png",
+        "bytes": 71518,
+        "sha256": "c3664e406faee1a75ad60f60e824923a4f18b3216cc4aa38257dfd6c9c9c8c5e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits/silhueta.png",
+        "bytes": 13623,
+        "sha256": "e819284178f7bb858b38d12196ba9414c7440f9df443e0091a781f1e87f40c2c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits/zonas.png",
+        "bytes": 7785,
+        "sha256": "2d84d5f5e1c1835510fa58d9abc4d069e1072d01e8c577bd5e6e9155d87ad018"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits2/ajuste.json",
+        "bytes": 4920,
+        "sha256": "bf04e3fb58549729351d1ae582e200c353e7b25beee553dd45dd28167b876301"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits2/neve.png",
+        "bytes": 20497,
+        "sha256": "ef78f226adb3c6e1c9b5fe65c5c9cb633e1a85a2d56523174ab0928b6f481ca0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits2/profundidade.png",
+        "bytes": 71747,
+        "sha256": "920511d63f2c7ee096fea8c67785336cb1df173d7faf81efde817914fef76c13"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits2/silhueta.png",
+        "bytes": 12477,
+        "sha256": "e96aebd7151f502c3000866aee7727d841bad1caa80f96ddd37a58c6501b5cca"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__16bits2/zonas.png",
+        "bytes": 7844,
+        "sha256": "851d81e0e6fffe484097d17d29553485e2e4835a1ab8753d65fab01d68b705e1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__clay/ajuste.json",
+        "bytes": 1901,
+        "sha256": "bab3ca769e51fecb1bfa93cfb7e5c18dfe295a5e4f7dea2e55dcc91f8d994e74"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__clay/neve.png",
+        "bytes": 21145,
+        "sha256": "0499236a85e0a7ce6645b2c6c0c74f1f79f94b22a28d88f3cb3fa426dcc46599"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__clay/profundidade.png",
+        "bytes": 74734,
+        "sha256": "dc411983f8e723d619779c97be5378ef106bb0de10d38007b71467fcc52fbeb3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__clay/silhueta.png",
+        "bytes": 18162,
+        "sha256": "6b76c3b997ee0702167162c6971dd87483c7d99df7bfbc85ca6c28e39656083c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__clay/zonas.png",
+        "bytes": 7272,
+        "sha256": "287b919a9b9c71227e3ea91844fcb85d430e872be7722bd8f1b6465f67e3c23e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__needlefelting/ajuste.json",
+        "bytes": 1754,
+        "sha256": "5b155fc292f2ea6bca88e351b2e2884a13c832c593e9c360dd4ac7fe2c43cf40"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__needlefelting/neve.png",
+        "bytes": 22134,
+        "sha256": "be4e867382875b5395a6f06333eeb14b1f427715a3dcb595cf5cef038c22bc0e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__needlefelting/profundidade.png",
+        "bytes": 72009,
+        "sha256": "21727a3371dd6bfc8ccdbb22bece80bad46f44106c76a680cdb1c02339189a35"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__needlefelting/silhueta.png",
+        "bytes": 19106,
+        "sha256": "af0bb77a8093b45cbe6a8c6407107aee39ecf0e42142142a3fc29e197f8fdd84"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__needlefelting/zonas.png",
+        "bytes": 7138,
+        "sha256": "71b8dc387fc2d260324a44f3bb22c84a6552cceab19043b5868aa3436abb5ec2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__papelmache/ajuste.json",
+        "bytes": 1806,
+        "sha256": "0ce4f64c5902ef7c40462c7916e13b8dc409828b2346adf73e78a2129f147bfa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__papelmache/neve.png",
+        "bytes": 23992,
+        "sha256": "cdcf91af60f69bf7a7582fc32ddcaf44acaa8378a5d58e15ef1e1f0d04b8091f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__papelmache/profundidade.png",
+        "bytes": 70657,
+        "sha256": "730625466025f077b1b37f54b74d96d0584f3f920469cfc4c20df43be6a912cd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__papelmache/silhueta.png",
+        "bytes": 17939,
+        "sha256": "9955f025c9add59ce0dc5b0267dcd2dfb2408b77e4bf99cae8a2e5ab5d06574f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__papelmache/zonas.png",
+        "bytes": 7232,
+        "sha256": "2430ae7d9976b0ff7b9d20955c6418ec6dc76f4aaf04d3e12072dc4a4c491180"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__pixel/ajuste.json",
+        "bytes": 6100,
+        "sha256": "049828bd21737288d0eabdf3c1445d8030ae1ca30636ab0d7cd137fa38aa9960"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__pixel/neve.png",
+        "bytes": 18175,
+        "sha256": "0b59c4d5665c465375ae942d001c5c773c5272737829c2c5fa3a7e2b33ce62de"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__pixel/profundidade.png",
+        "bytes": 73363,
+        "sha256": "30af14fc591bb7f311ca9b5aae6b8be93cef1f13dc7e595ba2e72801809463bb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__pixel/silhueta.png",
+        "bytes": 10504,
+        "sha256": "f861198bcd633e2f56125515c7c3134bcaffb8f504899c3e13d93660c8ebf0a8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/bruxa__pixel/zonas.png",
+        "bytes": 7916,
+        "sha256": "ee4935701b7c94ee540331eb943ee2e0d4afbe10ca77b662bdc78c05f9604c56"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__pixel/ajuste.json",
+        "bytes": 884,
+        "sha256": "80211d7f5894beb79063f9542cf551142df81ba67593d5426573c03e760ff8b7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__pixel/profundidade.png",
+        "bytes": 55000,
+        "sha256": "b81155690c15bbfcf64ab64a478477902b9465dccff14d275c66e9043faa0b07"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__pixel/silhueta.png",
+        "bytes": 7760,
+        "sha256": "ee61fa00f8417d31c50a56e94260117ded05ad3a65dd45ee2ac28adf50e83fa0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__pixel/zonas.png",
+        "bytes": 16809,
+        "sha256": "93e7e18a1287f0863d75ef9f06ac343428e6cf55d6f16737d3778049a02ccde5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__poly2/ajuste.json",
+        "bytes": 373,
+        "sha256": "3fc9327045838ef720735538d25e9ba767671117a1de0a1b5d87741d0c96b0c6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__poly2/silhueta.png",
+        "bytes": 16740,
+        "sha256": "9c9fd08dccabf77a67186cd8f1ad7106b605382b42b6cb94e6462c904b6ed50f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__ukiyoe/ajuste.json",
+        "bytes": 12843,
+        "sha256": "8750d1d31ce8db0e7d454f7093e3193880a1c5a11bb4e9af478eaa1fa3ccde92"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__ukiyoe/neve.png",
+        "bytes": 23492,
+        "sha256": "520cb13c0f797d659da21dc78a63e1881311e032c99d8199d0f53e2671540ce3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__ukiyoe/profundidade.png",
+        "bytes": 11249,
+        "sha256": "8a85564815d58a70537da56eecfe5d1bb48dc8998e4c5d1a0841793372fe83ce"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__ukiyoe/silhueta.png",
+        "bytes": 15745,
+        "sha256": "1353657bc618b7a3aea96f25ac7ee063e666d3f9d444378b703f96475795d8af"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__ukiyoe/zonas.png",
+        "bytes": 7678,
+        "sha256": "8f528ec18a7eb661926d2e66f3657a28a9e375826207b86968436ca2f6e81ab5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__ukiyogpt/ajuste.json",
+        "bytes": 373,
+        "sha256": "6f48104aa7462f8a4aedba31a31aa42c8d8cc77bb7bc284e326db6e64560e1dc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana2__ukiyogpt/silhueta.png",
+        "bytes": 21085,
+        "sha256": "2812271adb0055c641048ca326c23a2bcd842801ed84f99eba4b53c5d0910c94"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__aqua/ajuste.json",
+        "bytes": 11385,
+        "sha256": "6e2642114d99bc748dc549eef39969dbd6492f1164b0e6ab1f4129f9dde8c317"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__aqua/neve.png",
+        "bytes": 36934,
+        "sha256": "c003dcb0cf5f0b4668ea10f9e119840282545de6d723d9898d81c3b4006ee917"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__aqua/profundidade.png",
+        "bytes": 12337,
+        "sha256": "c1761830de0939b666fb40ebcd4aabab0c0aab341686f18eef2249ab124ce776"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__aqua/silhueta.png",
+        "bytes": 9238,
+        "sha256": "3cb663b92529d9a421f064a134b17fbfdbd40c7978c5be8baae169d35ea3c392"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__aqua/zonas.png",
+        "bytes": 8442,
+        "sha256": "1a40ad5a94f201ce7817a85c7cd0ac75526aac62663fd619dec789a2a3e54ddf"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__clay/ajuste.json",
+        "bytes": 13955,
+        "sha256": "42394071363fbc4d2d631c14ced478e05458bbe4bd0ed5d120f0f388dbeaa870"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__clay/neve.png",
+        "bytes": 33704,
+        "sha256": "b2d715ca6b020bea48e5496284e3851b3949ee65faf72c1dd5112f77d7b8f32c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__clay/profundidade.png",
+        "bytes": 12291,
+        "sha256": "e5773799488eff653537fb0973b5779b9f86fab6795daaf5b66692637d40289a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__clay/silhueta.png",
+        "bytes": 8381,
+        "sha256": "d06fcdaddc6edc8978d9991d40f9de0e88427dfeb0ae589bc9ea54450b3ccff6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__clay/zonas.png",
+        "bytes": 8442,
+        "sha256": "1a40ad5a94f201ce7817a85c7cd0ac75526aac62663fd619dec789a2a3e54ddf"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__doodle/ajuste.json",
+        "bytes": 141716,
+        "sha256": "f8be81e2cab436500a867a2ae389fef4d280ca60c8764b3affa652bef4e2602f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__doodle/fundo.png",
+        "bytes": 3706935,
+        "sha256": "5eeadf93d0124242ee530cfb6a72f255cade73e62c0078aa4453671640e5eb02"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__doodle/neve.png",
+        "bytes": 64178,
+        "sha256": "6e312c6639cf7f5f137f282881208991aad594bd7bf4298aa0868467d67a2a10"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__doodle/profundidade.png",
+        "bytes": 13572,
+        "sha256": "69ad50fc499a776a4d35964ec1f0f909f775a5d2bcae398c4a8ef93431355a4d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__doodle/silhueta.png",
+        "bytes": 10729,
+        "sha256": "60fd75c21146c594e2323f32e9bd8eb4c455e955dd5b8fe01614c50719c16c25"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__doodle/zonas.png",
+        "bytes": 12499,
+        "sha256": "30b8eb4142b31c0f18fc85785fdd3898b19e787c049b6296b3c8362379595c9a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__needlefelting/ajuste.json",
+        "bytes": 14561,
+        "sha256": "f3d54c4724879208c4ae12d215f18fbeb7fec1dd71a4c9fb2a50193bfca901ef"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__needlefelting/neve.png",
+        "bytes": 27182,
+        "sha256": "7777e7c93ee4b04c467b6ad227fc628827fa4b32abb0b01da7af989c7bf73e31"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__needlefelting/profundidade.png",
+        "bytes": 13143,
+        "sha256": "6ce537bc1cc8d64393a2fb3fddffd5de08b8a45410505a5b4223f0f1e60b54a6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__needlefelting/silhueta.png",
+        "bytes": 7271,
+        "sha256": "3ccb4f736ab680c85726cd6ad946a25823bd40104f9f57ebd3886dff79f52d34"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__needlefelting/zonas.png",
+        "bytes": 8160,
+        "sha256": "6d9ab2d852b7f19c9d3f1d880ed787bc8b2d44fe1833f9b1fdf1fd9e0d72585d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__pixel/ajuste.json",
+        "bytes": 11030,
+        "sha256": "3b67dfc4fdd678600c2685ee37183f3abc37f999ffe69fdfbfa714acf8fea622"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__pixel/profundidade.png",
+        "bytes": 13031,
+        "sha256": "bae331285c07d288f1d0f696339de1ec2644ef8f0a5d8b60efb7f51931534d53"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__pixel/silhueta.png",
+        "bytes": 6410,
+        "sha256": "57b9a4808d3fb70248d13afc3e4881b8d7a71441f96cd1f2ffd5ae496db8f2c6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__pixel/zonas.png",
+        "bytes": 8442,
+        "sha256": "1a40ad5a94f201ce7817a85c7cd0ac75526aac62663fd619dec789a2a3e54ddf"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__ukiyoe/ajuste.json",
+        "bytes": 12763,
+        "sha256": "b52a054934c6f4f62541264ecf7010e12bebb31d9812b8b38c386cc9bd0f46de"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__ukiyoe/neve.png",
+        "bytes": 23492,
+        "sha256": "520cb13c0f797d659da21dc78a63e1881311e032c99d8199d0f53e2671540ce3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__ukiyoe/profundidade.png",
+        "bytes": 11249,
+        "sha256": "8a85564815d58a70537da56eecfe5d1bb48dc8998e4c5d1a0841793372fe83ce"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__ukiyoe/silhueta.png",
+        "bytes": 15745,
+        "sha256": "1353657bc618b7a3aea96f25ac7ee063e666d3f9d444378b703f96475795d8af"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cabana__ukiyoe/zonas.png",
+        "bytes": 7678,
+        "sha256": "8f528ec18a7eb661926d2e66f3657a28a9e375826207b86968436ca2f6e81ab5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__aqua/ajuste.json",
+        "bytes": 9450,
+        "sha256": "1923cb8e88e2c298b908fdb0cd7586b5c531d07d6d781a3e1cb9fcd18364a845"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__aqua/profundidade.png",
+        "bytes": 73612,
+        "sha256": "c2025db1c7166c8b9ccf3732cedda3730a1a70287b221aabba909bbbb252f099"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__aqua/silhueta.png",
+        "bytes": 11733,
+        "sha256": "6ea85b98cc2437f205958c2653a76642c49eeb1c2468ef1a53bc67382568b929"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__aqua/zonas.png",
+        "bytes": 7517,
+        "sha256": "52f6d644536746799d84d7be8b66941331f7b946ca46b21b6f036a0dc0636db3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__clay/ajuste.json",
+        "bytes": 9450,
+        "sha256": "1b709f8d0cea57e3fa98c3e5ac006b550a5f034a9fad94e48114518500c4c7b9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__clay/profundidade.png",
+        "bytes": 78078,
+        "sha256": "3d78806e5ab07afa913ceef69e99c2fb2a89711de6d06cf8bd575ebf44c472ea"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__clay/silhueta.png",
+        "bytes": 9149,
+        "sha256": "8fb756bf43457e2dade5dc5b641a31a4196284627744a59b995aee5d263128db"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__clay/zonas.png",
+        "bytes": 7526,
+        "sha256": "b8ebfb73bbd194158b2ed5ac356634c7d802bcd9a6faf2e7f5acd2ac15849171"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__pixel/ajuste.json",
+        "bytes": 9412,
+        "sha256": "1eaac7717051d6ff76d07a92b6105794516690586099e2c1075fad506e80a2da"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__pixel/profundidade.png",
+        "bytes": 30945,
+        "sha256": "8d8df389501565fea1485e9c0cd433cca8244ce763f83d7413b5f89592b8d87d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__pixel/silhueta.png",
+        "bytes": 6100,
+        "sha256": "3226be7113749efb0dabe3392b66da4747eaad8c2684347f7c3e17c492717712"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__pixel/zonas.png",
+        "bytes": 7523,
+        "sha256": "b3b073aac1dbc7b689e93703177128555ca14baaee15812bdf715ab258a4df39"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__ukiyoe/ajuste.json",
+        "bytes": 9450,
+        "sha256": "edf8865770c8cd3d973fa2dad8db7c103e157e9e92795a884c6a2604702f2a88"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__ukiyoe/profundidade.png",
+        "bytes": 74438,
+        "sha256": "dc5899cd9b77fbe4cdb6e6280a233b5a6072cbac9bacd1021095a771c61465cb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__ukiyoe/silhueta.png",
+        "bytes": 12344,
+        "sha256": "726c122efe5ba4c1381a0937ddf57bb1101e11ac55632130b5599e8cbdba096b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__ukiyoe/zonas.png",
+        "bytes": 7549,
+        "sha256": "99992a2178e9955068eb0e88dcb28e0a3ec68466f882eba6d9b0993c7b5ec8fa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__vangogh/ajuste.json",
+        "bytes": 9449,
+        "sha256": "745f150e57158ef1669440c631fc68d417729ebdc4397e1c6d030c63fa9203e8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__vangogh/profundidade.png",
+        "bytes": 73238,
+        "sha256": "fbec08c6ad1bce354c9f01e5a66f182d2c206e2353b58d83e9c698c85470d6cc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__vangogh/silhueta.png",
+        "bytes": 9322,
+        "sha256": "b01609b5b5f403c5c4646d70d1630a6c4696b24d4fb50d203afbb429b95a4c94"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cachoeira__vangogh/zonas.png",
+        "bytes": 7520,
+        "sha256": "6b041157e793429c10855ca5efe07782d8211745c2bba9f054b4781026486f4d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__aqua/ajuste.json",
+        "bytes": 29741,
+        "sha256": "b8155acd26239714602aaa2431414b9c57e44629d86da6a22e138635098f6d1d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__aqua/profundidade.png",
+        "bytes": 47892,
+        "sha256": "68bb6a092fffc716708716b7e89de855f302bb9056ea43001c6461c23e8bc9bd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__aqua/silhueta.png",
+        "bytes": 9923,
+        "sha256": "70000f678403a9c13f728c29da98ffa4752e6ab86d6c0244aa0d8141d106c755"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__aqua/vidro.png",
+        "bytes": 11634,
+        "sha256": "8ddacada6473f8f873a18509eb47656a21273e33790995b813c68e583af9bb46"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__aqua/zonas.png",
+        "bytes": 7111,
+        "sha256": "bb8cc79b9883a22ca3f30cb745afad89b27a9d0ad3c5d6eb00e72c00670c2341"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__pixel/ajuste.json",
+        "bytes": 28962,
+        "sha256": "e465f5185d3d15f9a37e20f56069c41c8846d28209a17402dea6f50be5690add"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__pixel/profundidade.png",
+        "bytes": 33273,
+        "sha256": "27dec32a62b2240366cf59664abd6956c01ae3705ed6f4e5cd3972487ec8dbfd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__pixel/silhueta.png",
+        "bytes": 6107,
+        "sha256": "03ba1c533c1a1bec7fac9dc05e5772f32f53a765c2594cfa991e2a0a06a99990"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__pixel/vidro.png",
+        "bytes": 11378,
+        "sha256": "09f1483685151032526018056e0577eceb6d881064e540ec1b20ba2e1d9b8601"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__pixel/zonas.png",
+        "bytes": 7062,
+        "sha256": "63ad7eab2541ddec79be48bcda37f08d839715c18ad7e303f4e4cbd94dc97868"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__ukiyoe/ajuste.json",
+        "bytes": 29382,
+        "sha256": "ee73387f7ddd772ab98a41d5e9bdcb3af78aa14eb3f060e406c2ea145f2189fa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__ukiyoe/profundidade.png",
+        "bytes": 43784,
+        "sha256": "6a0dc67a30499a11827ad154235f6d2be4292b7550a90e34bb4c6a0aace915ae"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__ukiyoe/silhueta.png",
+        "bytes": 9021,
+        "sha256": "8252e2eab895f7c6e43a2fd7188329e95a868a23ac5bd1f2b4549cbae2face50"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__ukiyoe/vidro.png",
+        "bytes": 11324,
+        "sha256": "e0a5208c47c1ef3d55bedfa826d72fc7b5bcf3d7b01fe638dce1212ce3eee79e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__ukiyoe/zonas.png",
+        "bytes": 7076,
+        "sha256": "cbc79f04040cfbabb94b75b36b63acb551339c0801b9414783c8c170906ab9cc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__vangogh/ajuste.json",
+        "bytes": 29392,
+        "sha256": "b151049b89c02f00db65b5197bf3791554fab21d26fb1ad4d198ee43c1d884fc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__vangogh/profundidade.png",
+        "bytes": 47138,
+        "sha256": "036239e2bdb0bea3a1b0d041c6a0dd11ba3c6a17f486aa7482dd902e9ccb2db0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__vangogh/silhueta.png",
+        "bytes": 9835,
+        "sha256": "a4d01e56ef54fabc767de522598483ad531f8ca0f2615989b056ac5c84e792d0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__vangogh/vidro.png",
+        "bytes": 11515,
+        "sha256": "67f122a6b270ea607d978f6b7a54a7e52e8c5c7e039b8bd14ce9838bc33371a3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/cafeinterno__vangogh/zonas.png",
+        "bytes": 7071,
+        "sha256": "877a194d8e1473f8f558af98b6213aaba0b7d0b719586653557213434cc81c83"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__aqua/ajuste.json",
+        "bytes": 1185,
+        "sha256": "5310c105d87a57140455534d5f168b901719a27ceceede26ad493e33065f4f02"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__aqua/profundidade.png",
+        "bytes": 95660,
+        "sha256": "3854e2beddff08784d49dab00980c64c3951e48b4addd4baa5b446a17536b0df"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__aqua/silhueta.png",
+        "bytes": 20251,
+        "sha256": "6fead81f088c7231f202534ab46e2e3e4538a5a2aacd56e42e7f13ac8379ebf0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__aqua/zonas.png",
+        "bytes": 7873,
+        "sha256": "a5ba6f71fcf490e9a1a211a7efb132db1f39f972ea256d64b4cedda18101f0e5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__pixel/ajuste.json",
+        "bytes": 1011,
+        "sha256": "4e4d769e8f2e4fbc07c88ed2f3330dbcd889e5336b69b0455d50df48b104a575"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__pixel/profundidade.png",
+        "bytes": 70631,
+        "sha256": "35a4b0e0396e0b6d4e04664a9a139eeb48613b7da7421d7ed209862584def5b1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__pixel/silhueta.png",
+        "bytes": 7452,
+        "sha256": "ce72096132bad0dccc827f1e266f08a2cd0409e4249e5d3b4fc38de8a471912f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__pixel/zonas.png",
+        "bytes": 7874,
+        "sha256": "45dc707782349e54813ec0254bb4a744785051f298cf1163a152874aaced1e3a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__ukiyoe/ajuste.json",
+        "bytes": 1185,
+        "sha256": "5d9700397a5ebac62cf9fde6ca7415e38a7361e323808d4f32b0bf1f9f01d1ed"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__ukiyoe/profundidade.png",
+        "bytes": 93578,
+        "sha256": "e1efecd2da5def89ee60fec246757faec8b65c2af8f9de815eed2bf8d4b43ce3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__ukiyoe/silhueta.png",
+        "bytes": 20726,
+        "sha256": "7671056c2d590a969610e0a6eb00e2362ca014a8719edb6dbfee3f33d3ed7c9b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__ukiyoe/zonas.png",
+        "bytes": 7868,
+        "sha256": "bef38c82390efc6a1823c9e36d400e2b25f201a39a0a691cdfaa348646cb95ce"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__vangogh/ajuste.json",
+        "bytes": 1185,
+        "sha256": "d72d707745a0ca75176b04d42a790265394351f4c0ae61bfd989a0df5d1b1b28"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__vangogh/profundidade.png",
+        "bytes": 100139,
+        "sha256": "361ffaee2a0e936285771233bdf0837ce05d5a84bbe4f75294f4ec3a3e82004f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__vangogh/silhueta.png",
+        "bytes": 19855,
+        "sha256": "258cb93ff77845551725bb1788c21d2d25330653925647430de84bd7eae398e4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/camboja__vangogh/zonas.png",
+        "bytes": 7899,
+        "sha256": "17db3e96dc646a9669b5abb829b2d2bebfe1abee3bd4f814402cfdef2b337ab7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__clay/ajuste.json",
+        "bytes": 13513,
+        "sha256": "091e6eaf27415d7e3ebb6c21f05f76c1f8335ce88da6b2f945d5e2905d164bd8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__clay/profundidade.png",
+        "bytes": 81073,
+        "sha256": "0e916f29348cc517fdfb76675653d568481f1aaf7d9f85e445c241dcc8e5a637"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__clay/silhueta.png",
+        "bytes": 24653,
+        "sha256": "66ff1b666f76fb2f0054fd4f649370d569f0b60529ec4647716761fa542e41a5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__clay/zonas.png",
+        "bytes": 6175,
+        "sha256": "dd3ec632e9c88100c66362346cfd11cae9066a5be956c53851c86a6d389da74f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__doodle/ajuste.json",
+        "bytes": 13279,
+        "sha256": "d4f80fb9035e16a5fed2c04033f6dd891e3f517a4027356f5e42316b686128a3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__doodle/profundidade.png",
+        "bytes": 64592,
+        "sha256": "0f2e89e2323f63517bc7f30c47832253c27fe0644a3e50966d499b23e9096039"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__doodle/silhueta.png",
+        "bytes": 33104,
+        "sha256": "7841a7ed6535491ee71e9c097f96c4594cc088a2a76cb1347ee144266e7aaaf2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__doodle/zonas.png",
+        "bytes": 6175,
+        "sha256": "dd3ec632e9c88100c66362346cfd11cae9066a5be956c53851c86a6d389da74f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__doodle2/ajuste.json",
+        "bytes": 13398,
+        "sha256": "7e1777add226e186a21c888e3a4d71149e9e18e47c56544c1805624080ab1d6f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__doodle2/profundidade.png",
+        "bytes": 63981,
+        "sha256": "b125d2ad7a287b1d6ed1022872b3909591df32320170d208ccfd8a737d22943f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__doodle2/silhueta.png",
+        "bytes": 33520,
+        "sha256": "481b521b813cbf00f5c15bdc4d88e840b0e773512ff686eb627b34e173e37884"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__doodle2/zonas.png",
+        "bytes": 6175,
+        "sha256": "dd3ec632e9c88100c66362346cfd11cae9066a5be956c53851c86a6d389da74f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__needlefelting/ajuste.json",
+        "bytes": 13494,
+        "sha256": "45e9b7513b8512bd22d9785a35b0fbfedb38c1aa43422b8cbc60e7b366cb5686"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__needlefelting/profundidade.png",
+        "bytes": 65896,
+        "sha256": "6e63c6ad2afc3d70518127fb17e5fa25b9a947beef407c4852aae9b50254c1a3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__needlefelting/silhueta.png",
+        "bytes": 26158,
+        "sha256": "a740ce461e7a825bc2c3928e95539ec60ca36db6529efa88a366b37570aaf1dd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__needlefelting/zonas.png",
+        "bytes": 6175,
+        "sha256": "dd3ec632e9c88100c66362346cfd11cae9066a5be956c53851c86a6d389da74f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__papelmache/ajuste.json",
+        "bytes": 13508,
+        "sha256": "262618c975d6930e74ccf799d7487f568e272018e774c088c5052ae68e2053bd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__papelmache/profundidade.png",
+        "bytes": 66894,
+        "sha256": "829ca6942fe3d65d60a29721378ebc633213583d6f1c96213049f20de6197d4c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__papelmache/silhueta.png",
+        "bytes": 29600,
+        "sha256": "6f6ebc0b6d8a37f046b624fc449c3f36e1caccc8af4644b8eea3826aa9e1c7a7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__papelmache/zonas.png",
+        "bytes": 6175,
+        "sha256": "dd3ec632e9c88100c66362346cfd11cae9066a5be956c53851c86a6d389da74f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__pixel/ajuste.json",
+        "bytes": 12498,
+        "sha256": "5e12880725c705b43f66e780f2677d212c6e3c3b635091916a615579786e0144"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__pixel/profundidade.png",
+        "bytes": 26631,
+        "sha256": "edce2622acba1bb2c5f29eb8ab76bbc7c3b1c722426eba55dd5d0b008e888dfe"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__pixel/silhueta.png",
+        "bytes": 8582,
+        "sha256": "f5b9f2ee3050db4cf373d1f67fb5b6a2dda429b3be4e69a32b5d4cb9212a3fc7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/castelo__pixel/zonas.png",
+        "bytes": 6175,
+        "sha256": "dd3ec632e9c88100c66362346cfd11cae9066a5be956c53851c86a6d389da74f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__aqua/ajuste.json",
+        "bytes": 304,
+        "sha256": "98b2d289a18fc16be5b3d9b98ec6cfbc0dee4018a8201a7dca986ef4014899c8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__aqua/profundidade.png",
+        "bytes": 58508,
+        "sha256": "e64b75bbb1f9e4df5a2285ddbcb0029b28e5fa13c6de15c58241acd865271268"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__aqua/silhueta.png",
+        "bytes": 12339,
+        "sha256": "1cdff3eb1da08815b65b8edf3426df1290ad267d364455b786d1af3fe05118f6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__aqua/zonas.png",
+        "bytes": 10160,
+        "sha256": "3e9e244b97f6dfc28b228d1d1ff4bd73e949a061dc6ed32c29f9388314391712"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__pixel/ajuste.json",
+        "bytes": 304,
+        "sha256": "ae22650df09c4ca058264080f757d689fdeb7a4d8f18455784035d9534d295a5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__pixel/profundidade.png",
+        "bytes": 46390,
+        "sha256": "43a84025f4f3da26134d00135f7b56b6c87a9d1251af758798e4e655c99c10b8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__pixel/silhueta.png",
+        "bytes": 5574,
+        "sha256": "5b128190241a534ce5659844e40409dac1f0d4a815f868cf21d150c6aa2ddfd3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__pixel/zonas.png",
+        "bytes": 10024,
+        "sha256": "6f49e272416463254ab57c57633255a4d3d3fab39893888d35666f226d1e03bc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__ukiyoe/ajuste.json",
+        "bytes": 304,
+        "sha256": "40f333c8243785624623a6b449980133035230b2916303cabd71ef28c60b81f4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__ukiyoe/profundidade.png",
+        "bytes": 55259,
+        "sha256": "28ed5b0a98c6d64ad77c3036471dc8cee4f819ca436dd9c467ad28841d0d34c8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__ukiyoe/silhueta.png",
+        "bytes": 12134,
+        "sha256": "12d5cfd7c4fb6911f8616a5dc97113aa86d7fed0d231180e43bae5347503f12e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__ukiyoe/zonas.png",
+        "bytes": 10006,
+        "sha256": "454804c420f38d243ac5e7b6fd45d8304154ce0fa2901f7480afd78218218ea0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__vangogh/ajuste.json",
+        "bytes": 304,
+        "sha256": "bfa9c1b0230c074052d3bc0ffc58e2a7774420fc75cff2125beeacd6b451bdb1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__vangogh/profundidade.png",
+        "bytes": 59947,
+        "sha256": "50a2b42860865c93db2dece1f531c0b252bf7fbd5f023d696fa849f9e63b54e9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__vangogh/silhueta.png",
+        "bytes": 11335,
+        "sha256": "9f2f6a85fc9fe7379eab768c4588c44471b5253b8cf60e7cddcec6e3d0aa4ae9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/caverna__vangogh/zonas.png",
+        "bytes": 9996,
+        "sha256": "b311fa69cb5d49ffa1009f6ba7798456d8667cedc31c304421580cad3277853e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__aqua/ajuste.json",
+        "bytes": 304,
+        "sha256": "a2a2b6bdea0456485963a710819eeaa377049755195faff29e7c9aa53d4e3884"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__aqua/profundidade.png",
+        "bytes": 41000,
+        "sha256": "cff236f52107c8f023fdd3d5137da5fcbfc5b8046df8edff03cc8417cec78703"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__aqua/silhueta.png",
+        "bytes": 18894,
+        "sha256": "a5ca61d44d0717377a5e4d5b30a52cad60df942073260276e8df5a0b80a6c730"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__aqua/zonas.png",
+        "bytes": 8064,
+        "sha256": "35a9af3b210d816f30fef9f4f22a07ee2b1fa927a272a616daee8ff77f6bc6c0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__pixel/ajuste.json",
+        "bytes": 304,
+        "sha256": "68a3d85948f2ccff4b7e0a0075665c25ab39359909412f5f73a7638e39fcd266"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__pixel/profundidade.png",
+        "bytes": 26618,
+        "sha256": "94cc17315c48dcf512c953be789e28a06bc60e6afe6f04dae4968021b92582b3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__pixel/silhueta.png",
+        "bytes": 7807,
+        "sha256": "28fc41e3c9c3e5d0124b07721ad2fd761980f69be924697261e948949c804dfe"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__pixel/zonas.png",
+        "bytes": 8049,
+        "sha256": "31e6258c518efc2bb6efc898b9974c7716c683cd2439fe7114f0ae6d97b977f0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__ukiyoe/ajuste.json",
+        "bytes": 304,
+        "sha256": "4376c1f84d34375ae8974351f5831d5983c14cff6ccea620666d633db3473e85"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__ukiyoe/profundidade.png",
+        "bytes": 39361,
+        "sha256": "cdbfb544af05dac1fd6985a817fb33b90abc5c95101a5667ff202fe2f6636ce0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__ukiyoe/silhueta.png",
+        "bytes": 15590,
+        "sha256": "8033479411c3043e87cee6fe676b28b665b7afe71a0618f39e55556cde800d3a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__ukiyoe/zonas.png",
+        "bytes": 8058,
+        "sha256": "b6b931bfa2c1f3af9efe668d43d22cf88d72129a172241c8143a2290bccaa401"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__vangogh/ajuste.json",
+        "bytes": 304,
+        "sha256": "d0766685413b6de8ed2c5663ae58a651feb0b994fce32ab8d4b55e69f9b4b478"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__vangogh/profundidade.png",
+        "bytes": 47436,
+        "sha256": "0efb1187d0d1ea95d9f1a930511f25be98354a47e96cdb9711d52b65fd1816d9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__vangogh/silhueta.png",
+        "bytes": 16505,
+        "sha256": "49d398c5367f89fbd9e23aa2c5965456c3f1db53fa511e722a030f73270d927e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/duomo__vangogh/zonas.png",
+        "bytes": 8142,
+        "sha256": "c1afd484340bc3e2197f520c900335baa24de6ce805138c32e37a5d90f63a5ba"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__cartoon/ajuste.json",
+        "bytes": 767,
+        "sha256": "24c7d9d289b15ceec102a38701b907f1038076c5e2295affd4204f00378fbfff"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__cartoon/profundidade.png",
+        "bytes": 135323,
+        "sha256": "6c696225b1c81938512f62c7495243fb560f93cf7b3e9990ba5e91fae89dd2c4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__cartoon/silhueta.png",
+        "bytes": 17317,
+        "sha256": "9374ccc67cf8c177b54ce5bec8efde9f0a9f3db9e0af334626f1d0dd7af1c7ba"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__cartoon/zonas.png",
+        "bytes": 7774,
+        "sha256": "90c77fbf76a890210d76a8d7bcb181715d41735ef25475c2a69e9215963378b9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__clay/ajuste.json",
+        "bytes": 767,
+        "sha256": "819687c7a560800609e35ee1d851232042e159900cae0aab20361721e10a9445"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__clay/profundidade.png",
+        "bytes": 153332,
+        "sha256": "95cbc29717690b59dc47a6db81e83d49fc26f4ec2fbec96b238dd569f61e04c9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__clay/silhueta.png",
+        "bytes": 17200,
+        "sha256": "af7557a9b30d6b6000c7d31917d0d982f79df8c2c179748f5f16b1af680a17b7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__clay/zonas.png",
+        "bytes": 7821,
+        "sha256": "66fdaa7e9509780782c541a42bc68ef14fc56b095fb394a27930482c3132db1a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__gizcera/ajuste.json",
+        "bytes": 774,
+        "sha256": "5476f35af7e168e9f755d589065640f48bf8e3729039568bbfafe5b75a117080"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__gizcera/profundidade.png",
+        "bytes": 122086,
+        "sha256": "fb072f513bfa9b6cbb4d6a3f6249c2c72659ac138cf0f7f1fce8c1b7caecb8ae"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__gizcera/silhueta.png",
+        "bytes": 14695,
+        "sha256": "ad97e2618ac80aca3f5b8e26f5155dadcf08795b4aa58a3a614e976cf2e159c9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__gizcera/zonas.png",
+        "bytes": 7819,
+        "sha256": "e9557e6b86c0af6d4690d87950649b68edd32b0b091dc0186280527dbf439455"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__lowpoly/ajuste.json",
+        "bytes": 768,
+        "sha256": "d5cb30a004d9cb234478f2cc67bef0f65ed976b61126e8ffe914d76561236325"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__lowpoly/profundidade.png",
+        "bytes": 113184,
+        "sha256": "3473439289c7c4fd466f88e575ccd31debd8f5c9899432df12299890d6474224"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__lowpoly/silhueta.png",
+        "bytes": 15281,
+        "sha256": "3ec4875796941c02cef668dd30ad5bf44b2e8581d55369e384ae9e3845a4165a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__lowpoly/zonas.png",
+        "bytes": 7822,
+        "sha256": "a4d95bdbc9a803182da2bd470f59724c1c20ceb239235dc7dcf3e48ac66c28a8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__pixel/ajuste.json",
+        "bytes": 768,
+        "sha256": "cdd8348e73cd4d9bd0cd1c51dcb4db97a5b4d75c76133ab09f9d99a5ea4f9cd0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__pixel/profundidade.png",
+        "bytes": 105487,
+        "sha256": "a68458e9e336f25b0f4586845093f73728d4cd680278cfa5a086361e6cf2129b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__pixel/silhueta.png",
+        "bytes": 13407,
+        "sha256": "85b89095edbb02b2358383e8d2b84137f441e440b11e0b09782b96adcfb0cf00"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__pixel/zonas.png",
+        "bytes": 7774,
+        "sha256": "30f0bd8bb513558f6c5a2b0773e42b07aeb5a26aec95d73433785a8693d70c01"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__sfumato/ajuste.json",
+        "bytes": 768,
+        "sha256": "032b116b8bcba5c5f8220fa6aa3af0d20ae40f4f7ae46ae8f28226c988332ace"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__sfumato/profundidade.png",
+        "bytes": 107117,
+        "sha256": "6027a53870a8df9eaf3e27ac7327bd9b3880b258db4a380b02fd5f070d25bd60"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__sfumato/silhueta.png",
+        "bytes": 13263,
+        "sha256": "2f4307f74422da7e57a0bcff02986038664231ef5011f9004c31d08289f1a61c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__sfumato/zonas.png",
+        "bytes": 7772,
+        "sha256": "54178ca160b0859e41734e0c2a1d81f64a7432d9b1e73280ee39ea37321d19b5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__vangogh/ajuste.json",
+        "bytes": 771,
+        "sha256": "ad35286ad61c26bb9722410cd1ab5ac7fed57f59dee79eaea3c8f2e0270ed7cc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__vangogh/profundidade.png",
+        "bytes": 120964,
+        "sha256": "6d18c8b886f6630dc46c36f0ac4b0dbeba1e05bf28dc5de5f0d4a447f1ab8c70"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__vangogh/silhueta.png",
+        "bytes": 14009,
+        "sha256": "4a2b51821e317038db78ac60e9e157f367f4f8031bca24c8d57875c964e6f88f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/elfico__vangogh/zonas.png",
+        "bytes": 7845,
+        "sha256": "9862dc9bd20a669b93dcb73cf5c500195f9e76db0854c823ed888fde7b05a1f2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__gizcera/ajuste.json",
+        "bytes": 522,
+        "sha256": "4137b05c759f300ddcc4d990190d654a326599457c060986a0aab9ebb56a14f1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__gizcera/profundidade.png",
+        "bytes": 64863,
+        "sha256": "f2afd6adc997cd6f55fc4add6c35efe420b2021a60eb33ed593b08845b8ce517"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__gizcera/silhueta.png",
+        "bytes": 10770,
+        "sha256": "c2d84eeba6150a20e0cd8d1a2af6ed555b82fa0f9921cece1f40d2e858096cca"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__gizcera/zonas.png",
+        "bytes": 9923,
+        "sha256": "40bce502336b9975c75903c7c59eb3f58c920c1aa7c462128ebd8b0ede795104"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__needlefelting/ajuste.json",
+        "bytes": 522,
+        "sha256": "18edb15ae52241365afec91c81b69fa571eed327a5a47bf6082dc92fba20d4f5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__needlefelting/profundidade.png",
+        "bytes": 64165,
+        "sha256": "ee47c9db37752c34ad556db9abece1dc1344a18fff768b782c768dc40749fd2a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__needlefelting/silhueta.png",
+        "bytes": 11129,
+        "sha256": "3efe15ba352bc6d23f1d5d7149d8ff7ef41a16e123d54efc648c5d12500ea138"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__needlefelting/zonas.png",
+        "bytes": 10180,
+        "sha256": "ce24fe488c2b7588fd6a595d9e0341ba38b650786948fe8fe58ed9977d44435f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__pixel/ajuste.json",
+        "bytes": 522,
+        "sha256": "a20ca207b9b63e1a121d7bba62c77eab7806440a0a48ae29c1df4053b78a2a81"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__pixel/profundidade.png",
+        "bytes": 54244,
+        "sha256": "fbbe5f4faf56e1721ab9fddd4ae87c41a1ffb46f59abb64dbf38365d907ce62b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__pixel/silhueta.png",
+        "bytes": 5525,
+        "sha256": "33c6fc054420f6bcb239c6d48aaee8d33a12243b0fbea0350b8bc7e5bdccb250"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__pixel/zonas.png",
+        "bytes": 9969,
+        "sha256": "6976ebea828809d4be2613a89c66b7ceed91492caa590e22211f35ab3c1eb60e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__ukiyoe/ajuste.json",
+        "bytes": 522,
+        "sha256": "57ed5cae80091135bc13e941425f204f59dc6b936d9a982c80d5cdb8ffe5ac2e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__ukiyoe/profundidade.png",
+        "bytes": 62695,
+        "sha256": "e02e3173a97fbda02f2b6567435169d2f7f85c345d6089f3e45a71ab812a8730"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__ukiyoe/silhueta.png",
+        "bytes": 10810,
+        "sha256": "ab7b15daf5e6d7115d29ed561bd70cd2eb146e2428bda977749385a3741d90ad"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__ukiyoe/zonas.png",
+        "bytes": 10065,
+        "sha256": "e4cebc5e2fed150d74893e4eda609aca0464b92ccc6db7f963a5793c75a5e88d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__vangogh/ajuste.json",
+        "bytes": 523,
+        "sha256": "77a377ae62a55368bb1a4cbd173bf67afa40de9e9ede4784d009cee6a5ad8ece"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__vangogh/profundidade.png",
+        "bytes": 67114,
+        "sha256": "58f5419858f23f163d7e210dbfee92088e736e3e23f2b07f48b020b8c58249d3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__vangogh/silhueta.png",
+        "bytes": 10962,
+        "sha256": "054aeacdcef0fb55155b3d8c582feb32cb50baae5d40819c8c893b527290735d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__vangogh/zonas.png",
+        "bytes": 9914,
+        "sha256": "0d1766d24bd9ebb15cc215781710a132aa350ab7efd09dfe9e1fcda3c982cef8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__xilogravura/ajuste.json",
+        "bytes": 522,
+        "sha256": "72c22a0d78c67b96a9d6e28cf20cfa5d9b2bfaff1d9acf51cbd360fbee16ded3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__xilogravura/profundidade.png",
+        "bytes": 59868,
+        "sha256": "29fafb080a09df7b45fcc91b0f1b59a7bea2a1560f5d683861e4401bf9e3fdb1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__xilogravura/silhueta.png",
+        "bytes": 10558,
+        "sha256": "acba8df4595efdf975b8be90719cd1e17182e21c76849309f23fa7f474aebe8b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/esfinge__xilogravura/zonas.png",
+        "bytes": 10037,
+        "sha256": "ea15487b0b7a45e3f863fd7d2ceec91da7dc61e947c25d5cabccb6355f8aca1b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__aqua/ajuste.json",
+        "bytes": 304,
+        "sha256": "e9bcff18303347be463a976543882df7f496967fee449b2fe98ac68d9d3e571f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__aqua/profundidade.png",
+        "bytes": 44384,
+        "sha256": "117cbd2ebf7cd678c0adec01a2ad70f3a0573773b42cf85611077caa072b1de2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__aqua/silhueta.png",
+        "bytes": 7855,
+        "sha256": "8973a122fc8148721fd00372ea3adfaaa5e26416ab98cffa6da01fd76c2b9c9e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__aqua/zonas.png",
+        "bytes": 8586,
+        "sha256": "1c9d6bf0c674f7dea73d69b440e3531afd4193bf577f1d6c69ad4090eb401ee8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__pixel/ajuste.json",
+        "bytes": 304,
+        "sha256": "30c1a997c97f1c0ea5e4517a40f096acfbc78628ae4fa46e21d635b29c7ba045"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__pixel/profundidade.png",
+        "bytes": 21640,
+        "sha256": "66e905649b1bf7214372a4c7f9d21871c299b57b30e7b512c6ee2ea1b58c2199"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__pixel/silhueta.png",
+        "bytes": 4372,
+        "sha256": "7a742bb9fb2456f3d630d35cfe2398f73370d0174df80e74b7737fd38e6ff305"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__pixel/zonas.png",
+        "bytes": 8509,
+        "sha256": "2ca4df19ac39bc2a4e18927f92bfa1d3ef8e05c03228a4e00017861ea7971682"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__ukiyoe/ajuste.json",
+        "bytes": 304,
+        "sha256": "b41edced3588a3abe9c1ece0ff47623157f8896c2f4c7dc10a547ea5a8dbf8a6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__ukiyoe/profundidade.png",
+        "bytes": 44839,
+        "sha256": "c4988c6bed24dc88063d54d53cac3517984d6fdf16a8af2055f4d62966e46b63"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__ukiyoe/silhueta.png",
+        "bytes": 7702,
+        "sha256": "5f4a78989a62dd99119f659b51b0559a9fbce3ca91cd2ad213dda7c89fd4668b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__ukiyoe/zonas.png",
+        "bytes": 8571,
+        "sha256": "c9073685d2829103cd4903e259e20fe9837a3fb0f348befbbaa3c463c50eaeba"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__vangogh/ajuste.json",
+        "bytes": 304,
+        "sha256": "e163e3bb08ab6cbf5126f02c67c8183553653e8c32f07c978a4bc20ae9a06694"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__vangogh/profundidade.png",
+        "bytes": 44457,
+        "sha256": "7aefd001850339d82244153cf6125081835dc0ad722f179e666f67e623f77f6c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__vangogh/silhueta.png",
+        "bytes": 7898,
+        "sha256": "14c75be7d582ec6b8420ad57d41aa39c19a42dcb28ee177e1b5167dbd993977b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/estrada__vangogh/zonas.png",
+        "bytes": 8535,
+        "sha256": "a1b16bb58da2dd3682644aa6fc1b8ca69aa3b764bd05f1bfa36dae8a4a3565ab"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__aqua/ajuste.json",
+        "bytes": 1435,
+        "sha256": "e4111e43a37efec71660222770bb07934d0ac14f38433f8547bc0a611d92dbd8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__aqua/profundidade.png",
+        "bytes": 31351,
+        "sha256": "a318598fe457102ce1a4b78b82f0c865baf6efc4bd52e38ec3413b3d67d96f88"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__aqua/silhueta.png",
+        "bytes": 4704,
+        "sha256": "04b1cbd6c993080ee195b89f2e107f0edc03ba85e82e1ed194071e6a4eb4dce8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__aqua/zonas.png",
+        "bytes": 9130,
+        "sha256": "b3de3d0e5782fc229321fd9de36eb354e9dcac3f5b864ca8908dfcd37a1f30ea"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__pixel/ajuste.json",
+        "bytes": 1433,
+        "sha256": "d5af76838346efd22951ecc07becc7281f56faa6d6a04f9b598375b6a41b97d0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__pixel/profundidade.png",
+        "bytes": 21880,
+        "sha256": "90f0b2b355952c35d9b97c13f386579ad8a217b471075e5a8295abba8548769e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__pixel/silhueta.png",
+        "bytes": 3465,
+        "sha256": "f5e3ad10050431a321394343a792930b1c640805cc25f381da6e80ee3c3e72dd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__pixel/zonas.png",
+        "bytes": 8995,
+        "sha256": "ba67b3740b60e20567de030f2b4843689ecf1bbab48cf10e28a29eebb4d10909"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__ukiyoe/ajuste.json",
+        "bytes": 1328,
+        "sha256": "51603060738fff67fa92180eaa88e0b585d3716d1d7690f61eb0a03741160aaf"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__ukiyoe/profundidade.png",
+        "bytes": 31485,
+        "sha256": "d2732d05880fe67070c3cdf1b9342ab774aeb8c4f561eff53bd876ecaff52ff7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__ukiyoe/silhueta.png",
+        "bytes": 4737,
+        "sha256": "8cd6cc0bf87bb0bff5da87126554a4d362f24dd57e1b2a18741e359f65bd252b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__ukiyoe/zonas.png",
+        "bytes": 9092,
+        "sha256": "39de83a0a74d22035f875a83c9ff570e6479956332b3e9ed3939e7e600613fa3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__vangogh/ajuste.json",
+        "bytes": 1432,
+        "sha256": "c696f8dd6a4205e95fb8e643539deae539b8c96b5113366780ce11c06a7efbb1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__vangogh/profundidade.png",
+        "bytes": 28604,
+        "sha256": "44727cbd3aecf9419910352ceaf952089a475eda1e9492da80d065e70070ed41"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__vangogh/silhueta.png",
+        "bytes": 4471,
+        "sha256": "84c8d1c8b6fd5000eb9388bbeb7bc78a2cfd74543ff85ec7d6487f5fdd18dfd4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/farol__vangogh/zonas.png",
+        "bytes": 9003,
+        "sha256": "5b9ebd52e9ffb406988daf379a2eed2cdb420a2f029ae4420bae7321d1f570f9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/fiordes__clay/ajuste.json",
+        "bytes": 9499,
+        "sha256": "bcc929e77e147993c94f7c14b0066ac0affe334e22355fbc7e69196108a0f932"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/fiordes__clay/profundidade.png",
+        "bytes": 47549,
+        "sha256": "319bdebc54a14192cc0198cc26209e22b8b6c482ede69dc8105e414bc6ebb326"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/fiordes__clay/silhueta.png",
+        "bytes": 9689,
+        "sha256": "9eea4d3ee0554eca001aac92d1862cabcb35adbce36f8d0858fccc905e7a6d9d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/fiordes__clay/zonas.png",
+        "bytes": 17265,
+        "sha256": "3935bc618c1744cd49f7395f7bc309bc9e0500bdd9f7565825e311cca1914a89"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/fiordes__pixel/ajuste.json",
+        "bytes": 9466,
+        "sha256": "ba58daf5d0fc8b3ec9077f393a4c64d5adf6f8aa28c89156c9bb3c66f30f6746"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/fiordes__pixel/profundidade.png",
+        "bytes": 18181,
+        "sha256": "1cb011f21db6a4eab59cbe822b96749707e7ebc5a17b5f6c79f619eaf4b14b80"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/fiordes__pixel/silhueta.png",
+        "bytes": 5547,
+        "sha256": "e8e1f7838ddf32c14a5ffe2f82da9e47b9d350989bf334be3d4801cecd59b876"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/fiordes__pixel/zonas.png",
+        "bytes": 17632,
+        "sha256": "6ddbbd0ea886518f014c023ceccb4a79feada4e94bc8cb886924cf1a6c45e01e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/heroi__pixel/ajuste.json",
+        "bytes": 530,
+        "sha256": "981997d2c9eadabd25a532e48dc34293f2ba0dff0f29e4d2d1c6ee2e95aa3c13"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/heroi__pixel/profundidade.png",
+        "bytes": 37895,
+        "sha256": "bc26d5d88900a9a93b249d22efd5994c2aa3db76c3f56c85752e065c2c63a4b8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/heroi__pixel/silhueta.png",
+        "bytes": 8369,
+        "sha256": "fb15bbd3898043ae0fa1bd29604bcc34ba4d4ef8a0adf118ca36ebb78d4c38cd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/heroi__pixel/zonas.png",
+        "bytes": 10783,
+        "sha256": "ee0c8b5666340ceba51fd4c9deb12475d7f3e0e27c77eec576c001d1636bd0a3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__clay/ajuste.json",
+        "bytes": 10355,
+        "sha256": "d44bce6c01fa22ee66c875e05ef8124cfb774a70acac04e1cc26754e0d2bc5c1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__clay/profundidade.png",
+        "bytes": 165800,
+        "sha256": "dd3f53507bb68a49dd0119492861e3abb36257745a51577ac72cead0eff6f228"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__clay/silhueta.png",
+        "bytes": 24152,
+        "sha256": "7153f74795027a34516895e569107edad654c095865490aaac4e2b2031b4c8fb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__clay/zonas.png",
+        "bytes": 12694,
+        "sha256": "d4f9db1b77af86d3227afb7d61146878845024d634be6b4f66eee7198f5ae3f5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__doodle/ajuste.json",
+        "bytes": 10489,
+        "sha256": "470d7fed8c12c69319746e32a10d50b8e98f3bcbd39137fe38d0f61313a8e7e1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__doodle/profundidade.png",
+        "bytes": 194800,
+        "sha256": "585e6801112badff09de32065b2d3397c3c488141ec8d81a3c1192d3a150652c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__doodle/silhueta.png",
+        "bytes": 20769,
+        "sha256": "d6a2ac9a7aa643299b4b414b35ddcc6f9791002876bb0bfd442e03b7dd2193c3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__doodle/zonas.png",
+        "bytes": 12169,
+        "sha256": "be0e633d4b0ec7b2219af085290db9c84f9dc18e24796a8647418132b5f04134"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__needlefelting/ajuste.json",
+        "bytes": 9607,
+        "sha256": "3ea47edac2fafb74f02118944a606f204f221c81fe107853ba9feabb6bf99006"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__needlefelting/profundidade.png",
+        "bytes": 187742,
+        "sha256": "7bd8c525db0d475e55c230f121280db18fecad58615c74205c1c346951dd023b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__needlefelting/silhueta.png",
+        "bytes": 19827,
+        "sha256": "28adf53b7afc8ea398b4dd1859437fecd59162b7ab31eca87dd13d1a2b832eb6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__needlefelting/zonas.png",
+        "bytes": 11823,
+        "sha256": "c099376c70daa22f4df10b61952d8f8840ba3a99c4281ab4277cf9d875c86a89"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__pixel/ajuste.json",
+        "bytes": 12877,
+        "sha256": "78511484aa3fb9d40ba2e7f6cdea7c58dbbf5709b87e50dfe838e1a04ea4afbb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__pixel/profundidade.png",
+        "bytes": 136924,
+        "sha256": "1c53c7d12ec98ffa2c52eff449295b4538487e396261c690595e990ca9178543"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__pixel/silhueta.png",
+        "bytes": 15584,
+        "sha256": "8013e54d63953bbde35a146be82b9a85c8f38a6496a8411af94abfc1970d4d49"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__pixel/zonas.png",
+        "bytes": 12702,
+        "sha256": "af056838d19f29d1d13fdf2360ab06318a7e28586287a296337392f29604cd64"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__pixel2/ajuste.json",
+        "bytes": 11348,
+        "sha256": "9349ed4dc6359f15b6c2261bbb6f70e40a66ea6c9eac057e9ba0be5d37d4ff41"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__pixel2/profundidade.png",
+        "bytes": 154456,
+        "sha256": "91c8b2e71eabd3ea9fef595bdf5bb4ec0fb4b0d617a386c2726774332a22b5fc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__pixel2/silhueta.png",
+        "bytes": 19181,
+        "sha256": "7bd968f4d53f108e31f048801a631271f085602a069729f2b3f42f47c7f9adfc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__pixel2/zonas.png",
+        "bytes": 12214,
+        "sha256": "00e34900533f7fc22b4273a1b999493b717903cf337953fb5abe835c1c0fd364"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__ukiyoe/ajuste.json",
+        "bytes": 10188,
+        "sha256": "20217a1fd4f013f4b77547f0995b6c4e984a2b41f07c7ebc6795715c33cb73d0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__ukiyoe/profundidade.png",
+        "bytes": 149736,
+        "sha256": "ed72f5581245700aa53f870303bac2ade3ec85c202208b5d93699847394ab1a6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__ukiyoe/silhueta.png",
+        "bytes": 20317,
+        "sha256": "202979a80e32bf7a771a1e7409acdef3c72eb0edea6767494ba7a3948c0712ff"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/jardim__ukiyoe/zonas.png",
+        "bytes": 12314,
+        "sha256": "bb7ac707b8ed3ed48ffdd1169646fb8a4f91c5267bf892fdde19095bacb35196"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__aqua/ajuste.json",
+        "bytes": 1387,
+        "sha256": "ee1a86ea476813308861966bca07f703a38c5b454079eb44e78e6ff9b98aca98"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__aqua/profundidade.png",
+        "bytes": 55663,
+        "sha256": "ba68cb89e61c14e46c263ede183b0606c9dc3651e168f13e2cefc16a0630ca82"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__aqua/silhueta.png",
+        "bytes": 7902,
+        "sha256": "ba4a868a81f435bda5d9379132ee88c006969ce839d8cb09645f4455d69e8ad2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__aqua/zonas.png",
+        "bytes": 9153,
+        "sha256": "7c2adea2c03f0a2370172077a84f99db38b15a771ce0379f35ea0f4295b2d9e6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__pixel/ajuste.json",
+        "bytes": 1247,
+        "sha256": "e1c809c8dbe48a17d7662896fea6744d47980cdac50999f05df031266eeef2cc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__pixel/profundidade.png",
+        "bytes": 21419,
+        "sha256": "61986c9c2011f96357322411277a0b94bf0832096316482a9a151d0f26f58d05"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__pixel/silhueta.png",
+        "bytes": 4366,
+        "sha256": "5b48d9b4d28cbcf6ffcd6a2ebfbe5f0aefe7b854912ce38bde9f5f1de9446f71"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__pixel/zonas.png",
+        "bytes": 9053,
+        "sha256": "cc43b131e761fcd5ada584740212e1460087b638ee30ddcb439449e649c9340f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__ukiyoe/ajuste.json",
+        "bytes": 1388,
+        "sha256": "d21702135d738b5b670fc95f24a8030cdd6e69e1e89491a045d7d75045cb8c3b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__ukiyoe/profundidade.png",
+        "bytes": 56730,
+        "sha256": "bffd6a5da0bf12243bfd00c1309168b949b0a78a49e0e388825ed487a73c1c3c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__ukiyoe/silhueta.png",
+        "bytes": 9383,
+        "sha256": "12f8e74d0456f1bd574fc917f51d7c2bdafd6e3ed7edf17679effb5dd302bba2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__ukiyoe/zonas.png",
+        "bytes": 9096,
+        "sha256": "91fde1dceadb01052fe962253513a31f68208b446acba2494016f9947c0f30e1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__vangogh/ajuste.json",
+        "bytes": 1386,
+        "sha256": "990be1298822048887a9aaff1ed65d41035b289dab996c2ed488572aaf10da32"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__vangogh/profundidade.png",
+        "bytes": 50498,
+        "sha256": "037ca69a51140b00229385191c0276f75475946eb73310b82c2429dbbf603f17"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__vangogh/silhueta.png",
+        "bytes": 9948,
+        "sha256": "44f058e7416160cecc03c2262d04f125ad2673d444579ad8565c97f713a22752"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/lavanda__vangogh/zonas.png",
+        "bytes": 9134,
+        "sha256": "34e3c3e0d41d5cb2458a06cf40ef876295ff7a5128fc388781d5a715871b00db"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__clay/ajuste.json",
+        "bytes": 1898,
+        "sha256": "6019ed45c771f8cf0098548d66471509973f454e0236a465836cdb685eb3baca"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__clay/profundidade.png",
+        "bytes": 112210,
+        "sha256": "9c9c258b4aad626782cdde611e716a16f09b264365bf394b072890e079335085"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__clay/silhueta.png",
+        "bytes": 10165,
+        "sha256": "48e7cf17a563536efdddb91d6a013336e99c4f23e11825b92445f016ac52b695"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__clay/zonas.png",
+        "bytes": 10027,
+        "sha256": "f20d83379f707231a7d7d37095aa270935ba03b5020b4dbba4569af030f17177"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__doodle/ajuste.json",
+        "bytes": 1914,
+        "sha256": "a3363d1c00a191392fe9d7c9f030f39f86e830e3f0a05f5d8e61cdcfdb0052b7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__doodle/profundidade.png",
+        "bytes": 116756,
+        "sha256": "97b6fa3ff4751e8607984bace9cc991b2325ad5638cac8e9ac6dd5829044c73d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__doodle/silhueta.png",
+        "bytes": 9973,
+        "sha256": "ab416af83b7a4993fe5476c54262b5bdad6a8b1fdb2560502676c947cb0cf75f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__doodle/zonas.png",
+        "bytes": 9909,
+        "sha256": "6a9350528182a25a6945f1d8dad38fd21afddca6f0c00386bacc45096a836d64"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__doodleinf/ajuste.json",
+        "bytes": 1907,
+        "sha256": "b0e0866b80ce37369f4fb4d72ff983e5e88a25d58b41fd9605b0d010a7e4aed4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__doodleinf/profundidade.png",
+        "bytes": 111043,
+        "sha256": "8fe1ef506281081b359b0118a3f591ed6fbe1bcf51db881cfeb7a50b15112636"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__doodleinf/silhueta.png",
+        "bytes": 9549,
+        "sha256": "b94daee9895463a98d199c560e4435bf4d67610175614464fb41b7df39553b16"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__doodleinf/zonas.png",
+        "bytes": 9583,
+        "sha256": "f3c70cf507f115ccf3eaf5fc4bd9ff2a849a713ff9dc6756a16a6ec8a69b9178"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__pixel/ajuste.json",
+        "bytes": 1914,
+        "sha256": "5900e889e5b5ed80942c2bd9d832a9af7c56bafdeb25a91695313f07cacbb368"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__pixel/profundidade.png",
+        "bytes": 102519,
+        "sha256": "8be1411d320bb47ea6ce59e48107b842299adc18a966164b2468ac8f8162c65e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__pixel/silhueta.png",
+        "bytes": 5967,
+        "sha256": "fa6586e6caa6df89f45a3a013ba648c7afac36e039c98e102b609175493c0468"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__pixel/zonas.png",
+        "bytes": 10025,
+        "sha256": "2f94d1ab235b8a576927e58feaee11d447da210f4c0f1bcaf822fa9271ca5298"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__pixel2/ajuste.json",
+        "bytes": 1902,
+        "sha256": "3ee91209869a75212ba304df345ad1f921bca8b6bd65fb2165c5b194a5fda9f2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__pixel2/profundidade.png",
+        "bytes": 112600,
+        "sha256": "3778e1b3fa755601b11661d55f35ef7de3df20daa502f7ba85cbf5f6bcbbca65"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__pixel2/silhueta.png",
+        "bytes": 8069,
+        "sha256": "d99a711220387c4cc911274939ae1a34380dae0cc1b55e910a19f1392071ce73"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__pixel2/zonas.png",
+        "bytes": 9788,
+        "sha256": "820fbce5ef5d7f5bd2e92a9746e4833b70d2f4b6f633b65de55ee159669d8b96"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__point/ajuste.json",
+        "bytes": 1903,
+        "sha256": "e483403ac58d9970e767575c1785cf7d48fe503ea7852e707caf88c4acee1a4b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__point/profundidade.png",
+        "bytes": 110318,
+        "sha256": "ced2d0e78244e462df6e7bc6c22c4ef6690608efddd69472939d6438799ef961"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__point/silhueta.png",
+        "bytes": 9808,
+        "sha256": "1ae1ae2adb88bce75d32b8be997b354c4fac4e11e43516c3d1ba772820567d06"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__point/zonas.png",
+        "bytes": 10058,
+        "sha256": "cb276c757da66c120c85dd9be1d2dd7b5c00290cfdec076ebd14461721f0e250"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__point2/ajuste.json",
+        "bytes": 1905,
+        "sha256": "c97f15537d1bb59cc2af3b3e29393cd9d6d60a74f3ec797d9270b13ac30c0010"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__point2/profundidade.png",
+        "bytes": 111680,
+        "sha256": "0f458455ee1034d959933f91022302484df010ec5c9441115a15b66526da702c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__point2/silhueta.png",
+        "bytes": 9426,
+        "sha256": "9058cc663f44da864e08bd62f11e642a94afc3228aafb17ba47e2d73fe6fdf13"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__point2/zonas.png",
+        "bytes": 10065,
+        "sha256": "80936c3d728dbbafc0c431179c8bae82c69cbc919ce9a00b35ba08b1dd00ba35"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__vangogh/ajuste.json",
+        "bytes": 1907,
+        "sha256": "5b317e43a6fd8a651e95e15b1f26a4403cd8e15d8fe3219be3a0aefe99e5d3fb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__vangogh/profundidade.png",
+        "bytes": 113412,
+        "sha256": "8ad6dd1be39850967b0716a17ab5212fdbb985b22d8cd209a7e1d9e339adde81"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__vangogh/silhueta.png",
+        "bytes": 9095,
+        "sha256": "da3bae5a6d2c576ccc8da57d71258488e028356209df742e3ef81aeaa4b81735"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/muralha__vangogh/zonas.png",
+        "bytes": 9372,
+        "sha256": "e10b112d44473954a5d90924b7fa0a7b7f8ec8334d24d335e1f1976dbe2e3b55"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__clay/ajuste.json",
+        "bytes": 772,
+        "sha256": "91e1831d2bab48b229b8d434bc659cbaa90ad4720cd9b7801c8d37f70b734073"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__clay/profundidade.png",
+        "bytes": 83819,
+        "sha256": "f973eb5050dba544413aa30e9743a7a936fa4f98d325867a49080711a28a6dec"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__clay/silhueta.png",
+        "bytes": 5309,
+        "sha256": "c69d0bd2aa869a9bbb59c14584130e9d391b156b11b3b81d7ee0deaf13087b8e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__clay/zonas.png",
+        "bytes": 10240,
+        "sha256": "3184c756f7dd408df546b6dd8a2f05178e1346c712937f07617d286ad8c45047"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__clay2/ajuste.json",
+        "bytes": 772,
+        "sha256": "a5eda158afc2a98fccfdca7d75ab02ebc37cc909c33712946e1a68c02775c1a1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__clay2/profundidade.png",
+        "bytes": 81809,
+        "sha256": "66389e61ea276f820ad4325f1c1ad37a503c41405573964fc064fbcc952affa8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__clay2/silhueta.png",
+        "bytes": 5041,
+        "sha256": "f5f0fca4256ce96c62e880a37e527897415c31d65779165dcf636ba7f9c2cf0f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__clay2/zonas.png",
+        "bytes": 10108,
+        "sha256": "c05cbb083940d29fe9072cec51b263497c59d26ce5403f26c01832b56c064147"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__gizcera/ajuste.json",
+        "bytes": 772,
+        "sha256": "195f12729c05f65b8f5e167456f36253a387f48fe2bbb9c1e7d185eb7570720f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__gizcera/profundidade.png",
+        "bytes": 84048,
+        "sha256": "30489cbad5d51125c3cc2972ca46483a08a585306d7081752119d0f95470324d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__gizcera/silhueta.png",
+        "bytes": 5715,
+        "sha256": "45cc0603f83c46a4c008a0b02fdc74f98868a17754bbd7e5b5040eafc73e30f3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__gizcera/zonas.png",
+        "bytes": 10337,
+        "sha256": "22aa2abb3f1f9625c21ed157def8bf02c286959bb150b356a507bd16933574f8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__papercutout/ajuste.json",
+        "bytes": 772,
+        "sha256": "eaf2742d0fed472b435cb76163849a4fe794680513aaf29ea530a299fd983668"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__papercutout/profundidade.png",
+        "bytes": 80402,
+        "sha256": "8b2baa3dfb56530b5566b9c14526cc2631da49711fc1f6c2f09c6ddcc928ea36"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__papercutout/silhueta.png",
+        "bytes": 5354,
+        "sha256": "acd29f0ac49180f87744889ac86b9abc395355c33cfc002690b4616163ffc4cc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__papercutout/zonas.png",
+        "bytes": 9785,
+        "sha256": "c6de70f0743e4655cfe9be75375991864a40cc5d2f21270e937e1269612bc835"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__pixel/ajuste.json",
+        "bytes": 1306,
+        "sha256": "01e97c60978336e6f62a72df05f71663e16f300cba39b9ac1ad35cede79aecf2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__pixel/profundidade.png",
+        "bytes": 64708,
+        "sha256": "e4cc766eaf3327c89f3fec1786836c18ec175a35cba4b52eea6f0782fdca42cb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__pixel/silhueta.png",
+        "bytes": 4568,
+        "sha256": "5606e3fdd48a7f5af54c23740888a4a7994b6c9ff0151f4307a40a473f8f6dd3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__pixel/zonas.png",
+        "bytes": 9964,
+        "sha256": "0228d396d852c84c46739df44e3c2d41837e4232d28c98020e4761bf9299cf02"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__pixel2/ajuste.json",
+        "bytes": 766,
+        "sha256": "24a4954744f4a1f42c9db44cc66063aa5e653e4c51b985d2d18914395b03da94"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__pixel2/profundidade.png",
+        "bytes": 79790,
+        "sha256": "88adaff9c4186dc3d7ab089e4fe56264afe5c66ba05bdf7c7071d9fa83bc4137"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__pixel2/silhueta.png",
+        "bytes": 4723,
+        "sha256": "2357c77178b580252cf4521d879b12fa2e3fe199d7d1ae9fd3dbbc1c9b411351"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__pixel2/zonas.png",
+        "bytes": 9922,
+        "sha256": "f9f6e9126c69bd1b2d0365d2c1fee055119b1aee310ef1f34129d61a3fa12475"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__xilogravura/ajuste.json",
+        "bytes": 772,
+        "sha256": "cd87105cb1842de94ba4eff5a7f9bb63f6ead0560cf30e50e7708ac857ec7ad9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__xilogravura/profundidade.png",
+        "bytes": 85748,
+        "sha256": "58fb1f3cf40c91738ec94f555baca061250e2f8364d58f7b6c79270ab3890196"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__xilogravura/silhueta.png",
+        "bytes": 6547,
+        "sha256": "c5d8a05ebcbf00fba13916a7076144329eaca41e0a27b0f50c4c8589cf085072"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/oasis__xilogravura/zonas.png",
+        "bytes": 10294,
+        "sha256": "ab4f54f52a8956ac504437094819ff2fba803a100a8fe286da819fb51cdce2e3"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__aqua/ajuste.json",
+        "bytes": 826,
+        "sha256": "ae91f7a95f2493e27a28d1fa16053f65bc2bceb02310c9582d97c6af4ab04d46"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__aqua/profundidade.png",
+        "bytes": 77664,
+        "sha256": "bdbf42d7de7214c5604fc21017c618fd179b899a4ca3e6f1840ce92999052740"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__aqua/silhueta.png",
+        "bytes": 13198,
+        "sha256": "291b3823e51577fbda8515c2d450391204a5119425fef91d8b5886017d467663"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__aqua/zonas.png",
+        "bytes": 14537,
+        "sha256": "f3adc17cf262758003e941959ec7274bf7b5d1f9f935baf8df48003d11ec2bce"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__pixel/ajuste.json",
+        "bytes": 825,
+        "sha256": "78ec620406b74407d16673bc0170fc10f206c5b2e3e29a716f576e563bca70eb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__pixel/profundidade.png",
+        "bytes": 53200,
+        "sha256": "6fde8a45e00c3a0fedd28827bbcadac8447fa67bfcd3203ed2dd84e390de7583"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__pixel/silhueta.png",
+        "bytes": 6733,
+        "sha256": "f4e3c6be62a68800d18576aa89e156f56392e79b70be705268bc2b3b9ddfe8a7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__pixel/zonas.png",
+        "bytes": 14180,
+        "sha256": "e44bedc0cd35e06f8828c716546f81e54d0fdbdcb0cad36cc68a23dd740cfab9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__ukiyoe/ajuste.json",
+        "bytes": 827,
+        "sha256": "e6f1b43c644fea1f07dad143d6ec5a2148148427c0addaf02c9287abc4f598cd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__ukiyoe/profundidade.png",
+        "bytes": 76279,
+        "sha256": "1748c4d1af9df899f0a0fc28eb62c156ed4d1cb4ce16d56d72ee4d9a7772074d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__ukiyoe/silhueta.png",
+        "bytes": 13368,
+        "sha256": "9a1a67f8af1cad20c092fa99984ec508945097f95d5a7aa5d6c29c93a6f65a00"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__ukiyoe/zonas.png",
+        "bytes": 14620,
+        "sha256": "8fcd84bb2a6063c6b426e959393b8d344523ee09d0c09a53363fb6daa1a035b8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__vangogh/ajuste.json",
+        "bytes": 826,
+        "sha256": "76c215b62d2c4f45fb86763b8d816bd54108092f50b9708a42cd9721f89b29d2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__vangogh/profundidade.png",
+        "bytes": 78051,
+        "sha256": "f5fc94e3fd24c6421e1b3aeca9a00b6306d777d457c4e1fe47b2c14be20d2767"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__vangogh/silhueta.png",
+        "bytes": 12977,
+        "sha256": "db329f6299ab4f2f5e934c0bbcd8a7b72412bf935457fc3b63a6824e0e1c9cd1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/pantano__vangogh/zonas.png",
+        "bytes": 14518,
+        "sha256": "8a72b3a9548df3751cd414ca85e35d18a3a6d7bf9534084b6bac3a55d1027787"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__cozy/ajuste.json",
+        "bytes": 375,
+        "sha256": "5e78bb6d769f518d8d1676b82505d8873ce378675aeaeb04d78a8bce00ae4e8d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__cozy/silhueta.png",
+        "bytes": 18170,
+        "sha256": "b8b8806d0c943aab7e6e8c9b5d00886fffe6ef9e0f61ad4b47b173287b9e7d30"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__iso/ajuste.json",
+        "bytes": 375,
+        "sha256": "a2cbd887aee62b6ae9d5efa9ec6ed8d57f774c69ae021a63cbc3a2b350619845"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__iso/silhueta.png",
+        "bytes": 17383,
+        "sha256": "cf0008bb7ac2834a18dc5d85e7a614fe6c05b9ceca22c7e5761d88cf74066f25"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__needlefelting/ajuste.json",
+        "bytes": 2047,
+        "sha256": "6dbaac60229af305705c23a79e414b9978c687c877ea164a77540273a3125fd4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__needlefelting/profundidade.png",
+        "bytes": 113459,
+        "sha256": "a491fea490dbf29939a2db03e321e563d54a37a838a3ee9207cb100b84fb0c51"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__needlefelting/silhueta.png",
+        "bytes": 13452,
+        "sha256": "c66616d9926767220c8433f763c8512373e73cdcfc76b27c8340c673502f1142"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__needlefelting/zonas.png",
+        "bytes": 7929,
+        "sha256": "b00e9eea4e4945cdb7815252db4791197bb4298a078d19b407e34ad0f76da2e7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__papercutout/ajuste.json",
+        "bytes": 375,
+        "sha256": "2435ed2ae7ae3a57c8f2d5af61fb543367dddf9d31c439e413b165365a8116eb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__papercutout/silhueta.png",
+        "bytes": 15989,
+        "sha256": "ed0b603bb4fa96f0ea654c9351cb124ea2a3f7e2a61e34b4e55d6edada2d6480"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__pixel/ajuste.json",
+        "bytes": 2156,
+        "sha256": "fbd8173789d63b6f97b61db1f1060148fed4fd4e3570ccb42966a21d5d5c9714"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__pixel/profundidade.png",
+        "bytes": 82957,
+        "sha256": "8e8d9bd538f46210e11da855aa9a1935af464c3edbcb01ea983cfcbb27b3bdea"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__pixel/silhueta.png",
+        "bytes": 6603,
+        "sha256": "df3ee29430f6357ad23425bf55b3683eaa76d2b2ef04e17c3bb96f947cbdae02"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__pixel/zonas.png",
+        "bytes": 7759,
+        "sha256": "be0a60c84e67d9bea8bd96373f7148b18d47e657ac5cbf137492f446e517c8fe"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__vangogh/ajuste.json",
+        "bytes": 375,
+        "sha256": "a0c5f1c0e13f0490c350607bf44409d72e882cf813b71aefa024466e9b92d521"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/postapoc__vangogh/silhueta.png",
+        "bytes": 16315,
+        "sha256": "f767b26becc315187f71f1cae0fed66be62d766d1b13cbd00660f96857b6ff5a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__aqua/ajuste.json",
+        "bytes": 18853,
+        "sha256": "f7220ecb18454c9230b715116b0d75ec96c22fffc8853f57d29b114ba58e4c65"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__aqua/profundidade.png",
+        "bytes": 35896,
+        "sha256": "c5f55988548f44bd14ce28616b47d86d13073d05220e343e712af5aa73fd3514"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__aqua/silhueta.png",
+        "bytes": 13690,
+        "sha256": "588230de2761fc30e29ccef6e1fcc617bc1475d36abc7226ea1d91d3dc235d76"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__aqua/zonas.png",
+        "bytes": 11888,
+        "sha256": "4c5f06242266daee4adb2c99a9d5082e4703c2a9e9f340da1f76d46cb4baa95e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__pixel/ajuste.json",
+        "bytes": 2955,
+        "sha256": "6f2b7af528770b1a51342297dc1e2568653986baa50f191b5bcd0976fc1709ad"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__pixel/profundidade.png",
+        "bytes": 25315,
+        "sha256": "2fbc99f38f66d36ed676917a1a3726bcc2cb1dd888c4eb29d35dc71611242e3a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__pixel/silhueta.png",
+        "bytes": 8377,
+        "sha256": "7e16a74597d000bb3905e99d21c53c2ac83c97e6bd3965502c6b5da73230e21d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__pixel/zonas.png",
+        "bytes": 11957,
+        "sha256": "5c0b29e6535bd05d874a8559f99e5665c337a7f50ade586298fe5aa4ed12e422"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__ukiyoe/ajuste.json",
+        "bytes": 4975,
+        "sha256": "9262d5bec2d2d9a40f3e27b7e86a744283c4f5ba6498c65f1289ffe25170cb75"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__ukiyoe/profundidade.png",
+        "bytes": 38196,
+        "sha256": "b9ca3814b58ffb5d29939ba49d34555c8f1c35e62c1c26f50a4c5e938b80f07d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__ukiyoe/silhueta.png",
+        "bytes": 14681,
+        "sha256": "81ec88814e636fd937a8816131ad944bb97f2dddd4ac5ec3a30025ec972d3a54"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__ukiyoe/zonas.png",
+        "bytes": 11222,
+        "sha256": "1f2f9292366cd2a8d828744a1591caaa2f0a47dfc5e8372845936bcbbbc81da4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__vangogh/ajuste.json",
+        "bytes": 2980,
+        "sha256": "2a991811ba9f8e5d79feabdae3b32585001501383c2d6ef9cf7428241497e6c9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__vangogh/profundidade.png",
+        "bytes": 39614,
+        "sha256": "9f2a90ec6c5ffe6d9aba3536da572398848498d18789267549079e65bfffd6f0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__vangogh/silhueta.png",
+        "bytes": 16245,
+        "sha256": "e79b815698619b2e9a9a6f731232481c0e6d06aaced1766f1efbdc2be82e4d29"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praia__vangogh/zonas.png",
+        "bytes": 11718,
+        "sha256": "a1e35736b4e5e058648067e2d963a2165fb4482879568705bfa07b46b2135574"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__16bits/ajuste.json",
+        "bytes": 1138,
+        "sha256": "91f20237041703b147642f209d08d0fa44dab5f4e98ab8b4371ed6892b52c3d7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__16bits/profundidade.png",
+        "bytes": 54724,
+        "sha256": "c5df4409663b69305c01542bc2c71e54053ab23b25893d906bad48a56e5fd762"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__16bits/silhueta.png",
+        "bytes": 4626,
+        "sha256": "8d83f40fe0259aba00f2798530a51783db35bfc23548f041a9d557487f1f4d27"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__16bits/zonas.png",
+        "bytes": 9418,
+        "sha256": "06be5b166977800c9ae1bc0b24ebe19a7839a0a4b244bf764d820ea0449d7441"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__clay/ajuste.json",
+        "bytes": 1134,
+        "sha256": "a9ea5764fbde6179e2d8efdb20fe24574ec212db1ff59884620ad5695ac33dfa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__clay/profundidade.png",
+        "bytes": 69830,
+        "sha256": "39024993a4203d126a6fad72ad52559b7009003668ab0ec2cb59d649568c0ca5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__clay/silhueta.png",
+        "bytes": 7867,
+        "sha256": "8b60479f0913a6a2642150ce81ac6fe858d8e50a38ae566fb6523521b4b2fa01"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__clay/zonas.png",
+        "bytes": 9609,
+        "sha256": "979e74c5cda6bb93e18f7ff8573826b561c0b3acc0bac6b058b4e4c521147f95"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__papelmache/ajuste.json",
+        "bytes": 1130,
+        "sha256": "1fd3cb253bd1fc78bc7278a06d728ea3ba0d95f5b7b90dd0b3fb01ac7e68a281"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__papelmache/profundidade.png",
+        "bytes": 68027,
+        "sha256": "2d56abb17628fc17c420b17f8909b463818fd6ce893e647c24a70363ae9b23ab"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__papelmache/silhueta.png",
+        "bytes": 7676,
+        "sha256": "a07bbfa4c3ddc796e4c20f6f3bcf5fb731e77c406b50fd990bde23aa75492e22"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__papelmache/zonas.png",
+        "bytes": 9996,
+        "sha256": "bf2eff585be1882038ed1d4dfef8e8277e2008a527133abbcfe87488f0ec85df"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__pixel/ajuste.json",
+        "bytes": 1134,
+        "sha256": "a0a6ed014ca562d68b51b8570095e1f3ae8af89805cf0be9c6d9b1bc12a1955e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__pixel/profundidade.png",
+        "bytes": 58045,
+        "sha256": "81386792ed4a305ffdc4e15187f5a29f4393493f90591674d559270216f8b6d9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__pixel/silhueta.png",
+        "bytes": 7498,
+        "sha256": "5cc2204fff49c68b3b5daa4110535501d1b7371e2e02610391d2c4bc380947db"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/praiaeuropa__pixel/zonas.png",
+        "bytes": 9282,
+        "sha256": "ec15e6ac101ca141d23ec39a6b5fcac6b763b2b8ba910f9dea8f9996fda1dd07"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__clay/ajuste.json",
+        "bytes": 304,
+        "sha256": "6ee276aacbc074f121ffe6f2c23ac7c497179378c927386a8790f254d363faed"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__clay/profundidade.png",
+        "bytes": 81792,
+        "sha256": "d57a52df015e4b67a2a8d541e28bc4867fc974d46c8770742fd8102a86588d91"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__clay/silhueta.png",
+        "bytes": 20418,
+        "sha256": "9fcefcdf9cfa35d3e7302869ad69c8bf1bab1d602360cfcc0b6d802861e5fafa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__clay/zonas.png",
+        "bytes": 7955,
+        "sha256": "03a1da7a9750f7eb37ad7082ba20c296c925bdd8a7f8231d18fc00219136aac9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__impressionista/ajuste.json",
+        "bytes": 304,
+        "sha256": "2fe5f5ee772bd638cb3371719ed768774198409f8e6346b5ac3e6942a038b91c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__impressionista/profundidade.png",
+        "bytes": 90816,
+        "sha256": "f43c5f511cb35ca250d2b96b503b06d208374a297bea0720c49ca01d2bc2ffea"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__impressionista/silhueta.png",
+        "bytes": 25370,
+        "sha256": "218263c97a8e426ab3bff1d62173275c2b28c9721df4e34b5be0e773aebb8080"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__impressionista/zonas.png",
+        "bytes": 7984,
+        "sha256": "53526e048cd768db8763439dbd03bbb5a78d0d5a5e06d05a19d8dd340cacb86d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__papelmache/ajuste.json",
+        "bytes": 304,
+        "sha256": "c2883f2b5b8d7d6aa16567086997a99c087a24921dc45698486813c4b4ad3d33"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__papelmache/profundidade.png",
+        "bytes": 89541,
+        "sha256": "818bf6b5652d26777101e5dcc7851d3c3d20e67a8d79e316896849630c0cdc0c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__papelmache/silhueta.png",
+        "bytes": 20835,
+        "sha256": "659b9e9f0d1d1ffe6150cb22fe8685d6d3788ac28cfffcbdf9916722409f878e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__papelmache/zonas.png",
+        "bytes": 8042,
+        "sha256": "db6ea16ea683e6e00dc5cb70a164119665a124f59405dea18147aedcb97d1fc8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__pixel/ajuste.json",
+        "bytes": 304,
+        "sha256": "9a2565bd2518731ef1dbfd4b4319883e5797714ea83705807e6053afb2457d06"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__pixel/profundidade.png",
+        "bytes": 61307,
+        "sha256": "3ce980c4e13dbb15d58f4a74cf22c634b77a6b07c273e4903ed510f15c68ce68"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__pixel/silhueta.png",
+        "bytes": 8270,
+        "sha256": "f7c27489d39a83434f3e32a53cb1ba345649b184652ecb68281458c64e200467"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__pixel/zonas.png",
+        "bytes": 7959,
+        "sha256": "d01ff7b657d54bc48a4aee8d36b77fe49d450a9cf23323e4e196437704a99c7b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__point/ajuste.json",
+        "bytes": 304,
+        "sha256": "8e05482b2abbd80bc184bc9693efade8d1c1cd32a1e1490d36334132f2618e7c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__point/profundidade.png",
+        "bytes": 96194,
+        "sha256": "ca2458fa196886420e372dc917fcbf817ec59bb5878fdc563f5c3ee7452a4c50"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__point/silhueta.png",
+        "bytes": 13258,
+        "sha256": "649a99cc4a9f2581974e75cd2a1975ac795266e1ba3b5e151dfc04b414e175b8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__point/zonas.png",
+        "bytes": 8062,
+        "sha256": "ffd62bcf8b7aac0deb46f667c7d1f1eacaea54a54fa2d9020562c14ce69ce268"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__rupestre/ajuste.json",
+        "bytes": 304,
+        "sha256": "e331655bc7e5cb51c028be400f7a6cd218f19eaea4d5326d24704114fea9eeb0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__rupestre/profundidade.png",
+        "bytes": 82514,
+        "sha256": "b54db2efb12605758f119692fc5c865a8cb242566a39203a81dbf0faea76e4a9"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__rupestre/silhueta.png",
+        "bytes": 23024,
+        "sha256": "067b9be192adba8582f29e6bb1d991f393763db66597e883befec89a8057d03c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__rupestre/zonas.png",
+        "bytes": 8029,
+        "sha256": "0845661e20ac4fb6f5656f8ef453686ab98b6dbb9da117b1fb2d44e24e6acc94"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__ukiyoe/ajuste.json",
+        "bytes": 304,
+        "sha256": "59419da214f0d305e1a2124a3a8d6351b0fb51017068d743b1b13c8e3af14c4f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__ukiyoe/profundidade.png",
+        "bytes": 86841,
+        "sha256": "501607475879cf5abb29ddde91548493c2dd3b34ad92afb81c30d918552bb4ce"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__ukiyoe/silhueta.png",
+        "bytes": 25080,
+        "sha256": "e77e7c1f88585188a28f70dc567dfcda1345523058348c658fe9ac56e7cbf5d8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/savana__ukiyoe/zonas.png",
+        "bytes": 7985,
+        "sha256": "bfbb11ef9fb2b028ef24b037516fd98c3985fc68daa2652dd93f318256cd87d4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/tanque__needlefelting/ajuste.json",
+        "bytes": 373,
+        "sha256": "eb9f1e21da67c9555b283a3318f36f3c1f3c53e3e6afb352d03ffe854a4a5978"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/tanque__needlefelting/silhueta.png",
+        "bytes": 5076,
+        "sha256": "56dea27932cc6fba1c2fcb67ca1d291c5679513a307cf074316af9766218efaf"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/tanque__pixel/ajuste.json",
+        "bytes": 266,
+        "sha256": "8880dcbef9895fece40f3b8fb00e97d46be54abd81602f682a60ee63f3c2f9c4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/tanque__pixel/silhueta.png",
+        "bytes": 12020,
+        "sha256": "d2b0d358fe355987feb4dbe74d7fe2a435da73c42152c649595608341a218567"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/tanque__pixel/zonas.png",
+        "bytes": 14687,
+        "sha256": "bd2f9900f4cd7ab65401543040e290b0662c422068e85a789f681fb4179e718f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/tanque__pixelart/ajuste.json",
+        "bytes": 373,
+        "sha256": "c020e728ba2f96a719d3906cf082c6b0e66f99a6e5685addbc0c2e30e80658bc"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/tanque__pixelart/silhueta.png",
+        "bytes": 4680,
+        "sha256": "b2d21d966c5fd4cbd65ba2f4a603961385bcc7fd22582d45f119a2c9bfdee8f1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__clay/ajuste.json",
+        "bytes": 673,
+        "sha256": "0bcdacc6aaa106a7ed03ea5ee0658e19908a138d91b4de844209c29b233e832c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__clay/profundidade.png",
+        "bytes": 68568,
+        "sha256": "278e9313c47d5630e56f3876ff2dd768457404d3b3bea650fdee3d1c681ce3ad"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__clay/silhueta.png",
+        "bytes": 8148,
+        "sha256": "13bed440d8be1ccb554916fc3dd78256c8dcaab0d984ab64f9d249b1b618d2fa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__clay/zonas.png",
+        "bytes": 10261,
+        "sha256": "991d88ccd03eae4a454e8196abb7c82ac8c88a7008b65af7995247788285bfb6"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__cozy/ajuste.json",
+        "bytes": 673,
+        "sha256": "e15c39baebee564f4738112028ed966687037a9fa74e469846b826c0e254aaee"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__cozy/profundidade.png",
+        "bytes": 67012,
+        "sha256": "277f91127e68be2898232d452e05ca2a79458d8bb965577dccc1d2d3fc01d593"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__cozy/silhueta.png",
+        "bytes": 7661,
+        "sha256": "51d5f069af1d76d922c05079591c6ffa9392d957de937cdc0cb9e28fd97971c1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__cozy/zonas.png",
+        "bytes": 10114,
+        "sha256": "9f2c954172ada79c2bf7663c500f786a063ac397ebf4d83254e5cd1087d04de4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__lowpoly/ajuste.json",
+        "bytes": 583,
+        "sha256": "17f1105bb12037751f4735bad57505d6e83bd24f9a7c6d5208acf0447cb4d009"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__lowpoly/profundidade.png",
+        "bytes": 71830,
+        "sha256": "bd43a9ef853cbc28091a8b56659c35d7b9336885c9033cf4e3be5f8d501ba268"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__lowpoly/silhueta.png",
+        "bytes": 11617,
+        "sha256": "999ab67e549b990e5147af657e198058ff10cacb52a99cb648863ab894d64203"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__lowpoly/zonas.png",
+        "bytes": 9790,
+        "sha256": "8b2662c4e17ac3a6b1544f508d5f3be42a75481cad596c9325558c9e31f0d205"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__pixel/ajuste.json",
+        "bytes": 674,
+        "sha256": "917c187aac4596df4d5b54f065b52925d9c951156b81e714884c3e44274898b2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__pixel/profundidade.png",
+        "bytes": 52715,
+        "sha256": "f628afa6be71528a9b74841b0a50d5c2194ae14b080d98038ff8ae54de9e2d5d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__pixel/silhueta.png",
+        "bytes": 4860,
+        "sha256": "a8d6057a120ce35f56df94a194431bdd46c1e6ba10e39483437a0c3401e28e2f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__pixel/zonas.png",
+        "bytes": 10258,
+        "sha256": "667430ef7a81417501f060d00ddf2b012d20fbdb23305ee3c70ac1288ee1ad83"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__point/ajuste.json",
+        "bytes": 674,
+        "sha256": "0b1ddaf511cca120a3d7cd158d3e3ce9006e9f0329919a308bd995b1c35be44d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__point/profundidade.png",
+        "bytes": 70544,
+        "sha256": "b43ef84cf1f4e5661902b05193ef1fdb126927e22a78f05d16d17d083c907cfb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__point/silhueta.png",
+        "bytes": 9069,
+        "sha256": "c00119c3962d058c90d37858cba546fcd06ae37b0b3940ead774cce599993c11"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__point/zonas.png",
+        "bytes": 10491,
+        "sha256": "cdd994f54b351f726309489e67f0709e37d0a53766368f2cd3300357e8743407"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__point2/ajuste.json",
+        "bytes": 677,
+        "sha256": "505464a9bb4908b49f10dc8b0d77eed5c4bfbd31baa56fc576bedbb22ef20a7e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__point2/profundidade.png",
+        "bytes": 69109,
+        "sha256": "2e0938b078f405a89560d062d012fd56ce09b4a3c1c86f22c1a27ce35cee0ff5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__point2/silhueta.png",
+        "bytes": 10824,
+        "sha256": "964122377a29c8d77785d0837e1ca093639bf795e83f616d85c7f6fc1f903cc0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__point2/zonas.png",
+        "bytes": 9779,
+        "sha256": "13f5e3d270a3046011f866a3b87f12d7f2401024f10263d4c3871a8d69735554"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__ukiyoe/ajuste.json",
+        "bytes": 675,
+        "sha256": "07b0da995f5aa4ea6c789c83e1f2b1c8a13a8300247be65bf007173c4bfb94b1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__ukiyoe/profundidade.png",
+        "bytes": 71436,
+        "sha256": "41fe1e1d37ab1816a258ded621d2174d94fab8bac23cce7124b8a020e2b9cf95"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__ukiyoe/silhueta.png",
+        "bytes": 7715,
+        "sha256": "63a2843649fedd02f6d32783f9f276183bcde3d703d86758fd4a1f93bfddf29b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__ukiyoe/zonas.png",
+        "bytes": 9407,
+        "sha256": "e9b0a7c7984a1c6b035bbd28cd24e3a426a28f12c77d1ffe78c44c9a2a8b0c74"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__vivid/ajuste.json",
+        "bytes": 677,
+        "sha256": "b8f985bbc3f0de3ef72b74c3aee87107772e3b9b71003ea2cb740a724e710ec8"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__vivid/profundidade.png",
+        "bytes": 67857,
+        "sha256": "1b7419ea43c7c6d866459dbfcb33f36ac3138ecc372df1e4751c9db332bbe4a5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__vivid/silhueta.png",
+        "bytes": 10446,
+        "sha256": "3f56ca1296a332debf2637f81344cefece3a26bc77a74194f014a13a99b6613a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/templo__vivid/zonas.png",
+        "bytes": 10424,
+        "sha256": "8ecb4aa40b5f41e2f7c3aef445a10f6c8f46e6140c57ccebac60cb188b501484"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__16bits/ajuste.json",
+        "bytes": 398,
+        "sha256": "382b6b942bab1cc3acd7e5adcb664f659991233f39ec6bc5da25f0e384555607"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__16bits/profundidade.png",
+        "bytes": 66864,
+        "sha256": "114adc7eaf0c34d96219c9ce3d94ee084062d2be3045ef47ff3cad0f349f1ad5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__16bits/silhueta.png",
+        "bytes": 4010,
+        "sha256": "5e650d49983b58cf23657ab474dc08555343f144dd830d4a0a62c6620241df93"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__16bits/zonas.png",
+        "bytes": 10669,
+        "sha256": "7d9a7dcb8eb31aa0f6c0ca6f568ac6064e85dd15977b3c3938bcccebf944a5ee"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__8bits/ajuste.json",
+        "bytes": 398,
+        "sha256": "feefc66c8b6eb09bc0bceea62d55590bf14e31fd8596191e1ce1f798a0b761a7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__8bits/profundidade.png",
+        "bytes": 71353,
+        "sha256": "636fd00ca9a2c0d9f51a7a6cd0d96012c8b7ee4a3550df17debfe48de3df4788"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__8bits/silhueta.png",
+        "bytes": 6327,
+        "sha256": "23e2c9484f6f9429104e227e96742c26e152088af3a7bd8404b09a67d3df9b6a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__8bits/zonas.png",
+        "bytes": 10863,
+        "sha256": "b0bb0ed23b475e910a870e110c77ed999c8770c7b5e2ad175f165d275dc4c30e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__clay/ajuste.json",
+        "bytes": 398,
+        "sha256": "a763751a392166349fb849c47b2b32680754c5e792d7bbcfbf48947f5158813c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__clay/profundidade.png",
+        "bytes": 69490,
+        "sha256": "89f3e81a30c6e72f9a6595038e048848567aa78a9dde121574038b3276735b3f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__clay/silhueta.png",
+        "bytes": 5119,
+        "sha256": "7c9b798a731fc011464eeee597386b28c8118728facbf0b3e9db01e14ff7e2f7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__clay/zonas.png",
+        "bytes": 10509,
+        "sha256": "a08cc56ae74d0beacabfd3bf1af03c52c9e43d64bbdca2a6a0f666f27ba8fc2a"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__pixel/ajuste.json",
+        "bytes": 398,
+        "sha256": "abe4d584324388027f3cf74bb46a3ba3f398335c5c7ce2e6b9fb0bb91f96043d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__pixel/profundidade.png",
+        "bytes": 71255,
+        "sha256": "cc9751c945960da8084ce93b57f26ddb4e2114d48b0aa9512b5febbf61d50cc7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__pixel/silhueta.png",
+        "bytes": 5700,
+        "sha256": "65e5bfb75943a436b8053758b7fc90d0a79375147c54d24d568661cf9c70b2c5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/trincheira__pixel/zonas.png",
+        "bytes": 10452,
+        "sha256": "53600e608ec975bd3875ce96a39b4dca8f7874baae13a6c6d5c38680052e09c2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__cartoon/ajuste.json",
+        "bytes": 2496,
+        "sha256": "528bd318a7f4a279da47c6dda8fb0e59e7916e7bdd20a0386b83f4692aaa7c9f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__cartoon/profundidade.png",
+        "bytes": 100031,
+        "sha256": "684a982e556f526b67104e33056fa1b98c090a431e48475436d19ca9c5b766bd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__cartoon/silhueta.png",
+        "bytes": 13917,
+        "sha256": "942695d84e15d49aa4628a03c0991a10e972158663b18dbee54516a433f7e483"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__cartoon/zonas.png",
+        "bytes": 11101,
+        "sha256": "acb2d87b30dce0e9e142bdc2ab78642bef5f57cff34c37118895407627c21856"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__clay/ajuste.json",
+        "bytes": 2495,
+        "sha256": "bd4849901c73d22fd31591b86958d84c5fba8fd770483b587f1adee6049955c4"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__clay/profundidade.png",
+        "bytes": 100336,
+        "sha256": "9116b46ad6002439ce509962036289768a78564a646cae504f2e86ef4942373e"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__clay/silhueta.png",
+        "bytes": 11068,
+        "sha256": "a9578f98d6ef98b6b7bef69555a137defd1c5f93aaf61e80c2d00de90d1a2f6b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__clay/zonas.png",
+        "bytes": 11033,
+        "sha256": "b519133859f1964c24e2b381d10c3178744ccabfae30740ab49e6c99104da0f2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__impressionista/ajuste.json",
+        "bytes": 2495,
+        "sha256": "1ca51f87654412921c4fa5f393732ddc50a4aa274603f4cd0a5213f86c60dc2f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__impressionista/profundidade.png",
+        "bytes": 101982,
+        "sha256": "c831d42c69bb27848033262b88ba85036ba1a4ef7314368ea4fb74961eef09ce"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__impressionista/silhueta.png",
+        "bytes": 10773,
+        "sha256": "b2f98af012be44a05855a4a0cf4228d67814a3d64efaa2bfb61fbf14f6be4a01"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__impressionista/zonas.png",
+        "bytes": 11156,
+        "sha256": "a6cb12c9558459f1e3c10e55e3c380d42bbfc47fbbcdc38b52fff758809d3a48"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__lowpoly/ajuste.json",
+        "bytes": 2495,
+        "sha256": "dc0155d6efc88e3094714d145377ca98185209b27559756eb2c96dd880caddf7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__lowpoly/profundidade.png",
+        "bytes": 97703,
+        "sha256": "f6beb6246d61afd9d9518b2f3f4d0678c01bb54419b3fec3bdd7f885e77b61aa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__lowpoly/silhueta.png",
+        "bytes": 11000,
+        "sha256": "0ad8a479752aabdecf6690f79b9d3c3ea11b489082ab9c2e9991ce61a466cebf"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__lowpoly/zonas.png",
+        "bytes": 10866,
+        "sha256": "f105fe7bdc8ec94e92c6d1d703003b59b0c26578f345f649bb701a0265711715"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__papercutout/ajuste.json",
+        "bytes": 2497,
+        "sha256": "f15bc9b6358cd863f81bb0d0892808984195d2799d250c7ee0ecb572665dd5ca"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__papercutout/profundidade.png",
+        "bytes": 98506,
+        "sha256": "8e6701cb2956d5da796ab6cacfecdb9a2630698032c5069570594453eb7af143"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__papercutout/silhueta.png",
+        "bytes": 12028,
+        "sha256": "80de5655e54c54e48dc17c60b6c116adc09b3116dce2f8a4b85947115ae066a2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__papercutout/zonas.png",
+        "bytes": 10665,
+        "sha256": "2e4e954945458bb86f132653adf8be8878764d5ee2431094f93fe8994f2ecbbd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__pixel/ajuste.json",
+        "bytes": 2483,
+        "sha256": "12bb91eba1193bbbb97832e535f8fa2d278ca7fdba380f61fcee6d332857ad5b"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__pixel/profundidade.png",
+        "bytes": 91194,
+        "sha256": "d793411e888ccb522eeee83bafdb87c6ac009dcb21bf4d08f7c6b894d96b7cd2"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__pixel/silhueta.png",
+        "bytes": 5389,
+        "sha256": "3fa6ac8f2813fc979899f4dffba4fc47017b960d46e61f48226496ca674e3f4f"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/vale__pixel/zonas.png",
+        "bytes": 10792,
+        "sha256": "ca57753af40bb6dcc63be0ae6b4c844da5c643a8cba72b6a34591fca805b1917"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__aqua/ajuste.json",
+        "bytes": 302,
+        "sha256": "f35f97a33016acc0f0ccade58ba9f6510a82e3ed8221422325f5bc862e8ffd18"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__aqua/profundidade.png",
+        "bytes": 91659,
+        "sha256": "67f26e3aa1911c8a5c6e6f366041675ec955f3adfa6ffcdd8fb49b5a6fccfee0"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__aqua/silhueta.png",
+        "bytes": 11427,
+        "sha256": "847413c3017276d851637a1d60864d89e9f5133ae55114245d2dce2d98eed46d"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__aqua/zonas.png",
+        "bytes": 17552,
+        "sha256": "6649c3d6fc64317587b79d964c8c617d5663cc0d56930c96e9b9561fb05951d1"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__pixel/ajuste.json",
+        "bytes": 302,
+        "sha256": "c1fbabbf1c26d48940ed366b39227e43cb8f2bc5a9c2d8b18c9093bb090037aa"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__pixel/profundidade.png",
+        "bytes": 76003,
+        "sha256": "009bd7c426f5ad6de715e151adba8cd356af4fd671e23eb675a6ed328957360c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__pixel/silhueta.png",
+        "bytes": 9923,
+        "sha256": "bad571e722de4aec4d07684b4afb5dfa4009afb3f590fb23e1fe1efa8d0229f5"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__pixel/zonas.png",
+        "bytes": 15647,
+        "sha256": "3c21492f952a76bb86bd0e854f5ac9ae85b75df4bb71d65ab040cb133e616a3c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__ukiyoe/ajuste.json",
+        "bytes": 302,
+        "sha256": "3cd1a1a9983841956c10bbed6e27d4ccb9d40cd51b8a766916b9e8bc4e303270"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__ukiyoe/profundidade.png",
+        "bytes": 89057,
+        "sha256": "03807d1e7c6b6378069ce9f5c9beaf2d327c656c45e70a4642d13da8d53d60dd"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__ukiyoe/silhueta.png",
+        "bytes": 9700,
+        "sha256": "55f9a7e2c4170031dc8e932a62e062f583012e5bc545226ee1aa1fab382274fb"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__ukiyoe/zonas.png",
+        "bytes": 15236,
+        "sha256": "0619bf0aac902f7c459d521424e78584c0658b2d906e7e5a3bb510244ca062d7"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__vangogh/ajuste.json",
+        "bytes": 302,
+        "sha256": "bb370d129920a189528f8ae5124d3773463deb701e50f97dcc5e2513f4a17b7c"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__vangogh/profundidade.png",
+        "bytes": 96724,
+        "sha256": "c74825cff0de38234bd4e388749b8e982b567225f8f301b9a804408825444946"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__vangogh/silhueta.png",
+        "bytes": 17521,
+        "sha256": "ead98b1a8af1bd7b96ed088a04be9c420c187f01ffe647a64a14f19b26bd8901"
+      },
+      {
+        "arquivo": "assets/atmosfera/ajustes_artes/velhooeste__vangogh/zonas.png",
+        "bytes": 24734,
+        "sha256": "38f4967c2484a7a6d20c12fc285b3cfc664935b1b968f9867a4051e4f8bbc1b6"
+      }
+    ]
+  },
+  "aceite_visual": "pendente, fim da fila por decisão do dono",
+  "laboratorio_substituido": false,
+  "artefato_Play_gerado": false,
+  "nota_hash": "SHA de JSON corresponde aos bytes locais Windows; Git pode normalizar CRLF para LF. SHA de PNG é invariável."
+}

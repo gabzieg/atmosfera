@@ -99,7 +99,8 @@ private val NOMES_ESTILO: Map<String, String> = mapOf(
     "doodle" to "Doodle",
     "papel_mache" to "Papel machê",
     "feltro" to "Feltro",
-    "van_gogh" to "Van Gogh"
+    "van_gogh" to "Van Gogh",
+    "vangogh" to "Van Gogh"
 )
 
 @Composable

@@ -31,6 +31,15 @@ Cabana/Doodle e variantes da Bruxa já tinham mapas próprios na fonte: não é 
 
 Neve: o [inventário atualizado](evidencias/guia2-2026-12-08/neve.json) distingue um overlay desenhado existente, onze máscaras de superfícies marcadas e **346 pares ainda sem acúmulo próprio**. Isso não certifica onze novas versões artísticas de inverno nem encerra o pedido de neve no catálogo inteiro.
 
+## Procedimento de mapeamento definido
+
+Decisão direta de Rafael em 08/12, após discutir o reaproveitamento de mapas entre variantes:
+
+- **Cenários ainda derivados/sem mapeamento:** fazer a marcação completa de uma arte e identificar os mesmos pontos de referência nas demais. Usar aproximadamente 6–8 pontos distribuídos pelas diferentes regiões da composição para adaptar os mapas; o recorte do céu acompanha a silhueta específica de cada arte.
+- **Cenários já mapeados:** corrigir e adaptar com os mapas, fontes e imagens existentes. Não pedir que Rafael refaça o trabalho nem tornar novos pontos de referência uma dependência para corrigir esse material. Comparar variantes e fazer ajustes locais quando a transformação geral não bastar.
+- **Interpretação do feedback:** “camadas desalinhadas” basta como alerta para conferir também astros/nuvens, luzes, fumaça e impactos. A silhueta de oclusão e os pontos de efeitos são dados distintos; revisar o conjunto sem concluir automaticamente que todos estão errados.
+- **Ordem de testes:** continuar a passagem pelos demais cenários; retestar as correções já feitas somente ao fim da fila. Esta decisão não altera o APK instalado nem representa aceite visual antecipado.
+
 ## Reprodução e limites
 
 - `scripts/inventariar_mapeamento.py --fontes <cenas> --contato <contato/fundos> --saida <pasta>` gera o inventário sem editar as fontes.
@@ -38,3 +47,7 @@ Neve: o [inventário atualizado](evidencias/guia2-2026-12-08/neve.json) distingu
 - Os assets do ajuste são vinculados ao SHA completo e às dimensões do pack. Um pack diferente segue seu próprio caminho de carga, sem receber o mapa deste candidato.
 - Sem novo AAB, Console, instalação, upload de artes ou merge. Troca involuntária para Esfinge segue fora desta rodada, conforme adiamento anterior.
 - Aceite visual e desempenho permanecem **no fim da fila**, não substituídos por testes, contato estático ou revisão de código.
+
+## Ampliação após atualização da guia
+
+A atualização com Esfinge, Jardim e Lavanda motivou a [varredura das 35 cenas já mapeadas / 172 artes](VARREDURA-CENARIOS-MAPEADOS-2026-12-08.md). Esse registro amplia a cobertura desta primeira rodada; números e gate acima permanecem como evidência histórica do commit anterior. A fila operacional continua em TASKS.md, com reteste visual ao fim da passagem atual.
