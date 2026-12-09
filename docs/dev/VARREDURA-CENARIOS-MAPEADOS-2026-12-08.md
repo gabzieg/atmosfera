@@ -14,7 +14,7 @@ A varredura comparou os contatos estáticos de todas as artes. Isso não substit
 
 - **Jardim:** recortes próprios nas seis artes, incluindo Pixel2, retirando o corte geral que atravessava árvores e montanhas. Reflexos derivados da água marcada; áreas de vagalumes ampliadas; abelhas diurnas; frequência de impactos reduzida em Needlefelting. A silhueta original individual foi preservada: preencher árvores por cor introduzia um retângulo de céu e foi descartado.
 - **Esfinge:** recortes por arte, borda de oclusão ajustada em um pixel, estrelas ocupam uma faixa mais baixa e respeitam a silhueta. Luar neutro mais claro com transição contínua, sem salto ao anoitecer. Sem sobrepintura artificial dos vidros durante o dia; luz noturna anteriormente aprovada preservada, com correção da lâmpada direita de Van Gogh. Insetos de dia e vagalumes à noite seguem a simulação Premium dos efeitos de vida.
-- **Lavanda:** mapas individuais de fumaça, impactos e iluminação; recuperação restrita dos ciprestes ligados ao primeiro plano, sem trazer manchas de céu. A fumaça de Van Gogh aprovada no feedback foi preservada. Abelhas com sol/nublado, vagalumes à noite e partículas roxas ao vento. Duas artes recebem luz discreta nas frestas existentes. Exibição do estilo corrigida para “Van Gogh”.
+- **Lavanda:** mapas individuais de fumaça, impactos e iluminação; recuperação restrita dos ciprestes ligados ao primeiro plano, sem trazer manchas de céu. A fumaça de Van Gogh aprovada no feedback foi preservada. Abelhas com sol/nublado, vagalumes à noite e partículas roxas ao vento. As quatro artes recebem luz discreta em duas frestas existentes por arte. Exibição do estilo corrigida para “Van Gogh”.
 - **Demais cenários mapeados:** prioridade dos mapas individuais e recortes das fontes; profundidade/zonas acompanham a arte. **14 máscaras individuais de vidro** recuperadas em Apê Fino, Biblioteca e Café Interno, com prioridade sobre a máscara geral para chuva/neve de interiores. Máscaras e buffers são liberados ao trocar de cena ou encerrar o motor.
 - **Velho Oeste:** retirada de faixa de céu pintado retida no primeiro plano, por região conectada ao céu e cor compatível; vegetação protegida.
 - **Cabana Selva/Ukiyoe:** imagem de fonte idêntica, pixel a pixel, à Cabana Lago/Ukiyoe. Reutiliza o ajuste já existente dessa imagem, com vínculo ao SHA do pacote alvo; não se aplicou transformação estimada entre composições diferentes.
@@ -33,6 +33,8 @@ Não recebem zonas/profundidade inventadas. Mantêm a carga anterior dessas regi
 Os outros **34 cenários sem marcação manual comprovada** não foram promovidos a mapeados por esta varredura. Para eles permanece a decisão de mapear uma arte e usar pontos correspondentes nas variantes.
 
 Neve: o inventário atual distingue **1 overlay desenhado + 12 máscaras de superfícies**, total de 13 artes com acúmulo configurado e **345 sem acúmulo próprio**. A máscara adicional desta rodada vem da imagem idêntica Cabana Selva/Ukiyoe. Queda genérica de flocos não equivale a versão artística de inverno; nenhuma aprovação visual de neve foi inferida.
+
+O inventário local de produtos foi regenerado após o nome “Van Gogh” passar a vir diretamente do app. Apenas `origem_textos` mudou em 29 linhas; IDs, preços, estados, títulos e descrições ficaram idênticos. Não houve acesso ao Console.
 
 ## Verificação e reprodução
 

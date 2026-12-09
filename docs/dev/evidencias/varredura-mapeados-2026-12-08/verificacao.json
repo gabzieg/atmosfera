@@ -3518,5 +3518,15 @@
   "aceite_visual": "pendente, fim da fila por decisão do dono",
   "laboratorio_substituido": false,
   "artefato_Play_gerado": false,
-  "nota_hash": "SHA de JSON corresponde aos bytes locais Windows; Git pode normalizar CRLF para LF. SHA de PNG é invariável."
+  "nota_hash": "SHA de JSON corresponde aos bytes locais Windows; Git pode normalizar CRLF para LF. SHA de PNG é invariável.",
+  "regressoes_produtos_play": {
+    "inventario_check": "aprovado",
+    "linhas": 361,
+    "alteracoes": "somente origem_textos em 29 artes vangogh, sem alteração comercial",
+    "testes_windows_utf8": {
+      "executados": 17,
+      "falhas": 0,
+      "nao_executado": "teste de symlink exige privilégio ausente no Windows; suite integral na CI Linux"
+    }
+  }
 }
