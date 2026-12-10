@@ -37,6 +37,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.terra.wallpaper.billing.BillingManager
+import com.terra.wallpaper.engine.PrioridadeArtes
 import com.terra.wallpaper.engine.Catalogo
 import com.terra.wallpaper.engine.Cenario
 import com.terra.wallpaper.engine.Estilos
@@ -96,9 +97,12 @@ private val NOMES_ESTILO: Map<String, String> = mapOf(
     "pontilhismo" to "Pontilhismo",
     "talhe_doce" to "Talhe doce",
     "doodle" to "Doodle",
-    "papel_mache" to "Papel machê",
+    "papel_mache" to "Papier Mâché",
+    "papelmache" to "Papier Mâché",
+    "needlefelting" to "Needle Felting",
     "feltro" to "Feltro",
-    "van_gogh" to "Van Gogh"
+    "van_gogh" to "Van Gogh",
+    "vangogh" to "Van Gogh"
 )
 
 @Composable
@@ -164,6 +168,11 @@ private fun StoreBrowser(viewModel: MainViewModel, onAbrir: (String) -> Unit, on
     val cenarios = remember(publicados, query, compras, revisaoAcesso) {
         publicados.filter { cena -> cena.nome.contains(query.trim(), ignoreCase = true) ||
             Catalogo.ambientes(cena.id).any { Catalogo.nomeAmbiente(it.id).contains(query.trim(), ignoreCase = true) } }
+            .let { lista -> PrioridadeArtes.ordenar(lista) { cena ->
+                Catalogo.ambientes(cena.id).any { ambiente -> ambiente.artes.any {
+                    Catalogo.produtoArte(ambiente, it) in compras
+                } }
+            } }
     }
     // Alturas variadas → efeito escalonado do mosaico.
     val aspectos = listOf(0.72f, 0.95f, 0.78f, 0.68f, 0.88f)
@@ -210,6 +219,7 @@ private fun StoreBrowser(viewModel: MainViewModel, onAbrir: (String) -> Unit, on
         CenarioTile(
             cenario = cenario,
             isUnlocked = Catalogo.ambientes(cenario.id).all { viewModel.isSceneUnlocked(it) },
+            temCompra = Catalogo.ambientes(cenario.id).any { ambiente -> ambiente.artes.any { Catalogo.produtoArte(ambiente, it) in compras } },
             isActive = currentSceneId == cenario.id,
             aspect = aspectos[idx % aspectos.size],
             onClick = { onAbrir(cenario.id) },
@@ -223,6 +233,7 @@ private fun StoreBrowser(viewModel: MainViewModel, onAbrir: (String) -> Unit, on
 private fun CenarioTile(
     cenario: Cenario,
     isUnlocked: Boolean,
+    temCompra: Boolean,
     isActive: Boolean,
     aspect: Float,
     onClick: () -> Unit,
@@ -247,6 +258,7 @@ private fun CenarioTile(
                     containerColor = MaterialTheme.colorScheme.primaryContainer,
                     contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
                 )
+                temCompra -> StatusPill("Artes adquiridas")
                 cenario.gratis -> StatusPill(
                     "Grátis",
                     containerColor = MaterialTheme.colorScheme.tertiaryContainer,
@@ -260,7 +272,7 @@ private fun CenarioTile(
                     contentColor = MaterialTheme.colorScheme.onTertiaryContainer,
                 )
                 else -> StatusPill(
-                    "Bloqueado",
+                    "Disponível para compra",
                     containerColor = MaterialTheme.colorScheme.surfaceVariant,
                     contentColor = MaterialTheme.colorScheme.onSurface,
                 )

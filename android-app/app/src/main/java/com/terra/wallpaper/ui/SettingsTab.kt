@@ -55,6 +55,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import android.widget.Toast
+import com.terra.wallpaper.ui.theme.Spacing
+import com.terra.wallpaper.BuildConfig
+import com.terra.wallpaper.debug.DebugOverride
+import com.terra.wallpaper.debug.DebugActivity
+import android.content.Intent
 import com.terra.wallpaper.weather.IntervaloClima
 
 /**
@@ -90,6 +95,8 @@ fun SettingsTab(viewModel: MainViewModel) {
 private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> Unit) {
     val context = LocalContext.current
     val intervaloClimaMinutos by viewModel.intervaloClimaMinutos.collectAsState()
+    val revisaoAcesso by viewModel.revisaoAcesso.collectAsState()
+    val premiumSimulado = remember(revisaoAcesso) { DebugOverride.premiumTeste(context) }
     var mostrarSeletorIntervalo by remember { mutableStateOf(false) }
     val brilhoSalvo by viewModel.brilho.collectAsState()
     var brilhoSlider by remember(brilhoSalvo) { mutableFloatStateOf(brilhoSalvo.toFloat()) }
@@ -109,6 +116,21 @@ private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> U
             style = MaterialTheme.typography.headlineSmall,
             color = MaterialTheme.colorScheme.onBackground,
         )
+
+        if (BuildConfig.DEBUG) GrupoAjustes(titulo = "Validação — somente teste") {
+            LinhaAjuste(icone = Icons.Default.Info, rotulo = "Simular Premium nos efeitos") {
+                Switch(checked = premiumSimulado, onCheckedChange = {
+                    DebugOverride.setPremiumTeste(context, it)
+                    viewModel.atualizarDireitos()
+                })
+            }
+            LinhaAjuste(icone = Icons.Default.Info, rotulo = "Abrir painel de validação", onClick = {
+                context.startActivity(Intent(context, DebugActivity::class.java))
+            }) { Chevron() }
+            Text("Simulação local, sem compra. Para observar o clima real, deixe o clima forçado desligado no painel.",
+                modifier = Modifier.padding(Spacing.lg), style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
 
         GrupoAjustes(titulo = "Cenário") {
             LinhaAjuste(

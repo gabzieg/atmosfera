@@ -35,6 +35,9 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.material3.TextButton
+import com.terra.wallpaper.engine.ExperimentoArte
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -76,8 +79,16 @@ fun HomeTab(viewModel: MainViewModel) {
     val currentArt by viewModel.currentArt.collectAsState()
     val currentEffectStyle by viewModel.currentEffectStyle.collectAsState()
     val isPremium by viewModel.isPremium.collectAsState()
+    val download by viewModel.downloadArte.collectAsState()
     var mostrarConfirmacao by remember { mutableStateOf(false) }
     val context = LocalContext.current
+    var teste by remember { mutableStateOf(ExperimentoArte.atual(context)) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            teste = ExperimentoArte.atual(context)
+            kotlinx.coroutines.delay(1_000)
+        }
+    }
 
     // Os cenários que o usuário PODE usar agora: grátis + comprados, e só os que
     // têm arte publicada. É o que responde "quais wallpapers eu tenho?" sem
@@ -87,8 +98,12 @@ fun HomeTab(viewModel: MainViewModel) {
     // eventos que seguem uma compra ou um destrave, e evitam refazer a checagem
     // de asset (que abre arquivo) a cada recomposição.
     val assets = context.assets
-    val meusCenarios = remember(isPremium, currentSceneId) {
-        Catalogo.cenarios.filter { cenarioTemAsset(assets, it.id) && viewModel.temAlgoLiberado(it) }
+    val compras by viewModel.artesCompradas.collectAsState()
+    val revisaoAcesso by viewModel.revisaoAcesso.collectAsState()
+    val meusCenarios = remember(assets, compras, revisaoAcesso, currentSceneId) {
+        com.terra.wallpaper.engine.PrioridadeArtes.ordenar(
+            Catalogo.cenarios.filter { (cenarioTemAsset(assets, it.id) || it.miniaturas.isNotEmpty()) && viewModel.temAlgoLiberado(it) }
+        ) { cena -> cena.artes.any { Catalogo.produtoArte(cena, it) in compras } }
     }
 
     // Só a permissão aproximada: é a única que o app usa de fato (ver o
@@ -107,6 +122,12 @@ fun HomeTab(viewModel: MainViewModel) {
             .padding(20.dp),
         verticalArrangement = Arrangement.spacedBy(20.dp),
     ) {
+        teste?.let {
+            Column {
+                Text("Teste temporário · ${Catalogo.por(it.cena)?.nome ?: it.cena} · até 5 minutos")
+                TextButton(onClick = { viewModel.encerrarExperimento(); teste = null }) { Text("Encerrar teste agora") }
+            }
+        }
         Text(
             "Terra",
             style = MaterialTheme.typography.headlineSmall,
@@ -119,13 +140,18 @@ fun HomeTab(viewModel: MainViewModel) {
             onPermission = { locationPermissionLauncher.launch(Manifest.permission.ACCESS_COARSE_LOCATION) },
         )
 
+        download.progresso?.let { progresso ->
+            androidx.compose.material3.LinearProgressIndicator(progress = { progresso }, modifier = Modifier.fillMaxWidth())
+            TextButton(onClick = { viewModel.cancelarDownload() }) { Text("Cancelar download") }
+        }
+        download.mensagem?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
         MeusCenarios(
             cenarios = meusCenarios,
             atual = currentSceneId,
             // cada cenário na arte que o usuário TEM nele (no jardim grátis
             // é o ukiyo-e, não a arte global do momento)
             arteDe = { viewModel.arteInicial(it) },
-            onEscolher = { viewModel.setScene(it) },
+            onEscolher = { id -> Catalogo.por(id)?.let { viewModel.baixarEAplicar(it, viewModel.arteInicial(it)) } },
         )
 
         SetWallpaperCta(onDefinir = { mostrarConfirmacao = true })
@@ -181,7 +207,7 @@ private fun PermissionOnboardingCard(onClick: () -> Unit) {
             )
             Spacer(Modifier.height(6.dp))
             Text(
-                "Sem localização, as próximas consultas usam São Paulo, SP. O clima exibido é o último salvo, que pode ser de outra região. Para usar sua região nas próximas consultas, conceda a localização aproximada.",
+                "Sem localização, as próximas consultas usam São Paulo, SP. Dados obtidos com outra permissão ficam suspensos até uma nova consulta. Para usar sua região nas próximas consultas, conceda a localização aproximada.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -346,7 +372,7 @@ private fun WeatherHeroCard(
             ) {
                 if (weatherState == null) {
                     Text(
-                        "Ainda não há clima salvo. Ative o wallpaper na tela inicial para consultar quando houver conexão.",
+                        "Sem previsão atual para esta permissão de localização. Os efeitos do clima ficam suspensos; ative o wallpaper na tela inicial para atualizar quando houver conexão.",
                         color = Color.White,
                         style = MaterialTheme.typography.bodyMedium,
                     )

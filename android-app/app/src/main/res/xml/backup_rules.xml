@@ -7,4 +7,5 @@
     <!-- Clima/localização e pausas do provedor são estado local, não portátil. -->
     <exclude domain="sharedpref" path="atmosfera_weather_cache.xml" />
     <exclude domain="sharedpref" path="atmosfera_met_freio.xml" />
+        <exclude domain="sharedpref" path="terra_experimento_arte.xml" />
 </full-backup-content>

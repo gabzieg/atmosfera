@@ -17,12 +17,14 @@ import com.terra.wallpaper.AtmosferaApp
 import com.terra.wallpaper.BuildConfig
 import com.terra.wallpaper.billing.Plano
 import com.terra.wallpaper.debug.DebugOverride
+import com.terra.wallpaper.engine.ExperimentoArte
 import com.terra.wallpaper.engine.ArteFundo
 import com.terra.wallpaper.engine.Cena
 import com.terra.wallpaper.engine.EffectEngine
 import com.terra.wallpaper.engine.EstiloEfeito
 import com.terra.wallpaper.engine.PersonalizacaoPref
 import com.terra.wallpaper.engine.SceneState
+import com.terra.wallpaper.weather.ClimaExibicao
 import com.terra.wallpaper.weather.IntervaloClima
 import com.terra.wallpaper.weather.ClimaNaHome
 import com.terra.wallpaper.weather.FreioMet
@@ -62,6 +64,8 @@ class AtmosferaWallpaperService : WallpaperService() {
         private val motor = EffectEngine(estado)
         private var visivel = false
         private val frameMs = 33L // ~30 fps (equilíbrio fluidez × bateria)
+        @Volatile private var carregando = false
+        @Volatile private var ultimaCargaMs = 0L
         private val cargaMutex = Mutex()   // serializa carregar (troca cena/estilo)
 
         private val app get() = application as AtmosferaApp
@@ -74,6 +78,7 @@ class AtmosferaWallpaperService : WallpaperService() {
         }
         private val aoMudarApp: () -> Unit = { climaNaHome.reavaliar() }
         private var ultimaElegibilidadeMs = 0L
+        private var ultimaValidadeClimaMs = 0L
         private val telaReceiver = object : BroadcastReceiver() {
             override fun onReceive(context: Context, intent: Intent) {
                 if (intent.action == Intent.ACTION_SCREEN_OFF) climaNaHome.parar()
@@ -89,6 +94,18 @@ class AtmosferaWallpaperService : WallpaperService() {
                 if (agora - ultimaElegibilidadeMs >= 1_000L) {
                     ultimaElegibilidadeMs = agora
                     climaNaHome.reavaliar()
+                    if (agora - ultimaValidadeClimaMs >= 60_000L) {
+                        ultimaValidadeClimaMs = agora
+                        aplicarClimaEmCache()
+                    }
+                    // Expira/cancela mesmo com a home continuamente visível.
+                    val teste = ExperimentoArte.atual(applicationContext)
+                    val cena = teste?.cena ?: Cena.atual(applicationContext)
+                    val arte = teste?.arte ?: ArteFundo.atual(applicationContext)
+                    if (!carregando && (motor.pronto || agora - ultimaCargaMs >= 5_000L) &&
+                        (!motor.pronto || motor.cenaId != cena || motor.arteId != arte)) {
+                        scope.launch(Dispatchers.IO) { carregarComSelecao() }
+                    }
                 }
                 desenhar()
                 if (visivel) handler.postDelayed(this, frameMs)
@@ -164,17 +181,27 @@ class AtmosferaWallpaperService : WallpaperService() {
 
         /** Recarrega os assets se a seleção (cenário/arte/estilo) mudou. */
         private suspend fun carregarComSelecao() = cargaMutex.withLock {
-            val cena = Cena.atual(applicationContext)
-            val arte = ArteFundo.atual(applicationContext)
-            val estilo = EstiloEfeito.atual(applicationContext)
-            if (!motor.pronto || cena != motor.cenaId || arte != motor.arteId || estilo != motor.estiloId) {
-                try {
-                    motor.carregar(applicationContext, cena, arte, estilo)
-                } catch (_: Throwable) {
-                    // falha de asset/memória: não derruba o app; tenta de novo
-                    // na próxima visibilidade (o motor fica pronto=false até lá).
+            carregando = true
+            ultimaCargaMs = SystemClock.elapsedRealtime()
+            try {
+                val teste = ExperimentoArte.atual(applicationContext)
+                val cena = teste?.cena ?: Cena.atual(applicationContext)
+                val arte = teste?.arte ?: ArteFundo.atual(applicationContext)
+                val estilo = EstiloEfeito.atual(applicationContext)
+                if (!motor.pronto || cena != motor.cenaId || arte != motor.arteId || estilo != motor.estiloId) {
+                    try {
+                        motor.carregar(applicationContext, cena, arte, estilo)
+                    } catch (e: Throwable) {
+                        if (e is CancellationException) throw e
+                        // Falha de carga do teste encerra a sessão e tenta a seleção permanente.
+                        if (teste != null) {
+                            ExperimentoArte.encerrar(applicationContext)
+                            runCatching { motor.carregar(applicationContext, Cena.atual(applicationContext),
+                                ArteFundo.atual(applicationContext), estilo) }
+                        }
+                    }
                 }
-            }
+            } finally { carregando = false }
         }
 
         /** Hora do cenário: respeita o override de teste; senão o relógio real. */
@@ -214,7 +241,9 @@ class AtmosferaWallpaperService : WallpaperService() {
                 val cache = WeatherCache(applicationContext)
                 aplicarClimaEmCache()
                 val ultima = cache.cachedLocation()
-                if (ultima != null && !cache.isStale(ultima.first, ultima.second,
+                val temPermissao = LocationHelper(applicationContext).hasPermission()
+                val origemCompativel = ClimaExibicao.origemCompativel(temPermissao, cache.permissaoNaBusca())
+                if (origemCompativel && ultima != null && !cache.isStale(ultima.first, ultima.second,
                         IntervaloClima.ttlMs(applicationContext))) return@withLock
                 if (FreioMet.doContexto(applicationContext).bloqueado()) return@withLock
                 // Distribui consultas de várias instalações; espera cancelável,
@@ -228,7 +257,7 @@ class AtmosferaWallpaperService : WallpaperService() {
                 val lat = onde.lat
                 val lon = onde.lon
                 val ttl = IntervaloClima.ttlMs(applicationContext)
-                if (cache.isStale(lat, lon, ttl)) {
+                if (!origemCompativel || cache.isStale(lat, lon, ttl)) {
                     val novo = repo.fetchWeather(lat, lon).getOrNull()
                     conferirUso()
                     if (novo != null) cache.save(novo, lat, lon, localPadrao = onde.padrao)
@@ -247,8 +276,24 @@ class AtmosferaWallpaperService : WallpaperService() {
         }
 
         private fun aplicarClimaEmCache() {
-            val salvo = WeatherCache(applicationContext).get() ?: return
-            SceneState.aplicarClima(estado, salvo, Plano.isPremium(applicationContext))
+            if (BuildConfig.DEBUG && DebugOverride.ativo(applicationContext)) {
+                DebugOverride.aplicar(applicationContext, estado)
+                motor.aoMudarClima()
+                return
+            }
+            val cache = WeatherCache(applicationContext)
+            val salvo = ClimaExibicao.paraMotor(cache.get(), System.currentTimeMillis() - cache.ultimaBuscaMs(),
+                ClimaExibicao.origemCompativel(LocationHelper(applicationContext).hasPermission(), cache.permissaoNaBusca()))
+            if (salvo != null) SceneState.aplicarClima(estado, salvo, Plano.isPremium(applicationContext))
+            else {
+                // Sem dado atual/compatível: cenário base, sem inventar chuva.
+                estado.setSeco()
+                estado.forcarNeve = false
+                estado.nevoa = 0f
+                estado.vento = 0f
+                estado.premium = Plano.isPremium(applicationContext)
+                estado.luaFase = if (estado.premium) SceneState.faseLua() else 0.5f
+            }
             motor.aoMudarClima()
         }
 

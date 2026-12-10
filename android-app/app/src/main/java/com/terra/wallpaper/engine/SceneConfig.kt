@@ -23,7 +23,7 @@ class SceneState {
     var nascer = Atlas.SolCfg.nascer
     var por = Atlas.SolCfg.por
 
-    var clima = "chuva"            // "chuva" | "nublado" | "seco"
+    var clima = "seco"            // "chuva" | "nublado" | "seco"
     var forcarNeve = false         // condição SNOW da API (neva mesmo se temp>1)
 
     // Precipitação (presets de intensidade)

@@ -1,8 +1,30 @@
 # Atmosfera — checklist operacional
 
+## Retomada local — 01/12/2026
+
+Rafael informou diretamente que o teste adulto/Brasil está em andamento há quatro dias e autorizou os dez ajustes de feedback. Base `origin/main` atualizada: `7ecc09c`, app ainda1.0.5/código8. Implementação isolada em `fix/terra-ajustes-2026-12-01`, sem commit/push/merge, Console, upload, compras reais ou mensagens. O relato não comprova qual candidato foi instalado nem encerra marcos históricos de distribuição.
+
+**Atualização de 02/12:** Rafael autorizou diretamente commit/push/PR desta entrega. Publicação da branch e PR draft em preparação, preservando o aceite visual pendente. Sem autorização de AAB/Console/distribuição por esta atualização.
+
+**Retorno do celular em 03/12:** rótulos e prazo conferidos por Rafael; salto do seletor, mapa poly, lua e Farol tratados nesta rodada. [Registro completo e cobertura de neve](RETORNO-CELULAR-TERRA-2026-12-03.md). Troca involuntária para Esfinge adiada por pedido explícito; chuva segue em observação. Sem aceite global inferido.
+
+**Laboratório em 07/12:** Rafael pediu APK atualizado para BlueStacks e escolheu o catálogo completo offline. [Receita, controles e roteiro](LABORATORIO-BLUESTACKS-2026-12-07.md). A prévia tem seleção independente do wallpaper; instalação e aceite visual pelo dono continuam pendentes no acompanhamento 6.10.
+
+**Guia 2 em 08/12:** Rafael autorizou corrigir o feedback de Cabana e Casa da Bruxa e determinou **retestar essas correções apenas ao fim da passagem pelos demais cenários**. Correções e verificações automáticas seguem nesta branch; prioridade de uso é continuar o catálogo no APK já instalado. [Tratamento do feedback](FEEDBACK-GUIA2-2026-12-08.md) e [inventário das 34 cenas sem marcação manual comprovada](evidencias/guia2-2026-12-08/MAPEAMENTO.md). Origem manual da cena base não comprova alinhamento/aceite de todas as artes.
+
+**Procedimento de mapeamento — decisão direta de Rafael em 08/12:** para os cenários ainda derivados/sem marcação, mapear uma arte completamente e marcar pontos correspondentes nas demais variantes. Para cenários já mapeados, aproveitar e adaptar o material existente; remarcação ou novos pontos de Rafael não são requisito para corrigir esses cenários. “Camadas desalinhadas” dispara revisão do conjunto: recorte, astros/nuvens, iluminação, fumaça e impactos, sem presumir que todos tenham o mesmo defeito. Detalhes no [registro da Guia 2](FEEDBACK-GUIA2-2026-12-08.md#procedimento-de-mapeamento-definido). Reteste das correções permanece no fim da fila.
+
+Acompanhamento do feedback **6.10**, sem fila paralela: [resultado dos dez itens, arquivos, verificações e aceites restantes](AJUSTES-TERRA-2026-12-01.md); [proposta concreta de coleções](PROPOSTA-PACOTES-2026-12-01.md), retomada do estudo9.10 somente por este pedido, sem ativação comercial. Correções locais implementadas não significam aceite visual em aparelho ou nova distribuição.
+
+**Varredura ampliada em 08/12:** atualização da Guia 2 (Esfinge, Jardim e Lavanda) e pedido direto de conferir todos os cenários já mapeados. Auditados **35 cenários/172 artes**; recortes próprios recuperados, mapas regionais aplicáveis em 164, e 14 máscaras individuais de vidro. Oito variantes ainda exigem adaptação local de regiões, sem remarcação de Rafael: cabana2/poly2, cabana2/ukiyogpt, postapoc/cozy, postapoc/iso, postapoc/papercutout, postapoc/vangogh, tanque/needlefelting e tanque/pixelart. Mantidas no acompanhamento **6.10**, junto do reteste visual no fim da fila. [Resultado, cobertura, evidências e limites](VARREDURA-CENARIOS-MAPEADOS-2026-12-08.md). Não equivale a aceite visual das 172 artes nem encerra neve no catálogo inteiro.
+
+**Calibração em 09/12:** Rafael revisitou Cabana/Bruxa no R2 e autorizou propagar regras comuns com calibração por amostragem, supersedendo a ordem rígida anterior de reteste no fim da fila. Raios atrás do cenário, véu por profundidade e retoques locais tratados nesta rodada; [detalhes e limites](CALIBRACAO-GUIA2-2026-12-09.md). **Pendente 6.10: remapear especificamente o céu de Cabana/Ukiyo-e**, a pedido expresso. A amostra não aprova todas as artes. O Laboratório R2 foi instalado na instância local BlueStacks/Pie64 em 09/12 e a versão Android foi conferida; futuras gerações do Laboratório devem também atualizar essa instância e confirmar versão, preservando dados, conforme autorização direta.
+
+**Próxima ação desta retomada:** calibrar pelos cenários revisitados e propagar somente causas comuns; seguir a cobertura dos demais cenários e registrar aceites por arte. Testes automáticos não encerram esse reteste visual. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
+
 <a id="estado-vigente--08112026"></a>
 
-**Próximo passo:** Integrar o alinhamento documental da ficha e dos recibos. Auditoria local5.1–5.3 aceita86/6810026542, #86 encerrada. Preparar autorização específica5.4 para subir o mesmoAAB8 ao rascunho do teste fechado, sem envio/revisão/publicação/disponibilização. Dono descartou6.3 como requisito em11/11 (repasseFriday20261111-205613-b3a878 e resposta direta nesta lead); retirar suas dependências sem exigir compras de todos. #87/#89/#94 mantêm apenas critérios próprios aplicáveis, sem reabrir acesso ou gerar novoAAB.
+**Checkpoint documental anterior (11/11, sem inferir estado atual do Console):** Integrar o alinhamento documental da ficha e dos recibos. Auditoria local5.1–5.3 aceita86/6810026542, #86 encerrada. Preparar autorização específica5.4 para subir o mesmoAAB8 ao rascunho do teste fechado, sem envio/revisão/publicação/disponibilização. Dono descartou6.3 como requisito em11/11 (repasseFriday20261111-205613-b3a878 e resposta direta nesta lead); retirar suas dependências sem exigir compras de todos. #87/#89/#94 mantêm apenas critérios próprios aplicáveis, sem reabrir acesso ou gerar novoAAB.
 
 **Aplicação deste retrato:** recibos das decisões09/11 já constam nas issues #86/#90. Esta atualização documental só chega à main após integração autorizada do PR; a redação Pages tem aceite editorial específico no PR #110/6750038090; integração não encerra 3.7/#89 nem comprova publicação.
 

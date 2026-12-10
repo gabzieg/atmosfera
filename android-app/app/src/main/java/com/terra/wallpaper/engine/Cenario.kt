@@ -6,8 +6,8 @@ package com.terra.wallpaper.engine
  *
  * Cada cena tem seu tamanho lógico, trajetória de sol/lua e flags do que
  * desenhar (luzes/chaminé/vagalumes/acúmulo são específicos da cabana).
- * [variantes] = artes de FUNDO alternativas (clay/aqua) — o mesmo layout,
- * só a arte do fundo muda; zonas/luzes/profundidade continuam compartilhadas.
+ * [variantes] = artes de FUNDO alternativas. Cada uma pode ter composição,
+ * silhueta e marcações próprias; mapas individuais têm prioridade sobre a cena.
  */
 data class Astros(val x0: Float, val x1: Float)
 data class Astro(val escala: Float, val yBase: Float, val yPico: Float, val fadeY: Float = 215f)
@@ -43,6 +43,9 @@ data class VarFundo(val prefixo: String, val v: Int,
                     val bandeira: Bandeira? = null)
 
 class CeuMovel(val vel: Float = 8f)
+
+/** Região de vegetação em frações da cena, com densidade limitada. */
+data class AreaVagalumes(val x0: Float, val y0: Float, val x1: Float, val y1: Float, val quantidade: Int = 9)
 
 /**
  * REMOS (navio viking). A primeira cena em que o que se mexe faz parte do
@@ -120,8 +123,13 @@ class CenaCfg(
      * sol/lua já declaram em `yBase`. Ver EffectEngine.desenharAurora.
      */
     val aurora: Boolean = false,
+    val artesComAcumulo: Set<String> = emptySet(),
+    val areaVagalumes: AreaVagalumes = AreaVagalumes(0.05f, 0.66f, 0.95f, 0.92f),
+    val artesVagalumes: Set<String> = emptySet(),
     val variantes: Map<String, VarFundo> = emptyMap(),
 ) {
+    fun temAcumuloNa(arte: String): Boolean = temAcumulo && arte in artesComAcumulo
+
     /** Pasta do fundo/frente para a ARTE escolhida (variante ou base=pixel). */
     /**
      * Pasta da ARTE ativa. Layout: `cenas/<cena>/` guarda o que é COMPARTILHADO
@@ -157,6 +165,7 @@ object Cenas {
             sol = Astro(2f, 320f, 60f),
             lua = Astro(1.5f, 320f, 45f, fadeY = 215f),
             temAcumulo = true, luzesCabana = true, chamine = true, vagalumes = true,
+            artesComAcumulo = setOf("pixel"),
             taxaParcial = 1f, taxaCompleto = 1f,
             variantes = mapOf(
                 "pixel" to VarFundo("cenas/cabana/pixel/", 18),
@@ -223,15 +232,17 @@ object Cenas {
                 "ukiyogpt" to VarFundo("cenas/cabana2/ukiyogpt/", 1),
             ),
         ),
-        // JARDIM JAPONÊS — 6 artes da MESMA composição (zonas servem às 6).
+        // JARDIM JAPONÊS — cada arte tem seu recorte e suas marcações individuais.
         "jardim" to CenaCfg(
             id = "jardim", prefixo = "cenas/jardim/", tipo = "jardim",
             cenaW = 841f, cenaH = 1870f,
             astros = Astros(-12f, 853f),
             sol = Astro(2.2f, 500f, 120f),
             lua = Astro(1.7f, 500f, 135f, fadeY = 470f),
-            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = false,
+            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = true,
             taxaParcial = 5f, taxaCompleto = 6f,
+            areaVagalumes = AreaVagalumes(0.04f, 0.58f, 0.92f, 0.91f, 10),
+            artesVagalumes = setOf("pixel", "ukiyoe", "clay", "doodle", "needlefelting", "pixel2"),
             variantes = mapOf(
                 "pixel" to VarFundo("cenas/jardim/pixel/", 3),
                 "pixel2" to VarFundo("cenas/jardim/pixel2/", 1),
@@ -454,7 +465,8 @@ object Cenas {
             astros = Astros(-12f, 1098f),
             sol = Astro(2.2f, 700f, 120f),
             lua = Astro(1.7f, 700f, 135f, fadeY = 680f),
-            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = false,
+            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = true,
+            areaVagalumes = AreaVagalumes(0.05f, 0.76f, 0.95f, 0.96f, 7),
             taxaParcial = 5f, taxaCompleto = 6f, escImpacto = 0.78f,
             variantes = mapOf(
                 "pixel" to VarFundo("cenas/esfinge/pixel/", 1),
@@ -671,8 +683,10 @@ object Cenas {
             astros = Astros(-12f, 1098f),
             sol = Astro(2.2f, 700f, 120f),
             lua = Astro(1.7f, 700f, 135f, fadeY = 680f),
-            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = false,
+            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = true,
             taxaParcial = 5f, taxaCompleto = 6f, escImpacto = 0.78f,
+            areaVagalumes = AreaVagalumes(0.04f, 0.72f, 0.28f, 0.92f, 7),
+            artesVagalumes = setOf("pixel", "clay"),
             variantes = mapOf(
                 "pixel" to VarFundo("cenas/bruxa/pixel/", 1),
                 "16bits" to VarFundo("cenas/bruxa/16bits/", 1),
@@ -1253,7 +1267,8 @@ object Cenas {
             astros = Astros(-12f, 1098f),
             sol = Astro(2.2f, 608f, 116f),
             lua = Astro(1.7f, 608f, 128f, fadeY = 588f),
-            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = false,
+            temAcumulo = false, luzesCabana = false, chamine = false, vagalumes = true,
+            areaVagalumes = AreaVagalumes(0.05f, 0.70f, 0.95f, 0.96f, 10),
             taxaParcial = 5f, taxaCompleto = 6f, escImpacto = 0.78f,
             variantes = mapOf(
                 "pixel" to VarFundo("cenas/lavanda/pixel/", 1),
