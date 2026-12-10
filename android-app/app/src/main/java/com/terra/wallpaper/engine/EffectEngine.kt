@@ -236,8 +236,9 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         val zonasArte = ajusteMapa?.bitmap("zonas") ?: baixado(dArte, "zonas")
             ?: try { bmp(fp + "zonas.png") } catch (e: Exception) { null }
         extrairZonas(zonasArte ?: baixado(dCena, "zonas") ?: bmp(cenaCfg.prefixo + "zonas.png"))
+        atmosferaHabilitada = ajusteMapa != null && !cenaCfg.vidro
         carregarProf(ajusteMapa?.bitmap("profundidade") ?: baixado(dArte, "profundidade") ?: baixado(dCena, "profundidade")
-            ?: try { bmp(cenaCfg.prefixo + "profundidade.png") } catch (e: Exception) { null })
+            ?: try { bmp(cenaCfg.prefixo + "profundidade.png") } catch (e: Exception) { null }, ajusteMapa?.bitmap("distancia_clima"))
         // luzes e saída de fumaça da MARCAÇÃO da cena (cena sem isso cai nas
         // constantes da cabana no Atlas — ver Marcacao.kt)
         val zonasBaixado = (dArte?.let { File(it, "zonas.json") }?.takeIf { it.exists() }
@@ -461,6 +462,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         neveMapeada?.recycle(); neveMapeada = null
         if (::nevoa.isInitialized) nevoa.recycle()
         aoMask?.recycle(); aoMask = null
+        atmosfera?.recycle(); atmosfera = null
         vidro?.recycle(); vidro = null
         vidroBmp?.recycle(); vidroBmp = null; vidroCv = null
         lmBmp?.recycle(); lmBmp = null; lmCv = null
@@ -474,13 +476,21 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     // ── PROFUNDIDADE (mapa cinza da cena): 0 = longe, 1 = perto, -1 = céu.
     // Serve p/ o respingo diminuir com a distância. Guardo numa grade pequena
     // (o mapa é suave; grade de ~96 px de largura basta e não pesa na memória).
+    private var atmosfera: Bitmap? = null
+    private var atmosferaHabilitada = false
+    private val pAtmosfera = Paint(Paint.FILTER_BITMAP_FLAG)
+    private var corAtmosfera = 0
     private var profW = 0
     private var profH = 0
     private var profG: IntArray? = null
 
-    private fun carregarProf(bm: Bitmap?) {
+    private fun carregarProf(bm: Bitmap?, mapaClima: Bitmap? = null) {
         profG = null; profW = 0; profH = 0
-        val b = bm ?: return
+        val b = bm ?: run { mapaClima?.recycle(); return }
+        val clima = mapaClima ?: b
+        if (atmosferaHabilitada && clima.width == frente.width && clima.height == frente.height)
+            atmosfera = PerspectivaClima.mascara(frente, clima)
+        mapaClima?.recycle()
         val w = 96
         val h = maxOf(1, w * b.height / b.width)
         val g = Bitmap.createScaledBitmap(b, w, h, true)
@@ -596,11 +606,40 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         desenharSol(canvas, tf)
         desenharNuvens(canvas, tf)
 
+        // raio + clarão
+        var flash = 0f
+        bolt?.let { b ->
+            val fase = faseRaio(b.t, b.dupla)
+            if (fase != null) {
+                flash = fase.flash
+                if (fase.frame >= 0) {
+                    val sp = Atlas[b.frames[fase.frame]]
+                    val sc = tf.s * 2.5f
+                    blit(canvas, sp, tf.ox + b.ix * tf.s - sp.w * sc / 2f,
+                        tf.oy + b.iy * tf.s, sp.w * sc, sp.h * sc, pSprite)
+                }
+            }
+        }
+
+
         // 1d. frente + neve acumulada + estalactites + névoa
         // fumaça do vulcão ANTES da frente: a vegetação passa na frente dela,
         // que é o que dá a sensação de distância
         desenharVulcao(canvas, tf)
         blitFull(canvas, frente, tf, pSmooth)
+        // Perspectiva atmosférica não altera a oclusão de sol, nuvens ou raios.
+        atmosfera?.let { mascara ->
+            val intensidade = max(st.a.coerceIn(0f, 1f) * .65f, estado.nevoa.coerceIn(0f, 1f) * .55f)
+            if (intensidade > .01f) {
+                val cor = if (st.a > .01f) Color.rgb(st.r, st.g, st.b) else Color.rgb(190, 200, 211)
+                if (cor != corAtmosfera) {
+                    pAtmosfera.colorFilter = android.graphics.PorterDuffColorFilter(cor, PorterDuff.Mode.SRC_IN)
+                    corAtmosfera = cor
+                }
+                setA(pAtmosfera, intensidade)
+                blitFull(canvas, mascara, tf, pAtmosfera)
+            }
+        }
         // Luzes APAGADAS enquanto é dia: janelas/lampiões vêm PINTADOS acesos na
         // arte. O overlay some ao anoitecer, quando o glow entra por cima.
         // TEM DE SER AQUI, depois da frente: a frente é a MESMA arte com só o
@@ -648,20 +687,6 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         // água escorrendo no vidro (cena de interior com janelão)
         desenharVidro(canvas, tf, cw, ch)
 
-        // raio + clarão
-        var flash = 0f
-        bolt?.let { b ->
-            val fase = faseRaio(b.t, b.dupla)
-            if (fase != null) {
-                flash = fase.flash
-                if (fase.frame >= 0) {
-                    val sp = Atlas[b.frames[fase.frame]]
-                    val sc = tf.s * 2.5f
-                    blit(canvas, sp, tf.ox + b.ix * tf.s - sp.w * sc / 2f,
-                        tf.oy + b.iy * tf.s, sp.w * sc, sp.h * sc, pSprite)
-                }
-            }
-        }
 
         // Tint da hora (multiply) sobre tudo. De noite, numa cena COM luz
         // mapeada, o mesmo multiply passa a ser o MAPA DE LUZ — é o que acende

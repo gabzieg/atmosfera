@@ -97,7 +97,9 @@ private val NOMES_ESTILO: Map<String, String> = mapOf(
     "pontilhismo" to "Pontilhismo",
     "talhe_doce" to "Talhe doce",
     "doodle" to "Doodle",
-    "papel_mache" to "Papel machê",
+    "papel_mache" to "Papier Mâché",
+    "papelmache" to "Papier Mâché",
+    "needlefelting" to "Needle Felting",
     "feltro" to "Feltro",
     "van_gogh" to "Van Gogh",
     "vangogh" to "Van Gogh"
