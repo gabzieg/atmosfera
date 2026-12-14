@@ -57,7 +57,7 @@ fun ConfirmarWallpaperDialog(
                 }
                 Spacer(Modifier.height(Spacing.md))
                 Text(
-                    "É isto que vai aparecer na sua tela.",
+                    "Na próxima tela, escolha onde aplicar. As opções de tela inicial e bloqueio dependem do Android do aparelho.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )

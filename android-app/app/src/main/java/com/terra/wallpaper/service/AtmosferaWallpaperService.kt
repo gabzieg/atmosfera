@@ -11,6 +11,9 @@ import android.os.Looper
 import android.os.SystemClock
 import android.os.PowerManager
 import android.service.wallpaper.WallpaperService
+import android.view.MotionEvent
+import android.view.ViewConfiguration
+import com.terra.wallpaper.engine.RolagemWallpaper
 import android.view.SurfaceHolder
 import androidx.core.content.ContextCompat
 import com.terra.wallpaper.AtmosferaApp
@@ -62,6 +65,7 @@ class AtmosferaWallpaperService : WallpaperService() {
         private val handler = Handler(Looper.getMainLooper())
         private val estado = SceneState()
         private val motor = EffectEngine(estado)
+        private val rolagem by lazy { RolagemWallpaper(ViewConfiguration.get(applicationContext).scaledTouchSlop.toFloat()) }
         private var visivel = false
         private val frameMs = 33L // ~30 fps (equilíbrio fluidez × bateria)
         @Volatile private var carregando = false
@@ -135,6 +139,7 @@ class AtmosferaWallpaperService : WallpaperService() {
         }
 
         override fun onVisibilityChanged(visible: Boolean) {
+            if (visible != visivel) rolagem.reavaliarHost()
             visivel = visible
             climaNaHome.reavaliar()
             if (visible) {
@@ -164,6 +169,9 @@ class AtmosferaWallpaperService : WallpaperService() {
         private fun aplicarPersonalizacao() {
             motor.brilho = PersonalizacaoPref.brilho(applicationContext) / 100f
             motor.parallaxAtivo = PersonalizacaoPref.parallaxAtivo(applicationContext)
+            setOffsetNotificationsEnabled(motor.parallaxAtivo)
+            setTouchEventsEnabled(motor.parallaxAtivo)
+            if (!motor.parallaxAtivo) rolagem.terminar()
         }
 
         /** Rolagem horizontal entre páginas da home — só usada quando o usuário
@@ -176,7 +184,23 @@ class AtmosferaWallpaperService : WallpaperService() {
             super.onOffsetsChanged(
                 xOffset, yOffset, xOffsetStep, yOffsetStep, xPixelOffset, yPixelOffset,
             )
-            motor.offsetX = xOffset
+            rolagem.host(xOffset, xOffsetStep)
+            motor.offsetX = rolagem.offset
+        }
+
+        override fun onTouchEvent(event: MotionEvent) {
+            super.onTouchEvent(event)
+            if (!motor.parallaxAtivo || isPreview || keyguard.isKeyguardLocked) {
+                rolagem.terminar()
+                return
+            }
+            when (event.actionMasked) {
+                MotionEvent.ACTION_DOWN -> rolagem.iniciar(event.x, event.y)
+                MotionEvent.ACTION_MOVE -> rolagem.mover(event.x, event.y, surfaceHolder.surfaceFrame.width().toFloat())
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> rolagem.terminar()
+                MotionEvent.ACTION_POINTER_DOWN -> rolagem.terminar()
+            }
+            motor.offsetX = rolagem.offset
         }
 
         /** Recarrega os assets se a seleção (cenário/arte/estilo) mudou. */

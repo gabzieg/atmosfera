@@ -20,6 +20,8 @@ Acompanhamento do feedback **6.10**, sem fila paralela: [resultado dos dez itens
 
 **Calibração em 09/12:** Rafael revisitou Cabana/Bruxa no R2 e autorizou propagar regras comuns com calibração por amostragem, supersedendo a ordem rígida anterior de reteste no fim da fila. Raios atrás do cenário, véu por profundidade e retoques locais tratados nesta rodada; [detalhes e limites](CALIBRACAO-GUIA2-2026-12-09.md). **Pendente 6.10: remapear especificamente o céu de Cabana/Ukiyo-e**, a pedido expresso. A amostra não aprova todas as artes. O Laboratório R2 foi instalado na instância local BlueStacks/Pie64 em 09/12 e a versão Android foi conferida; futuras gerações do Laboratório devem também atualizar essa instância e confirmar versão, preservando dados, conforme autorização direta.
 
+**Retorno de testers em 13/12:** Home passa a listar cada arte utilizável (adquiridas primeiro), com grade virtualizada e escolha do par exato; Ajustes dá acesso à prévia Android para escolher telas conforme suporte; corrigido sinal/faixa da rolagem e acrescentado fallback por gesto quando o launcher não informa movimento. Rafael não sabe identificar o aparelho antigo em que houve inversão. [Tratamento e limites](HOME-TELAS-ROLAGEM-2026-12-13.md). Aceite visual e compatibilidade de launcher/telas continuam em **6.10**; não se declara lock-only universal nem atualização Play.
+
 **Próxima ação desta retomada:** calibrar pelos cenários revisitados e propagar somente causas comuns; seguir a cobertura dos demais cenários e registrar aceites por arte. Testes automáticos não encerram esse reteste visual. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
 
 <a id="estado-vigente--08112026"></a>

@@ -1,0 +1,15 @@
+{
+  "testes": {
+    "tests": 163,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 32
+  },
+  "lint_erros": 0,
+  "lint_avisos": 55,
+  "baseline_alterado": false,
+  "revisao_independente": "sem P1/P2 após virtualizar grade e reavaliar host na visibilidade",
+  "compatibilidade_celular": "pendente; aparelho antigo sem identificação",
+  "destino_wallpaper": "prévia Android, sem impor lock-only"
+}

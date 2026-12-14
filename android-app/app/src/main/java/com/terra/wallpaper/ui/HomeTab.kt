@@ -10,6 +10,10 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -90,20 +94,16 @@ fun HomeTab(viewModel: MainViewModel) {
         }
     }
 
-    // Os cenários que o usuário PODE usar agora: grátis + comprados, e só os que
-    // têm arte publicada. É o que responde "quais wallpapers eu tenho?" sem
-    // mandar ninguém pra Loja — comprar um cenário faz ele aparecer aqui.
-    //
-    // Recalculado quando `isPremium` ou o cenário atual mudam: são os dois
-    // eventos que seguem uma compra ou um destrave, e evitam refazer a checagem
-    // de asset (que abre arquivo) a cada recomposição.
+    // Uma miniatura por arte utilizável; compras têm prioridade e atualizam a coleção.
     val assets = context.assets
     val compras by viewModel.artesCompradas.collectAsState()
     val revisaoAcesso by viewModel.revisaoAcesso.collectAsState()
-    val meusCenarios = remember(assets, compras, revisaoAcesso, currentSceneId) {
+    val minhasArtes = remember(assets, compras, revisaoAcesso) {
         com.terra.wallpaper.engine.PrioridadeArtes.ordenar(
-            Catalogo.cenarios.filter { (cenarioTemAsset(assets, it.id) || it.miniaturas.isNotEmpty()) && viewModel.temAlgoLiberado(it) }
-        ) { cena -> cena.artes.any { Catalogo.produtoArte(cena, it) in compras } }
+            Catalogo.cenarios.filter { cenarioTemAsset(assets, it.id) || it.miniaturas.isNotEmpty() }
+                .flatMap { cena -> artesDoCenario(cena.id)
+                    .filter { viewModel.isArtUnlocked(cena, it) }.map { cena to it } }
+        ) { (cena, arte) -> Catalogo.produtoArte(cena, arte) in compras }
     }
 
     // Só a permissão aproximada: é a única que o app usa de fato (ver o
@@ -115,46 +115,41 @@ fun HomeTab(viewModel: MainViewModel) {
         if (concedida) viewModel.onPermissionGranted() else viewModel.onPermissionDenied()
     }
 
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .verticalScroll(rememberScrollState())
-            .padding(20.dp),
-        verticalArrangement = Arrangement.spacedBy(20.dp),
-    ) {
-        teste?.let {
-            Column {
-                Text("Teste temporário · ${Catalogo.por(it.cena)?.nome ?: it.cena} · até 5 minutos")
-                TextButton(onClick = { viewModel.encerrarExperimento(); teste = null }) { Text("Encerrar teste agora") }
+    BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
+        val colunas = ((maxWidth - 40.dp + Spacing.md) / (96.dp + Spacing.md)).toInt().coerceIn(1, 4)
+        LazyColumn(
+            modifier = Modifier.fillMaxSize().padding(20.dp),
+            verticalArrangement = Arrangement.spacedBy(20.dp),
+        ) {
+            item(key = "clima") {
+                Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
+                    teste?.let {
+                        Column {
+                            Text("Teste temporário · ${Catalogo.por(it.cena)?.nome ?: it.cena} · até 5 minutos")
+                            TextButton(onClick = { viewModel.encerrarExperimento(); teste = null }) { Text("Encerrar teste agora") }
+                        }
+                    }
+                    Text("Terra", style = MaterialTheme.typography.headlineSmall, color = MaterialTheme.colorScheme.onBackground)
+                    HomeWeatherSection(
+                        hasLocationPermission, currentSceneId, currentArt, weatherState, climaInfo,
+                        onRefresh = { viewModel.refreshWeather() },
+                        onPermission = { locationPermissionLauncher.launch(Manifest.permission.ACCESS_COARSE_LOCATION) },
+                    )
+                    download.progresso?.let { progresso ->
+                        androidx.compose.material3.LinearProgressIndicator(progress = { progresso }, modifier = Modifier.fillMaxWidth())
+                        TextButton(onClick = { viewModel.cancelarDownload() }) { Text("Cancelar download") }
+                    }
+                    download.mensagem?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
+                }
             }
+            colecaoArtes(
+                artes = minhasArtes,
+                atual = currentSceneId to currentArt,
+                colunas = colunas,
+                onEscolher = { cena, arte -> viewModel.baixarEAplicar(cena, arte) },
+            )
+            item(key = "aplicar") { SetWallpaperCta(onDefinir = { mostrarConfirmacao = true }) }
         }
-        Text(
-            "Terra",
-            style = MaterialTheme.typography.headlineSmall,
-            color = MaterialTheme.colorScheme.onBackground,
-        )
-
-        HomeWeatherSection(
-            hasLocationPermission, currentSceneId, currentArt, weatherState, climaInfo,
-            onRefresh = { viewModel.refreshWeather() },
-            onPermission = { locationPermissionLauncher.launch(Manifest.permission.ACCESS_COARSE_LOCATION) },
-        )
-
-        download.progresso?.let { progresso ->
-            androidx.compose.material3.LinearProgressIndicator(progress = { progresso }, modifier = Modifier.fillMaxWidth())
-            TextButton(onClick = { viewModel.cancelarDownload() }) { Text("Cancelar download") }
-        }
-        download.mensagem?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
-        MeusCenarios(
-            cenarios = meusCenarios,
-            atual = currentSceneId,
-            // cada cenário na arte que o usuário TEM nele (no jardim grátis
-            // é o ukiyo-e, não a arte global do momento)
-            arteDe = { viewModel.arteInicial(it) },
-            onEscolher = { id -> Catalogo.por(id)?.let { viewModel.baixarEAplicar(it, viewModel.arteInicial(it)) } },
-        )
-
-        SetWallpaperCta(onDefinir = { mostrarConfirmacao = true })
     }
 
     if (mostrarConfirmacao) {
@@ -171,7 +166,7 @@ fun HomeTab(viewModel: MainViewModel) {
     }
 }
 
-private fun aplicarWallpaper(context: Context) {
+internal fun aplicarWallpaper(context: Context) {
     try {
         context.startActivity(
             Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER).putExtra(
@@ -236,32 +231,20 @@ private fun PermissionOnboardingCard(onClick: () -> Unit) {
  * fileira vira uma vitrine da coleção; passa a ser seletor de verdade quando
  * chega o segundo.
  */
-@Composable
-private fun MeusCenarios(
-    cenarios: List<Cenario>,
-    atual: String,
-    arteDe: (Cenario) -> String,
-    onEscolher: (String) -> Unit,
+private fun LazyListScope.colecaoArtes(
+    artes: List<Pair<Cenario, String>>,
+    atual: Pair<String, String>,
+    colunas: Int,
+    onEscolher: (Cenario, String) -> Unit,
 ) {
-    if (cenarios.isEmpty()) return
-
-    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        Text(
-            "Meus cenários",
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onBackground,
-        )
-        Row(
-            modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-        ) {
-            cenarios.forEach { cenario ->
-                CenarioOption(
-                    cenario = cenario,
-                    arte = arteDe(cenario),
-                    selecionado = cenario.id == atual,
-                    onClick = { onEscolher(cenario.id) },
-                )
+    if (artes.isEmpty()) return
+    item(key = "colecao") {
+        Text("Minhas artes", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onBackground)
+    }
+    items(artes.chunked(colunas), key = { grupo -> "arte:${grupo.first().first.id}/${grupo.first().second}" }) { grupo ->
+        Row(horizontalArrangement = Arrangement.spacedBy(Spacing.md)) {
+            grupo.forEach { (cenario, arte) ->
+                CenarioOption(cenario, arte, (cenario.id to arte) == atual) { onEscolher(cenario, arte) }
             }
         }
     }
@@ -300,6 +283,13 @@ private fun CenarioOption(
             } else {
                 MaterialTheme.colorScheme.onSurfaceVariant
             },
+            maxLines = 2,
+            textAlign = TextAlign.Center,
+        )
+        Text(
+            estiloNome(arte),
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
             maxLines = 2,
             textAlign = TextAlign.Center,
         )

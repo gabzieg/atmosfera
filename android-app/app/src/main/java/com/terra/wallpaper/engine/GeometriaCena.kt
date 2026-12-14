@@ -10,7 +10,7 @@ object GeometriaCena {
               rolagem: Boolean, offset: Float): Enquadramento {
         val escala = max(largura / cenaW, altura / cenaH)
         var x = (largura - cenaW * escala) / 2f
-        if (rolagem && x < 0f) x += (offset - 0.5f).coerceIn(-0.5f, 0.5f) * (-x)
+        if (rolagem && x < 0f) x = (largura - cenaW * escala) * (if (offset.isFinite()) offset.coerceIn(0f, 1f) else .5f)
         return Enquadramento(escala, x, (altura - cenaH * escala) / 2f)
     }
 

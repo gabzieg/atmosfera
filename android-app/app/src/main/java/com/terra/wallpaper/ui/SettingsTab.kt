@@ -148,6 +148,17 @@ private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> U
         }
 
         GrupoAjustes(titulo = "Personalização") {
+            LinhaAjuste(
+                icone = Icons.Default.SwapHoriz,
+                rotulo = "Tela inicial e bloqueio",
+                onClick = { aplicarWallpaper(context) },
+            ) { Chevron() }
+            Text(
+                "Escolha onde aplicar na próxima tela do Android. As opções para papel de parede animado variam conforme o aparelho.",
+                modifier = Modifier.padding(horizontal = Spacing.lg, vertical = Spacing.sm),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
             Column(modifier = Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     IconeAjuste(Icons.Default.BrightnessMedium)
@@ -190,6 +201,12 @@ private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> U
                     ),
                 )
             }
+            Text(
+                "Acompanha as páginas da tela inicial. Se o launcher não informar o movimento, tenta acompanhar o gesto horizontal recebido pelo wallpaper.",
+                modifier = Modifier.padding(horizontal = Spacing.lg, vertical = Spacing.sm),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
         }
 
         GrupoAjustes(titulo = "Geral") {
