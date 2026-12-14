@@ -131,6 +131,7 @@ fun SceneDetailScreen(sceneId: String, viewModel: MainViewModel, onBack: () -> U
     }
     fun aplicarWallpaper(teste: Boolean = false) {
         testeNoSeletor = teste
+        com.terra.wallpaper.engine.PerfisTelas.definirPrevia(context,com.terra.wallpaper.engine.TelaWallpaper.INICIAL)
         try {
             seletor.launch(
                 Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER).putExtra(

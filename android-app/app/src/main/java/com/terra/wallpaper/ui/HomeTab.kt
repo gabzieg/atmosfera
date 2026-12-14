@@ -142,6 +142,7 @@ fun HomeTab(viewModel: MainViewModel) {
                     download.mensagem?.let { Text(it, style = MaterialTheme.typography.bodySmall) }
                 }
             }
+            item(key = "telas") { PainelTelas(viewModel) }
             colecaoArtes(
                 artes = minhasArtes,
                 atual = currentSceneId to currentArt,
@@ -166,7 +167,8 @@ fun HomeTab(viewModel: MainViewModel) {
     }
 }
 
-internal fun aplicarWallpaper(context: Context) {
+internal fun aplicarWallpaper(context: Context, tela: com.terra.wallpaper.engine.TelaWallpaper = com.terra.wallpaper.engine.TelaWallpaper.INICIAL) {
+    com.terra.wallpaper.engine.PerfisTelas.definirPrevia(context,tela)
     try {
         context.startActivity(
             Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER).putExtra(

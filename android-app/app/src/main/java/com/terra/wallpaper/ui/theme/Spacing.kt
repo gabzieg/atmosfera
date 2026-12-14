@@ -22,3 +22,10 @@ object Radius {
     val tile = 24.dp   // tiles do mosaico (mais arredondado)
     val pill = 50.dp   // pílulas (search bar, botões-cápsula, chips)
 }
+
+/** Dimensões do painel de telas e seu seletor. */
+object DimensoesTelas {
+    val miniaturaLargura = 72.dp
+    val miniaturaAltura = 96.dp
+    val seletorAltura = 480.dp
+}

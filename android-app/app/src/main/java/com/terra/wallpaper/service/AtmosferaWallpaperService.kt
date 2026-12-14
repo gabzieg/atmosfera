@@ -6,6 +6,10 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.graphics.Canvas
+import android.os.Build
+import com.terra.wallpaper.engine.PerfisTelas
+import com.terra.wallpaper.engine.TelaWallpaper
+import com.terra.wallpaper.engine.ArteTela
 import android.os.Handler
 import android.os.Looper
 import android.os.SystemClock
@@ -103,9 +107,9 @@ class AtmosferaWallpaperService : WallpaperService() {
                         aplicarClimaEmCache()
                     }
                     // Expira/cancela mesmo com a home continuamente visível.
-                    val teste = ExperimentoArte.atual(applicationContext)
-                    val cena = teste?.cena ?: Cena.atual(applicationContext)
-                    val arte = teste?.arte ?: ArteFundo.atual(applicationContext)
+                    val selecao = selecaoParaMotor()
+                    val cena = selecao.cena
+                    val arte = selecao.arte
                     if (!carregando && (motor.pronto || agora - ultimaCargaMs >= 5_000L) &&
                         (!motor.pronto || motor.cenaId != cena || motor.arteId != arte)) {
                         scope.launch(Dispatchers.IO) { carregarComSelecao() }
@@ -203,14 +207,27 @@ class AtmosferaWallpaperService : WallpaperService() {
             motor.offsetX = rolagem.offset
         }
 
+        private fun telaDoMotor(): TelaWallpaper =
+            if(isPreview) PerfisTelas.previa(applicationContext)
+            else PerfisTelas.destino(if(Build.VERSION.SDK_INT>=34) wallpaperFlags else 0,keyguard.isKeyguardLocked)
+
+        private fun selecaoParaMotor(): ArteTela {
+            val tela=telaDoMotor()
+            val permanente=PerfisTelas.atual(applicationContext,tela)
+            val teste=if(tela==TelaWallpaper.INICIAL) ExperimentoArte.atual(applicationContext) else null
+            return teste?.let { ArteTela(it.cena,it.arte) } ?: permanente
+        }
+
         /** Recarrega os assets se a seleção (cenário/arte/estilo) mudou. */
         private suspend fun carregarComSelecao() = cargaMutex.withLock {
             carregando = true
             ultimaCargaMs = SystemClock.elapsedRealtime()
             try {
-                val teste = ExperimentoArte.atual(applicationContext)
-                val cena = teste?.cena ?: Cena.atual(applicationContext)
-                val arte = teste?.arte ?: ArteFundo.atual(applicationContext)
+                val tela = telaDoMotor()
+                val teste = if(tela==TelaWallpaper.INICIAL) ExperimentoArte.atual(applicationContext) else null
+                val selecao = selecaoParaMotor()
+                val cena = selecao.cena
+                val arte = selecao.arte
                 val estilo = EstiloEfeito.atual(applicationContext)
                 if (!motor.pronto || cena != motor.cenaId || arte != motor.arteId || estilo != motor.estiloId) {
                     try {
@@ -220,8 +237,8 @@ class AtmosferaWallpaperService : WallpaperService() {
                         // Falha de carga do teste encerra a sessão e tenta a seleção permanente.
                         if (teste != null) {
                             ExperimentoArte.encerrar(applicationContext)
-                            runCatching { motor.carregar(applicationContext, Cena.atual(applicationContext),
-                                ArteFundo.atual(applicationContext), estilo) }
+                            val permanente=PerfisTelas.atual(applicationContext,tela)
+                            runCatching { motor.carregar(applicationContext, permanente.cena, permanente.arte, estilo) }
                         }
                     }
                 }

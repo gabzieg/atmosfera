@@ -22,6 +22,8 @@ Acompanhamento do feedback **6.10**, sem fila paralela: [resultado dos dez itens
 
 **Retorno de testers em 13/12:** Home passa a listar cada arte utilizável (adquiridas primeiro), com grade virtualizada e escolha do par exato; Ajustes dá acesso à prévia Android para escolher telas conforme suporte; corrigido sinal/faixa da rolagem e acrescentado fallback por gesto quando o launcher não informa movimento. Rafael não sabe identificar o aparelho antigo em que houve inversão. [Tratamento e limites](HOME-TELAS-ROLAGEM-2026-12-13.md). Aceite visual e compatibilidade de launcher/telas continuam em **6.10**; não se declara lock-only universal nem atualização Play.
 
+**Perfis por tela em 13/12:** Rafael autorizou implementar o painel e a seleção independente. Home/Ajustes mostram perfil configurado, estado confirmado pelo Android e ações de troca/aplicação; bloqueio pode acompanhar inicial. Motor distingue flags de tela em Android 14+, mantendo seleção compartilhada em versões anteriores e validando direitos/instalação. [Comportamento e limites](PERFIS-TELAS-2026-12-13.md). Aceite visual e bloqueio/desbloqueio em Android 14+ continuam em **6.10**; Pie64 não comprova essa compatibilidade.
+
 **Próxima ação desta retomada:** calibrar pelos cenários revisitados e propagar somente causas comuns; seguir a cobertura dos demais cenários e registrar aceites por arte. Testes automáticos não encerram esse reteste visual. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
 
 <a id="estado-vigente--08112026"></a>

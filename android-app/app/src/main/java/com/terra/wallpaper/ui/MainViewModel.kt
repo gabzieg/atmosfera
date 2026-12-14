@@ -77,6 +77,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
     private val _downloadArte = MutableStateFlow(DownloadArte())
     val downloadArte: StateFlow<DownloadArte> = _downloadArte
     private var downloadJob: Job? = null
+    private var destinoDownload: com.terra.wallpaper.engine.TelaWallpaper? = null
 
     private val _hasLocationPermission = MutableStateFlow(checkPermission())
     val hasLocationPermission: StateFlow<Boolean> = _hasLocationPermission
@@ -315,34 +316,53 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
         arteInstalada(cenario, arte) || Acervo.base(context).isNotEmpty()
 
     fun cancelarDownload() {
+        destinoDownload=null
         downloadJob?.cancel()
         _downloadArte.value = DownloadArte(mensagem = "Download cancelado.")
     }
 
-    fun baixarEAplicar(cenario: com.terra.wallpaper.engine.Cenario, arte: String) {
+    fun baixarEAplicar(cenario: com.terra.wallpaper.engine.Cenario, arte: String,
+                       tela: com.terra.wallpaper.engine.TelaWallpaper = com.terra.wallpaper.engine.TelaWallpaper.INICIAL) {
         if (!isArtUnlocked(cenario, arte)) return
-        if (arteInstalada(cenario, arte)) { aplicar(cenario.id, arte); return }
-        val anterior = downloadJob
+        val anterior=downloadJob
+        destinoDownload=tela
         anterior?.cancel()
-        val id = "${cenario.id}/$arte"
-        downloadJob = viewModelScope.launch {
+        val id="${cenario.id}/$arte"
+        fun selecionar(): Boolean {
+            if (!isArtUnlocked(cenario,arte) || !arteInstalada(cenario,arte)) return false
+            return if (tela == com.terra.wallpaper.engine.TelaWallpaper.INICIAL) { aplicar(cenario.id,arte); true }
+            else com.terra.wallpaper.engine.PerfisTelas.definirBloqueio(context,
+                com.terra.wallpaper.engine.ArteTela(cenario.id,arte))
+        }
+        downloadJob=viewModelScope.launch {
             anterior?.cancelAndJoin()
-            Acervo.baixarArte(context, cenario.id, arte).collect { estado ->
-                when (estado) {
-                    is Acervo.Progresso.Baixando -> _downloadArte.value = DownloadArte(id, estado.fracao)
-                    is Acervo.Progresso.Erro -> _downloadArte.value = DownloadArte(id, mensagem = estado.motivo)
+            if (arteInstalada(cenario,arte)) {
+                val sucesso=selecionar()
+                _downloadArte.value=DownloadArte(id,mensagem=if(sucesso) "Arte configurada." else "Não foi possível configurar esta arte.")
+                return@launch
+            }
+            Acervo.baixarArte(context,cenario.id,arte).collect { estado ->
+                when(estado) {
+                    is Acervo.Progresso.Baixando -> _downloadArte.value=DownloadArte(id,estado.fracao)
+                    is Acervo.Progresso.Erro -> _downloadArte.value=DownloadArte(id,mensagem=estado.motivo)
                     Acervo.Progresso.Ok -> {
-                        if (isArtUnlocked(cenario, arte)) aplicar(cenario.id, arte)
-                        _downloadArte.value = DownloadArte(id, mensagem = "Arte instalada.")
+                        val sucesso=selecionar()
+                        _downloadArte.value=DownloadArte(id,mensagem=if(sucesso) "Arte configurada." else "Arte baixada; acesso indisponível para configurar.")
                     }
                 }
             }
         }
     }
 
+    fun acompanharTelaInicial() {
+        if(destinoDownload==com.terra.wallpaper.engine.TelaWallpaper.BLOQUEIO && downloadJob?.isActive==true) cancelarDownload()
+        com.terra.wallpaper.engine.PerfisTelas.acompanharInicial(context)
+    }
+
     /** Baixa pelos mesmos hashes, sem conceder posse nem iniciar o relógio. */
     fun prepararExperimento(cenario: com.terra.wallpaper.engine.Cenario, arte: String) {
         if (arte !in cenario.artes || arteInstalada(cenario, arte)) return
+        destinoDownload=null
         val anterior = downloadJob
         anterior?.cancel()
         val id = "${cenario.id}/$arte"
@@ -373,6 +393,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
 
     fun removerDownloads(): Boolean {
         if (downloadJob?.isActive == true || ExperimentoArte.atual(context) != null) return false
+        com.terra.wallpaper.engine.PerfisTelas.bloqueioPersonalizado(context)?.let { perfil ->
+            if (Catalogo.por(perfil.cena)?.artesRemotas?.contains(perfil.arte) == true) return false
+        }
         val cena = Catalogo.por(Cena.atual(context))
         val arte = ArteFundo.atual(context)
         if (cena != null && arte in cena.artesRemotas) return false
