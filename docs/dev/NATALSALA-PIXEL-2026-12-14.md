@@ -43,4 +43,8 @@ Testes cobrem horários-limite, ponteiros, precisão de tempo com uptime longo, 
 
 Fila operacional única: TASKS.md, acompanhamento 6.10. Sem merge, Console, candidato Play ou publicação de pacotes remotos nesta rodada.
 
-Gate final da rodada Premium: **181 testes / 34 suítes, zero falhas/erros**, `lintDebug` sem erros e `assembleDebug` aprovado. Baseline preservado; 714 assets corretivos comparados byte a byte no APK de verificação. Revisão independente sem P1/P2, incluindo neve forte sem trovoada na aparência de chuva. [Recibo técnico](evidencias/natalsala-2026-12-14/verificacao.json). Laboratório R6 e instalação serão registrados após a conferência do pacote.
+Gate final da rodada Premium: **181 testes / 34 suítes, zero falhas/erros**, `lintDebug` sem erros e `assembleDebug` aprovado. Baseline preservado; 714 assets corretivos comparados byte a byte no APK de verificação. Revisão independente sem P1/P2, incluindo neve forte sem trovoada na aparência de chuva. [Recibo técnico](evidencias/natalsala-2026-12-14/verificacao.json). Laboratório R6 offline gerado e instalado sobre R5 na instância Pie64: versão 1.0.5-laboratorio-offline-r6, primeira instalação de 07/12 preservada, atualização em 15/12 21:32:47. APK de 486.102.362 bytes; SHA, assinatura, 427 ZIPs e 714 assets conferidos. [Recibo R6](evidencias/natalsala-2026-12-14/laboratorio-r6.json).
+
+O instalador inicialmente recusou por falta de espaço no C:. Limpeza restrita aos temporários de build gerados nesta tarefa resolveu o bloqueio; APK final e dados preservados. Captura Android e foco confirmam laboratório aberto em R6. A captura Windows falhou com `unknown or expired node_repl continuation`; novos controles e animações seguem sem aceite visual.
+
+![Laboratório R6 aberto; captura comprova a versão, sem aprovar os novos efeitos](evidencias/natalsala-2026-12-14/laboratorio-r6.png)

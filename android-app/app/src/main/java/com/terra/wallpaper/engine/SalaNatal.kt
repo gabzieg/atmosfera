@@ -96,4 +96,3 @@ class SalaNatal private constructor(private val cfg: JSONObject, private val pen
         }
     }
 }
-
