@@ -54,6 +54,7 @@ class EnginePreviewView @JvmOverloads constructor(context: Context, attrs: Attri
     fun recarregar() {
         if (!BuildConfig.DEBUG || encerrado) return
         DebugOverride.aplicar(context, estado)
+        estado.precipitacaoVisual = com.terra.wallpaper.engine.PersonalizacaoPref.precipitacao(context)
         motor.mostrarCenaInteira = cenaInteira
         if (motor.pronto) motor.aoMudarClima()
         invalidate()

@@ -24,13 +24,13 @@ class VarreduraMapeadosTest {
         it.replace('\\','/').substringAfterLast('/')
     }.distinct()
 
-    @Test fun `varredura cobre 172 artes de 35 cenarios e nao aprova mapas regionais ausentes`() {
+    @Test fun `varredura cobre 173 artes de 36 cenarios e nao aprova mapas regionais ausentes`() {
         // Robolectric/Windows pode listar entradas do ZIP recursivamente.
         val pastas=assets.list(raiz)!!.mapNotNull {
             it.replace('\\','/').split('/').firstOrNull { parte -> parte.contains("__") }
         }.distinct()
-        assertEquals(172,pastas.size)
-        assertEquals(35,pastas.map {it.substringBefore("__")}.toSet().size)
+        assertEquals(173,pastas.size)
+        assertEquals(36,pastas.map {it.substringBefore("__")}.toSet().size)
         val indice=JSONObject(assets.open("atmosfera/catalogo/manifest.json").bufferedReader().use {it.readText()})
         var pendentes=0
         for(id in pastas) {
@@ -53,8 +53,9 @@ class VarreduraMapeadosTest {
                     val assinatura=ByteArray(8);it.readFully(assinatura)
                     assertEquals(137,assinatura[0].toInt() and 255)
                     it.skipBytes(8)
-                    assertEquals("$id/$nome largura",saida.getInt(0),it.readInt())
-                    assertEquals("$id/$nome altura",saida.getInt(1),it.readInt())
+                    val tamanho=j.optJSONObject("dimensoesSprites")?.optJSONArray(nome) ?: saida
+                    assertEquals("$id/$nome largura",tamanho.getInt(0),it.readInt())
+                    assertEquals("$id/$nome altura",tamanho.getInt(1),it.readInt())
                 }
             }
         }

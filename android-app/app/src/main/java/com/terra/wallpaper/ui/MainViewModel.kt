@@ -119,6 +119,13 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
 
     private val _parallaxAtivo = MutableStateFlow(PersonalizacaoPref.parallaxAtivo(context))
     val parallaxAtivo: StateFlow<Boolean> = _parallaxAtivo
+    private val _precipitacaoVisual = MutableStateFlow(PersonalizacaoPref.precipitacao(context))
+    val precipitacaoVisual: StateFlow<com.terra.wallpaper.engine.PrecipitacaoVisual> = _precipitacaoVisual
+    fun setPrecipitacaoVisual(modo: com.terra.wallpaper.engine.PrecipitacaoVisual) {
+        if (!Plano.isPremium(context)) return
+        PersonalizacaoPref.definirPrecipitacao(context, modo)
+        _precipitacaoVisual.value = modo
+    }
 
     init {
         // Preferências de versões anteriores podem apontar para um cenário que

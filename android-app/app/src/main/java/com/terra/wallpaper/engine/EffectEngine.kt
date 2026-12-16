@@ -97,6 +97,8 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     // ── Marcação da cena (luzes/fumaça mapeadas à mão) ──────────────
     private var marca: DadosMarcacao = DadosMarcacao.VAZIO
     private var fatorImpactosArte = 1f
+    private var salaNatal: SalaNatal? = null
+    private fun neveAtiva() = estado.nevando()
     /** Tem luz? A cabana tem as constantes; as outras, o que foi marcado. */
     private fun temLuzes() = cenaCfg.luzesCabana || marca.luzes.isNotEmpty()
     private fun temFumaca() = cenaCfg.chamine || marca.fumaca.isNotEmpty()
@@ -207,6 +209,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         val shaInstalado = dArte?.let { runCatching { File(it, ".sha256").readText() }.getOrNull() }
         val ajuste = AjustesArte.carregar(assets, cenaId, arte, shaInstalado, fundo.width, fundo.height)
         val ajusteMapa = ajuste?.takeIf { it.mapaConferido }
+        salaNatal = SalaNatal.criar(ajusteMapa)
         ajuste?.bitmap("fundo")?.let { inteira ->
             fundo.recycle(); fundo = inteira; cenaW = inteira.width.toFloat(); cenaH = inteira.height.toFloat()
         }
@@ -236,7 +239,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         val zonasArte = ajusteMapa?.bitmap("zonas") ?: baixado(dArte, "zonas")
             ?: try { bmp(fp + "zonas.png") } catch (e: Exception) { null }
         extrairZonas(zonasArte ?: baixado(dCena, "zonas") ?: bmp(cenaCfg.prefixo + "zonas.png"))
-        atmosferaHabilitada = ajusteMapa != null && !cenaCfg.vidro
+        atmosferaHabilitada = ajusteMapa != null && (!cenaCfg.vidro || cenaId=="natalsala")
         carregarProf(ajusteMapa?.bitmap("profundidade") ?: baixado(dArte, "profundidade") ?: baixado(dCena, "profundidade")
             ?: try { bmp(cenaCfg.prefixo + "profundidade.png") } catch (e: Exception) { null }, ajusteMapa?.bitmap("distancia_clima"))
         // luzes e saída de fumaça da MARCAÇÃO da cena (cena sem isso cai nas
@@ -462,6 +465,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         neveMapeada?.recycle(); neveMapeada = null
         if (::nevoa.isInitialized) nevoa.recycle()
         aoMask?.recycle(); aoMask = null
+        salaNatal?.liberar(); salaNatal = null
         atmosfera?.recycle(); atmosfera = null
         vidro?.recycle(); vidro = null
         vidroBmp?.recycle(); vidroBmp = null; vidroCv = null
@@ -673,20 +677,28 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         desenharGoteiras(canvas, tf)
         desenharAcumulo(canvas, tf)
         desenharEstalactites(canvas, tf)
-        desenharNevoa(canvas, tf, cw, ch)
+        if(cenaId=="natalsala") {
+            val save=iniciarRecortePrecipitacao(canvas,tf)
+            desenharNevoa(canvas,tf,cw,ch);canvas.restoreToCount(save)
+        } else desenharNevoa(canvas, tf, cw, ch)
 
         desenharFumaca(canvas, tf)
         desenharVento(canvas, tf)
 
         // impactos (só chuva, não neve)
-        if (!estado.nevando()) desenharImpactos(canvas, tf)
+        if (!neveAtiva()) desenharImpactos(canvas, tf)
 
         // precipitação
-        if (estado.nevando()) desenharFlocos(canvas, tf) else desenharPingos(canvas, tf)
+        if (neveAtiva()) desenharFlocos(canvas, tf) else desenharPingos(canvas, tf)
 
         // água escorrendo no vidro (cena de interior com janelão)
         desenharVidro(canvas, tf, cw, ch)
 
+
+        salaNatal?.let {
+            val save=canvas.save();canvas.translate(tf.ox,tf.oy);canvas.scale(tf.s,tf.s)
+            it.solidos(canvas,estado.hora,ts,estado.premium);canvas.restoreToCount(save)
+        }
 
         // Tint da hora (multiply) sobre tudo. De noite, numa cena COM luz
         // mapeada, o mesmo multiply passa a ser o MAPA DE LUZ — é o que acende
@@ -714,6 +726,10 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         desenharLuzes(canvas, tf, escuro, ts)
         desenharVagalumes(canvas, tf, escuro)
         desenharAbelhas(canvas, tf, escuro)
+        salaNatal?.let {
+            val save=canvas.save();canvas.translate(tf.ox,tf.oy);canvas.scale(tf.s,tf.s)
+            it.luzECalor(canvas,estado.hora,escuro,ts,estado.premium);canvas.restoreToCount(save)
+        }
 
         // clarão do raio (fura a escuridão)
         if (flash > 0f) {
@@ -751,7 +767,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         updateNevoa(dt)
         updateEscorridos(dt)
 
-        if (estado.clima == "chuva" && estado.nevando()) {
+        if (estado.clima == "chuva" && neveAtiva()) {
             bolt = null; impacts.clear()
             updateSnow(dt, cw, ch)
         } else if (estado.clima == "chuva") {
@@ -768,7 +784,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         } else { drops.clear(); flakes.clear(); impacts.clear(); bolt = null; gotas.clear(); gotAcc.clear() }
 
         // acúmulo de neve é recurso Premium (no free o floco cai mas não assenta)
-        val podeAcumular = estado.nevando() && estado.premium
+        val podeAcumular = neveAtiva() && estado.premium
         snowAccum = if (podeAcumular) min(1f, snowAccum + dt / 4f) else max(0f, snowAccum - dt / 3f)
     }
 
@@ -1050,7 +1066,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         a = 0.30f + rnd.nextFloat() * 0.45f)
 
     private fun alvoEscorridos(): Int {
-        if (estado.clima != "chuva" || estado.nevando()) return 0
+        if (estado.clima != "chuva" || neveAtiva()) return 0
         return (6 + (estado.dropCount / 180f) * 42f).toInt()
     }
 
@@ -1080,7 +1096,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
 
     private fun desenharVidro(c: Canvas, tf: Tf, cw: Float, ch: Float) {
         val mask = vidro ?: return
-        if (estado.clima != "chuva" || estado.nevando()) return
+        if (estado.clima != "chuva" || neveAtiva()) return
         val w = cw.toInt(); val h = ch.toInt()
         if (w <= 0 || h <= 0) return
         var bmp = vidroBmp
@@ -1862,7 +1878,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
 
     /** -1 sem chuva · 0 fraca · 1 forte · 2 temporal */
     private fun nivelChuva(): Int {
-        if (estado.clima != "chuva" || estado.nevando()) return -1
+        if (estado.clima != "chuva" || neveAtiva()) return -1
         return if (estado.dropCount >= 180) 2 else if (estado.dropCount >= 120) 1 else 0
     }
 

@@ -48,10 +48,17 @@ class SceneState {
     var premium = false
 
     /**
-     * Neve NO APP = a API disse que é neve (código WMO), não é chuva fria.
-     * (forcarNeve vem da condição SNOW; assim uma chuva a 0°C segue chuva.)
+     * Free e modo real: a API disse que é neve (WMO), não é chuva fria.
+     * Premium pode escolher a aparência, somente enquanto houver precipitação.
      */
-    fun nevando(): Boolean = clima == "chuva" && forcarNeve
+    var precipitacaoVisual = PrecipitacaoVisual.REAL
+
+    fun nevando(): Boolean = clima == "chuva" && when {
+        !premium -> forcarNeve
+        precipitacaoVisual == PrecipitacaoVisual.NEVE -> true
+        precipitacaoVisual == PrecipitacaoVisual.CHUVA -> false
+        else -> forcarNeve
+    }
 
     // ── Presets de chuva ────────────────────────────────────────────
     fun presetFraca() {
@@ -119,6 +126,7 @@ class SceneState {
                         75, 86 -> s.presetTemporal()       // neve forte / pancada forte
                         else -> s.presetForte()            // 73 moderada e demais
                     }
+                    s.raios = false // Neve real não traz trovoada ao escolher aparência de chuva.
                 }
             }
             aplicarPlano(s)

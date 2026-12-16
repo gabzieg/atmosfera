@@ -24,6 +24,8 @@ Acompanhamento do feedback **6.10**, sem fila paralela: [resultado dos dez itens
 
 **Perfis por tela em 13/12:** Rafael autorizou implementar o painel e a seleção independente. Home/Ajustes mostram perfil configurado, estado confirmado pelo Android e ações de troca/aplicação; bloqueio pode acompanhar inicial. Motor distingue flags de tela em Android 14+, mantendo seleção compartilhada em versões anteriores e validando direitos/instalação. [Comportamento e limites](PERFIS-TELAS-2026-12-13.md). Aceite visual e bloqueio/desbloqueio em Android 14+ continuam em **6.10**; Pie64 não comprova essa compatibilidade.
 
+**Sala de Natal em 14/12:** marcação pixel20.psd recebida e vinculada à arte Pixel; abertura marrom da janela preserva guirlanda/galhos, efeitos de enfeites, velas/lareira 18–00, toras queimadas, café, relógio e pêndulo tratados. Regra de 15/12: lareira, relógio/pêndulo e brilhos exigem Premium; Free preserva objetos estáticos. Personalização Premium permite clima real/chuva/neve somente durante precipitação; Free segue a previsão. Posições específicas não são copiadas às outras artes. [Tratamento, origem e limites](NATALSALA-PIXEL-2026-12-14.md). Marcação recebida leva a 36 bases manuais/33 sem comprovação; aceite visual e variantes permanecem em **6.10**.
+
 **Próxima ação desta retomada:** calibrar pelos cenários revisitados e propagar somente causas comuns; seguir a cobertura dos demais cenários e registrar aceites por arte. Testes automáticos não encerram esse reteste visual. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
 
 <a id="estado-vigente--08112026"></a>

@@ -1,6 +1,7 @@
 """Confere origem dos mapas do catálogo atual sem confundir arquivos presentes com aceite visual."""
 import argparse
 import json
+import re
 from pathlib import Path
 
 
@@ -12,13 +13,20 @@ def gerar(repo, fontes, contato, saida):
         js = pasta / 'zonas.js'
         origem = js.read_text(encoding='utf-8').splitlines()[0] if js.exists() else ''
         arquivos = sorted(p.name for p in (contato / cena / 'marcacao').glob('*') if p.is_file())
+        recebidas=[]
+        for arte, info in dados['artes'].items():
+            ajuste=repo / f'android-app/app/src/main/assets/atmosfera/ajustes_artes/{cena}__{arte}/ajuste.json'
+            if not ajuste.exists(): continue
+            j=json.loads(ajuste.read_text(encoding='utf-8'))
+            if re.fullmatch(r'[a-f0-9]{64}',j.get('sha256PSD','')) and j.get('sha256Pack')==info['pack']['sha256']:
+                recebidas.append({'arte':arte,'sha256PSD':j['sha256PSD']})
         automatica = 'cena_auto' in origem
-        manual = bool(arquivos) or any(t in origem for t in ('marcação', 'marcacao', 'FUNDO_MARCACAO', 'cena_paint'))
-        estado = 'automático; sem marcação manual localizada' if automatica and not arquivos else (
+        manual = bool(arquivos or recebidas) or any(t in origem for t in ('marcação', 'marcacao', 'FUNDO_MARCACAO', 'cena_paint'))
+        estado = 'automático; sem marcação manual localizada' if automatica and not (arquivos or recebidas) else (
             'marcação manual localizada' if manual else 'origem não comprovada')
         proprias = [a for a in dados['artes'] if (pasta / a / 'zonas.json').exists()]
         linhas.append({'cenario': cena, 'artes': list(dados['artes']), 'estado': estado,
-                       'origem_zonas': origem, 'marcacoes_arquivadas': arquivos,
+                       'origem_zonas': origem, 'marcacoes_arquivadas': arquivos, 'marcacoes_recebidas_vinculadas': recebidas,
                        'artes_com_mapa_proprio_na_fonte': proprias,
                        'aceite_visual': 'não inferido', 'mapa_por_arte': 'conferência necessária'})
     faltam = [l['cenario'] for l in linhas if l['estado'] != 'marcação manual localizada']
@@ -34,7 +42,7 @@ def gerar(repo, fontes, contato, saida):
     for l in linhas:
         texto.append(f'| {l["cenario"]} | {l["estado"]} | {", ".join(l["artes_com_mapa_proprio_na_fonte"]) or "nenhuma"} |')
     texto += ['', 'Inventário de evidências, sem criar fila paralela. Ordem de teste e retestes continuam em TASKS.md. '
-              'Fontes: cenas/*/zonas.js, mapas por variante e contato/fundos/*/marcacao. '
+              'Fontes: cenas/*/zonas.js, mapas por variante e contato/fundos/*/marcacao e ajustes por arte com SHA do PSD/pack. '
               'Não altera artes, marcações, bucket ou aplicação instalada.', '']
     (saida / 'MAPEAMENTO.md').write_text('\n'.join(texto), encoding='utf-8')
     print(json.dumps({'cenarios': len(linhas), 'sem_marcacao_comprovada': len(faltam), 'lista': faltam}, ensure_ascii=False))

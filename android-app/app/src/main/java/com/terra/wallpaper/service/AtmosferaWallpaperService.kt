@@ -171,6 +171,7 @@ class AtmosferaWallpaperService : WallpaperService() {
          * vez que o wallpaper fica visível, igual cenário/arte/estilo: mudar
          * no app e voltar pra home já é o "voltar a ficar visível". */
         private fun aplicarPersonalizacao() {
+            estado.precipitacaoVisual = PersonalizacaoPref.precipitacao(applicationContext)
             motor.brilho = PersonalizacaoPref.brilho(applicationContext) / 100f
             motor.parallaxAtivo = PersonalizacaoPref.parallaxAtivo(applicationContext)
             setOffsetNotificationsEnabled(motor.parallaxAtivo)
