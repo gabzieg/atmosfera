@@ -38,9 +38,10 @@ def gerar(repo, fontes, contato, saida):
              'Arquivo de zonas existente pode ser automático. Marcação manual da cena base não comprova alinhamento de todas as variantes nem aceite visual.', '',
              '## Sem marcação manual comprovada', '', ', '.join(faltam) + '.', '',
              '## Evidências por cenário', '',
-             '| Cenário | Origem localizada | Artes com mapa próprio na fonte |', '|---|---|---|']
+             '| Cenário | Origem localizada | Artes com mapa próprio na fonte | PSD recebido vinculado |', '|---|---|---|---|']
     for l in linhas:
-        texto.append(f'| {l["cenario"]} | {l["estado"]} | {", ".join(l["artes_com_mapa_proprio_na_fonte"]) or "nenhuma"} |')
+        recebidas=', '.join(x['arte'] for x in l['marcacoes_recebidas_vinculadas']) or 'nenhuma'
+        texto.append(f'| {l["cenario"]} | {l["estado"]} | {", ".join(l["artes_com_mapa_proprio_na_fonte"]) or "nenhuma"} | {recebidas} |')
     texto += ['', 'Inventário de evidências, sem criar fila paralela. Ordem de teste e retestes continuam em TASKS.md. '
               'Fontes: cenas/*/zonas.js, mapas por variante e contato/fundos/*/marcacao e ajustes por arte com SHA do PSD/pack. '
               'Não altera artes, marcações, bucket ou aplicação instalada.', '']

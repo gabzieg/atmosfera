@@ -26,6 +26,8 @@ Acompanhamento do feedback **6.10**, sem fila paralela: [resultado dos dez itens
 
 **Sala de Natal em 14/12:** marcação pixel20.psd recebida e vinculada à arte Pixel; abertura marrom da janela preserva guirlanda/galhos, efeitos de enfeites, velas/lareira 18–00, toras queimadas, café, relógio e pêndulo tratados. Regra de 15/12: lareira, relógio/pêndulo e brilhos exigem Premium; Free preserva objetos estáticos. Personalização Premium permite clima real/chuva/neve somente durante precipitação; Free segue a previsão. Posições específicas não são copiadas às outras artes. [Tratamento, origem e limites](NATALSALA-PIXEL-2026-12-14.md). Marcação recebida leva a 36 bases manuais/33 sem comprovação; R6 offline gerado/conferido e instalado em Pie64, versão Android confirmada; 181 testes/34 suítes, lint sem erros. Aceite visual dos novos efeitos e variantes permanece em **6.10**.
 
+**Enseada em 17/12:** pixel21.psd recebido e importado exclusivamente para Pixel, com céu/cinzas/zonas/luzes da legenda histórica. Aquarela/Ukiyo-e/Van Gogh continuam derivadas. Inventário atualizado: **37 bases manuais/32 sem comprovação**, sem inferir todas as variantes prontas. [Tratamento, lista e evidências](ENSEADA-PIXEL-2026-12-17.md). Aceite Android segue em **6.10**; nenhum APK novo foi gerado nesta rodada.
+
 **Próxima ação desta retomada:** calibrar pelos cenários revisitados e propagar somente causas comuns; seguir a cobertura dos demais cenários e registrar aceites por arte. Testes automáticos não encerram esse reteste visual. Referências históricas abaixo permanecem com seus limites e evidências anteriores.
 
 <a id="estado-vigente--08112026"></a>
