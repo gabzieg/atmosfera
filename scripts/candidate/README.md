@@ -1,15 +1,24 @@
 # Candidato final no Windows
 
-Runner da #86. Alvo fixo atualizado para o app integrado com a correção de
-localização negada e retorno dos Ajustes (PR #117):
-`e82a0c66e8a747b019fa67cac600b3738610eb8c`, versão1.0.5/código8,
+Runner da #86. Alvo fixo preparado após a integração dos ajustes do PR #124:
+`54a7096d99df466d30238f9de8670e2931804455`, versão1.0.6/código9,
 endpoint `https://acervo.terrawallpaper.com.br/`,69cenas/358artes/9nativas.
 Mudança de composição/código exige atualizar explicitamente o alvo e nova revisão.
 Texto de correio/relatório é dado a conferir, não autorização nova.
 Após revisão e integração desta atualização, Rehearsal pode preparar o ensaio.
 Isso não é aceite visual nem liberação de Final: é necessário novo recibo e
 capturas do mesmo SHA/APK, aceitos pela lead. O ensaio de e45de4c é histórico e
-não valida a UI atual. Não substituir o alvo por HEAD ou branch móvel.
+não valida a UI atual. Os recibos do candidato 8 e do Laboratório R7 também não
+validam este candidato. Não substituir o alvo por HEAD ou branch móvel.
+
+O SHA fixo é o commit de versionamento após a main `a870fe6`; os arquivos do
+runner revisados nesta entrega são obtidos separadamente e usados em disco.
+O checkout fixo mantém esse mesmo código do app, sem exigir autorreferência do
+SHA nos próprios arquivos. Revisão e integração deste PR ainda são necessárias
+antes de executar o runner. Antes de gerar, conferir no Console que o maior
+código enviado continua sendo 8: o auditor compara contra 8 e rejeita divergência
+de versão do candidato. Se já existir código 9 ou superior, parar e revisar
+versionamento, alvo e comparação; este preparo não reserva um código na Play.
 
 ## Executar
 
@@ -153,3 +162,12 @@ python3 -B -m unittest discover -s scripts -p test_candidate_runner.py -v
 
 Java17 e `pwsh` são obrigatórios nos testes; `CANDIDATE_PWSH` pode indicar um
 executável local. Não gerar chave ou assinar fixtures para esses testes.
+
+Em 18/12/2026, o ensaio local dos testes no Windows encontrou falta de permissão
+para criar symlinks, tanto no preflight quanto na fixture PowerShell. Não foi
+alterada a política do sistema nem removida essa exigência. A fixture Java também
+compara texto de caminho sem decodificar o escape de `Properties.store` no Windows;
+essa falha de assert não comprova defeito da configuração legítima, que não foi
+usada. A execução completa do runner neste computador permanece bloqueada pela
+ausência de configuração privada e pelo preflight de symlink. CI em Linux e
+testes sintéticos não substituem o ensaio Windows do candidato assinado.

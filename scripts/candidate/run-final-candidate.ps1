@@ -12,7 +12,7 @@ param(
     [ValidatePattern('^[a-fA-F0-9:]{64,95}$')][string]$ExpectedUploadSha256,
     [ValidateSet('previously_confirmed_upload_certificate','previously_accepted_aab')][string]$CertificateReference = 'previously_confirmed_upload_certificate'
 )
-$ExpectedCommit = 'e82a0c66e8a747b019fa67cac600b3738610eb8c'
+$ExpectedCommit = '54a7096d99df466d30238f9de8670e2931804455'
 $AppTargetReady = $true
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
@@ -154,7 +154,7 @@ try {
     $aab = Join-Path $buildCheckout 'android-app/app/build/outputs/bundle/release/app-release.aab'
     Invoke-Checked 'bundle-validate' 'java' @('-jar',$resolvedBundletool,'validate',('--bundle=' + $aab))
     Invoke-Checked 'manifest' 'java' @('-jar',$resolvedBundletool,'dump','manifest',('--bundle=' + $aab),'--module=base')
-    Invoke-Checked 'audit-existing' 'py' @('-3',(Join-Path $buildCheckout 'scripts/auditar_aab_play.py'),$aab,'--bundletool',$resolvedBundletool,'--maior-version-code','7','--saida',(Join-Path $artifactDirectory 'audit-existing.json'))
+    Invoke-Checked 'audit-existing' 'py' @('-3',(Join-Path $buildCheckout 'scripts/auditar_aab_play.py'),$aab,'--bundletool',$resolvedBundletool,'--maior-version-code','8','--saida',(Join-Path $artifactDirectory 'audit-existing.json'))
     # Coleta diagnósticos antes de classificar strict: não perder hash/certificado por autoassinado.
     Invoke-Checked 'upload-certificate' 'keytool' @('-printcert','-rfc','-jarfile',$aab)
     Invoke-Checked 'signature-integrity' 'java' @((Join-Path $PSScriptRoot 'VerifySignature.java'),$aab,$ExpectedUploadSha256)
