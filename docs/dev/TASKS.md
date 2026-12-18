@@ -1,5 +1,13 @@
 # Atmosfera — checklist operacional
 
+## Preparação do próximo candidato — 18/12/2026
+
+Após a integração do #124 em `a870fe6`, Rafael informou que Gabriel perguntou se o trabalho poderia continuar por aqui e pediu diretamente a execução nesta sessão. A autorização cobre preparação técnica; não comprova revisão independente, assinatura ou liberação de envio.
+
+- **5.2/5.3:** fonte versionada em 1.0.6/código9 (`54a7096d99df466d30238f9de8670e2931804455`); runner/auditor preparados para o mesmo SHA fixo e comparação com maior código8. Revalidar esse máximo no Console antes de gerar. Novo PR permanece dependente de revisão por quem não implementou e CI obrigatória. Não confundir fonte preparada com AAB gerado.
+- **Limites de execução:** configuração privada de release não localizada; o processo Windows não conseguiu criar symlinks. O preflight permanece obrigatório. Fixture Java também encontrou comparação textual de caminho com escape Properties; nenhuma configuração legítima foi usada.
+- **Próxima ação:** revisão independente/integração desta preparação e ensaio no ambiente que já contém a assinatura e atende ao preflight, com novo recibo do mesmo SHA/APK. Validações e aceites de 6.5/6.6 continuam abertos nos seus escopos. Nenhuma tarefa manual imediata atribuída ao Rafael. [Receita atualizada e dependências](PREPARO-CANDIDATO-POS-124.md).
+
 ## Estado conciliado — 18/12/2026
 
 Rafael autorizou seguir com revisão, integração e preparação autônomas, sem aguardar testes físicos durante seu horário de trabalho. [Evidências, candidatos e limites](VALIDACAO-LOCAL-2026-12-18.md). Este checkpoint supera somente os estados antigos explicitamente citados; o histórico abaixo permanece preservado.

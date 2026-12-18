@@ -14,7 +14,7 @@ import sys
 import xml.etree.ElementTree as ET
 import zipfile
 
-APP_COMMIT = 'e82a0c66e8a747b019fa67cac600b3738610eb8c'
+APP_COMMIT = '54a7096d99df466d30238f9de8670e2931804455'
 ENDPOINT = 'https://acervo.terrawallpaper.com.br/'
 ANDROID = '{http://schemas.android.com/apk/res/android}'
 PUBLIC_FILES = (
@@ -116,8 +116,8 @@ def classify_signature(output, expected_cert):
 
 def verify_manifest(output):
     tree = ET.fromstring(read_log(output / 'manifest.log'))
-    if (tree.get('package') != 'com.terra.wallpaper' or tree.get(ANDROID + 'versionCode') != '8'
-            or tree.get(ANDROID + 'versionName') != '1.0.5'):
+    if (tree.get('package') != 'com.terra.wallpaper' or tree.get(ANDROID + 'versionCode') != '9'
+            or tree.get(ANDROID + 'versionName') != '1.0.6'):
         raise ValueError('Identidade do candidato divergente')
     sdk = tree.find('uses-sdk')
     if sdk is None or sdk.get(ANDROID + 'minSdkVersion') != '26' or sdk.get(ANDROID + 'targetSdkVersion') != '36':
@@ -210,7 +210,7 @@ def audit(root, aab, commit, output, expected_cert):
     artifacts = copy_public_artifacts((aab, mapping, configuration), output)
     report = dict(
         signature=signature, tools=tools, commit=commit,
-        versionName='1.0.5', versionCode=8, endpoint=ENDPOINT,
+        versionName='1.0.6', versionCode=9, endpoint=ENDPOINT,
         upload_certificate_sha256=cert_hash, inventory=inventory, assets_verified=assets_verified,
         permissions=sorted(item.get(ANDROID + 'name') for item in manifest.findall('uses-permission')),
         legal_manifest_sha256=file_sha256(root / 'docs/legal/manifesto-documentos.json'),

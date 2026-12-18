@@ -49,7 +49,7 @@ class CandidateAuditTest(unittest.TestCase):
                               self_signed=True, has_timestamp=False, entries=10, leaf_sha256=self.digest)
         self.write_signature()
         self.manifest = ('<manifest xmlns:android="http://schemas.android.com/apk/res/android" '
-                         'package="com.terra.wallpaper" android:versionCode="8" android:versionName="1.0.5">'
+                         'package="com.terra.wallpaper" android:versionCode="9" android:versionName="1.0.6">'
                          '<uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>'
                          '<uses-permission android:name="android.permission.INTERNET"/>'
                          '<application><activity android:name=".debug.DebugActivity" android:exported="false"/></application></manifest>')
@@ -82,8 +82,8 @@ class CandidateAuditTest(unittest.TestCase):
         with patch.object(audit.subprocess, 'check_output', return_value=audit.APP_COMMIT + '\n'):
             return audit.audit(self.root, self.aab, audit.APP_COMMIT, self.out, digest or self.digest)
 
-    def test_runner_and_receipts_target_integrated_permission_fix(self):
-        expected = 'e82a0c66e8a747b019fa67cac600b3738610eb8c'
+    def test_runner_and_receipts_target_post_124_versioned_source(self):
+        expected = '54a7096d99df466d30238f9de8670e2931804455'
         self.assertEqual(audit.APP_COMMIT, expected)
         self.assertEqual(rehearsal.APP_COMMIT, expected)
         powershell = (HELPERS / 'run-final-candidate.ps1').read_text()
@@ -94,7 +94,7 @@ class CandidateAuditTest(unittest.TestCase):
         for name in ['keystore.properties', 'local.properties', 'private.log']:
             (self.out / name).write_text('FAKE_CANARIO_PRIVADO')
         result = self.run_audit()
-        self.assertEqual(result['versionCode'], 8)
+        self.assertEqual(result['versionCode'], 9)
         with zipfile.ZipFile(self.out / 'candidate-receipt.zip') as z:
             self.assertEqual(set(z.namelist()), {'app-release.aab', 'mapping.txt', 'configuration.txt',
                 'manifest.xml', 'provenance-final.json', 'signature-public.json', 'audit-existing.json', 'tools-public.json'})
@@ -155,7 +155,7 @@ class CandidateAuditTest(unittest.TestCase):
         changed.write_bytes(b'changed')
         with self.assertRaises(ValueError):
             rehearsal.verify_acceptance(receipt, changed)
-        for change in [dict(app_commit='e45de4c81cccb88af8dd56ef0247b0931b6b33dd'), dict(app_commit='6ccd02c09b527bd45cdc44f8929636864e1fd179'), dict(app_commit='wrong'), dict(accepted_by_lead=False), dict(apk_sha256=''),
+        for change in [dict(app_commit='e82a0c66e8a747b019fa67cac600b3738610eb8c'), dict(app_commit='23dfea2b49258a2c0b6458c17e6ab9e28b3b3117'), dict(app_commit='e45de4c81cccb88af8dd56ef0247b0931b6b33dd'), dict(app_commit='6ccd02c09b527bd45cdc44f8929636864e1fd179'), dict(app_commit='wrong'), dict(accepted_by_lead=False), dict(apk_sha256=''),
                        dict(lead_acceptance_url='https://evil.invalid/')]:
             receipt.write_text(json.dumps(dict(valid, **change)))
             with self.assertRaises(ValueError):
@@ -191,9 +191,12 @@ class CandidateAuditTest(unittest.TestCase):
                 self.run_audit()
 
     def test_code_endpoint_and_empty_billing_rejected(self):
-        (self.out / 'manifest.log').write_text(self.manifest.replace('versionCode="8"', 'versionCode="7"'))
-        with self.assertRaises(ValueError):
-            self.run_audit()
+        for manifest in [self.manifest.replace('versionCode="9"', 'versionCode="8"'),
+                         self.manifest.replace('versionCode="9"', 'versionCode="10"'),
+                         self.manifest.replace('versionName="1.0.6"', 'versionName="1.0.5"')]:
+            (self.out / 'manifest.log').write_text(manifest)
+            with self.subTest(manifest=manifest), self.assertRaises(ValueError):
+                self.run_audit()
         (self.out / 'manifest.log').write_text(self.manifest)
         config = self.config.read_text()
         for text in [config.replace('https://acervo.terrawallpaper.com.br/', 'https://wrong.invalid/'),
