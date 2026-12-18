@@ -13,13 +13,22 @@ def gerar(repo, fontes, contato, saida):
         js = pasta / 'zonas.js'
         origem = js.read_text(encoding='utf-8').splitlines()[0] if js.exists() else ''
         arquivos = sorted(p.name for p in (contato / cena / 'marcacao').glob('*') if p.is_file())
-        recebidas=[]
+        recebidas=[]; adaptadas=[]
         for arte, info in dados['artes'].items():
             ajuste=repo / f'android-app/app/src/main/assets/atmosfera/ajustes_artes/{cena}__{arte}/ajuste.json'
             if not ajuste.exists(): continue
             j=json.loads(ajuste.read_text(encoding='utf-8'))
             if re.fullmatch(r'[a-f0-9]{64}',j.get('sha256PSD','')) and j.get('sha256Pack')==info['pack']['sha256']:
                 recebidas.append({'arte':arte,'sha256PSD':j['sha256PSD']})
+            ref=j.get('referencia',{})
+            if ref.get('cena')==cena and ref.get('arte') in dados['artes'] and j.get('sha256Pack')==info['pack']['sha256']:
+                base=repo / f'android-app/app/src/main/assets/atmosfera/ajustes_artes/{cena}__{ref["arte"]}/ajuste.json'
+                if base.exists():
+                    origem_base=json.loads(base.read_text(encoding='utf-8'))
+                    if (re.fullmatch(r'[a-f0-9]{64}',ref.get('sha256PSD',''))
+                            and ref['sha256PSD']==origem_base.get('sha256PSD')
+                            and ref.get('sha256Pack')==origem_base.get('sha256Pack')==dados['artes'][ref['arte']]['pack']['sha256']):
+                        adaptadas.append(arte)
         automatica = 'cena_auto' in origem
         manual = bool(arquivos or recebidas) or any(t in origem for t in ('marcação', 'marcacao', 'FUNDO_MARCACAO', 'cena_paint'))
         estado = 'automático; sem marcação manual localizada' if automatica and not (arquivos or recebidas) else (
@@ -27,6 +36,7 @@ def gerar(repo, fontes, contato, saida):
         proprias = [a for a in dados['artes'] if (pasta / a / 'zonas.json').exists()]
         linhas.append({'cenario': cena, 'artes': list(dados['artes']), 'estado': estado,
                        'origem_zonas': origem, 'marcacoes_arquivadas': arquivos, 'marcacoes_recebidas_vinculadas': recebidas,
+                       'artes_com_adaptacao_local_vinculada': adaptadas,
                        'artes_com_mapa_proprio_na_fonte': proprias,
                        'aceite_visual': 'não inferido', 'mapa_por_arte': 'conferência necessária'})
     faltam = [l['cenario'] for l in linhas if l['estado'] != 'marcação manual localizada']
@@ -38,10 +48,11 @@ def gerar(repo, fontes, contato, saida):
              'Arquivo de zonas existente pode ser automático. Marcação manual da cena base não comprova alinhamento de todas as variantes nem aceite visual.', '',
              '## Sem marcação manual comprovada', '', ', '.join(faltam) + '.', '',
              '## Evidências por cenário', '',
-             '| Cenário | Origem localizada | Artes com mapa próprio na fonte | PSD recebido vinculado |', '|---|---|---|---|']
+             '| Cenário | Origem localizada | Artes com mapa próprio na fonte | PSD recebido vinculado | Adaptação local vinculada |', '|---|---|---|---|---|']
     for l in linhas:
         recebidas=', '.join(x['arte'] for x in l['marcacoes_recebidas_vinculadas']) or 'nenhuma'
-        texto.append(f'| {l["cenario"]} | {l["estado"]} | {", ".join(l["artes_com_mapa_proprio_na_fonte"]) or "nenhuma"} | {recebidas} |')
+        adaptadas=', '.join(l['artes_com_adaptacao_local_vinculada']) or 'nenhuma'
+        texto.append(f'| {l["cenario"]} | {l["estado"]} | {", ".join(l["artes_com_mapa_proprio_na_fonte"]) or "nenhuma"} | {recebidas} | {adaptadas} |')
     texto += ['', 'Inventário de evidências, sem criar fila paralela. Ordem de teste e retestes continuam em TASKS.md. '
               'Fontes: cenas/*/zonas.js, mapas por variante e contato/fundos/*/marcacao e ajustes por arte com SHA do PSD/pack. '
               'Não altera artes, marcações, bucket ou aplicação instalada.', '']
