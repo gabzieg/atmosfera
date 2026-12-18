@@ -1,5 +1,18 @@
 # Atmosfera — checklist operacional
 
+## Estado conciliado — 18/12/2026
+
+Rafael autorizou seguir com revisão, integração e preparação autônomas, sem aguardar testes físicos durante seu horário de trabalho. [Evidências, candidatos e limites](VALIDACAO-LOCAL-2026-12-18.md). Este checkpoint supera somente os estados antigos explicitamente citados; o histórico abaixo permanece preservado.
+
+- **PR #124:** código 23dfea2 revisado; CI build/secret-scan aprovada. Conciliação documental e capturas entram no mesmo PR; integrar somente com CI obrigatória aprovada no commit final. Não confundir integração com liberação de produção.
+- **Laboratório:** R7 offline instalado e conferido no BlueStacks, incluindo Enseada final nas quatro artes. Amostra visual de Home/Loja/comparador e Sala de Natal Pixel Free/Premium/00h registrada. As notas anteriores de R6 eram corretas à época e estão superadas quanto ao laboratório instalado. Não há aceite global de 358 artes.
+- **Play código 8:** Premium e Biblioteca Clay comprados com instrumento de teste explícito/sem cobrança; entrega visual da Clay e recuperação de ambos após dados/cache zerados comprovadas. Outras variantes mantidas bloqueadas. Falha inicial de confirmação permanece registrada, sem causa isolada ou prova positiva de acknowledgment no servidor. Repetir no próximo candidato; não fechar 6.5/6.6 globalmente.
+- **Cinco minutos:** Rafael informou que já testou em versões anteriores e retirou o reteste desta rodada; não inferir ensaio novo do R7.
+- **Console (leitura anterior de 17/12):** produção com acesso concedido, ainda sem lançamento; Alpha 1.0.5/código8 ativo, com Brasil/Chile/Portugal. Disponibilidade do8 já demonstrada; não reabrir 5.4–5.6 nem 7.3 como se faltassem. Reconciliar os países antes de nova distribuição. Registro não substitui revalidação antes de envio nem comprova contagem/duração individual dos testers.
+- **Próximo candidato:** fonte ainda em1.0.5/código8 e runner preso ao alvo anterior. Proposta1.0.6/código9 requer atualização explícita/revisão e conferência do maior código; configuração privada de assinatura não localizada nas worktrees conferidas. [Receita e dependências concretas](PREPARO-CANDIDATO-POS-124.md). Não gerar substituto com chave debug nem declarar AAB final sem assinatura.
+
+**Próxima ação autônoma:** concluir a conciliação e revisão do PR #124 e integrar quando o gate final permitir. Depois congelar sua referência para o preparo do próximo candidato. Testes físicos Android14+, desempenho e países/oferta seguem nas linhas próprias abaixo; nenhuma nova tarefa manual foi atribuída a Rafael nesta sessão.
+
 ## Retomada local — 01/12/2026
 
 Rafael informou diretamente que o teste adulto/Brasil está em andamento há quatro dias e autorizou os dez ajustes de feedback. Base `origin/main` atualizada: `7ecc09c`, app ainda1.0.5/código8. Implementação isolada em `fix/terra-ajustes-2026-12-01`, sem commit/push/merge, Console, upload, compras reais ou mensagens. O relato não comprova qual candidato foi instalado nem encerra marcos históricos de distribuição.
@@ -112,9 +125,9 @@ Legenda: `[x] ✅` feito com evidência; `[x] ⚪` dispensado no escopo indicado
 - [x] ✅ **5.1** Fixe composição/código/configuração — #86 encerrada, aceite6810026542: appe82a0c66e8a747b019fa67cac600b3738610eb8c,1.0.5/código8; runnerce56c745/PR118. Composição eendpoint efetivos conferidos; chaveRSA2048 usada noDEX e fingerprintDER igual à referência legítimaPlay86/6810011982. SemnovoSHA por documentação.
 - [x] ✅ **5.2** Gere AAB assinado/procedência — aceite86/6810026542 sobre originalWindows recebido por mídia local: SHA256a7a922e364e26429582a9a5b31ccad4627707c1637149c6ca4d5de517be62e9f,94789443bytes. Jarsigner integridade0/1576entradasassinadas, certificado esperado válido. Sem reexecutarFinal, reassinar ou distribuir.
 - [x] ✅ **5.3** Audite o mesmo AAB final — revisãoindependente/aceite86/6810026542: hash/assinatura/certificado/manifesto/acervo/legais/mapping/R8/endpoint eBillingDEX+referência legítimaPlay conferidos.2índices recortados e4CRLF noJS explicam a parada inicial, hipótese de defeito refutada. Recibosan7membros semAAB/logs/chaves e resultadofinal locais. Auditoriaestática não é instalação/compra/aprovaçãoGoogle;5.4–5.5 próprios.
-- [ ] 🙋 **5.4** Autorize subir e validar o candidato8 no rascunho do teste fechado — Dono ·5.3 aceito;6.3 dispensado11/11. Proposta de etapa: subir somenteAAB8/hash auditado, conferir processamento/pacote/código e avisos, manter rascunho sem enviar/publicar/disponibilizar. Autorização específica ainda necessária. Fechamento das demais correspondências4.10/3.7 e mínimo4.11 antes de disponibilizar permanecem distintos; não inferir5.5 ou instalar por upload.
-- [ ] 🙋 **5.5** Autorize o envio do teste fechado e acompanhe a revisão — Dono · decisão · Dependência: 5.4, 6.1 · envio/revisão Google separados de disponibilização; aprovação pode publicar conforme configuração, escopo explícito.
-- [ ] 🙋 **5.6** Registre a disponibilidade efetiva do candidato na faixa — Dono · ação · Dependência: 5.5 · versão/candidato aprovado e acessível; não inferir início dos 14 dias.
+- [x] ✅ **5.4** Upload/processamento histórico do candidato8 demonstrado pela disponibilidade Alpha e instalação Play1.0.5/código8 conferida em17/12. [Conciliação18/12](VALIDACAO-LOCAL-2026-12-18.md). Não comprova hash do binário instalado nem autoriza novo candidato; redação anterior de autorização pendente foi superada pela distribuição efetiva.
+- [x] ✅ **5.5** Envio/revisão históricos do teste fechado8 superados pela disponibilidade efetiva na Alpha, relatada com captura em11/11 e conferida no Console em17/12. [Conciliação18/12](VALIDACAO-LOCAL-2026-12-18.md). Novo envio continua sendo checkpoint separado.
+- [x] ✅ **5.6** Disponibilidade do candidato8 registrada: Alpha1.0.5/código8 ativo; instalação com origem com.android.vending confirmada em17/12. [Conciliação18/12](VALIDACAO-LOCAL-2026-12-18.md). Não inferir D0 público, datas individuais ou 14dias a partir disso.
 
 ## Etapa 6 — Teste fechado
 
@@ -137,7 +150,7 @@ Legenda: `[x] ✅` feito com evidência; `[x] ⚪` dispensado no escopo indicado
 
 - [ ] 🙋 **7.1** Aceite o conjunto comercial e suas evidências antes da venda — Dono · decisão · Dependência: 2.6, 6.4, 6.5, 6.6, 6.10 · C1: cada arte anunciada com entrega/origem, cortes/ocultas/preços/países e versão final, não apenas relato visual.
 - [ ] ⏳ **7.2** Prepare continuidade, recuperação e exceções comerciais — Agentes · Dependência: nenhuma · [#93](https://github.com/gabzieg/atmosfera/issues/93) · R08/C1/C2: preparar plano documental agora, pedir só condições concretas indispensáveis; decisão antes da oferta comercial, sem promessa vitalícia.
-- [ ] 🙋 **7.3** Solicite e obtenha acesso à produção quando elegível — Dono · ação · Dependência: 6.7, 6.10 · C3: comprovação do teste/feedback e resposta do Google; prazo não garante aprovação.
+- [x] ✅ **7.3** Acesso à produção concedido, conforme leitura do Console em17/12 nesta conversa. Produção ainda sem lançamento; 7.5/7.6 continuam pendentes. [Conciliação18/12](VALIDACAO-LOCAL-2026-12-18.md). Não reabrir solicitação de acesso nem inferir contagens/datas individuais.
 - [ ] 🙋 **7.4** Adote o plano comercial e confira deveres operacionais — Dono · dependências2.8/2.9/7.2/3.8/3.9 · identificação/continuidade/suporte/condições reais, futuro13+ próprio. Recebimento de ganhos ainda sem conta configurada: dono cadastrará e avisará, sem dados bancários noGit/correio; leitura88/6809333178. Programa de taxa15% sem decisão/adesão, não requisito inferido do teste.
 - [ ] 🙋 **7.5** Autorize e publique a distribuição de produção — Dono · decisão · Dependência: 7.1, 7.3, 7.4, 3.7, 4.10 · C3: candidato/países/oferta identificados; teste adulto não autoriza cobrança real nem ampliação 13+.
 - [ ] 🙋 **7.6** Confira primeira disponibilidade pública e registre D0 — Dono · ação · Dependência: 7.5 · instale pela listagem autorizada, confira versão/legal/preços/amostras/compra/HD/aplicação e data real.
