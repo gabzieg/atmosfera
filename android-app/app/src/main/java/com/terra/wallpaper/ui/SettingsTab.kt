@@ -55,6 +55,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import android.widget.Toast
+import com.terra.wallpaper.ui.theme.Spacing
+import com.terra.wallpaper.BuildConfig
+import com.terra.wallpaper.debug.DebugOverride
+import com.terra.wallpaper.debug.DebugActivity
+import android.content.Intent
 import com.terra.wallpaper.weather.IntervaloClima
 
 /**
@@ -90,10 +95,15 @@ fun SettingsTab(viewModel: MainViewModel) {
 private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> Unit) {
     val context = LocalContext.current
     val intervaloClimaMinutos by viewModel.intervaloClimaMinutos.collectAsState()
+    val revisaoAcesso by viewModel.revisaoAcesso.collectAsState()
+    val premiumSimulado = remember(revisaoAcesso) { DebugOverride.premiumTeste(context) }
     var mostrarSeletorIntervalo by remember { mutableStateOf(false) }
     val brilhoSalvo by viewModel.brilho.collectAsState()
     var brilhoSlider by remember(brilhoSalvo) { mutableFloatStateOf(brilhoSalvo.toFloat()) }
     val parallaxAtivo by viewModel.parallaxAtivo.collectAsState()
+    val premium by viewModel.isPremium.collectAsState()
+    val precipitacao by viewModel.precipitacaoVisual.collectAsState()
+    var mostrarPrecipitacao by remember { mutableStateOf(false) }
     // Recalculado ao entrar na tela e após limpar, pra não mentir o tamanho.
     var tamanhoCache by remember { mutableStateOf(viewModel.tamanhoCache()) }
 
@@ -109,6 +119,21 @@ private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> U
             style = MaterialTheme.typography.headlineSmall,
             color = MaterialTheme.colorScheme.onBackground,
         )
+
+        if (BuildConfig.DEBUG) GrupoAjustes(titulo = "Validação — somente teste") {
+            LinhaAjuste(icone = Icons.Default.Info, rotulo = "Simular Premium nos efeitos") {
+                Switch(checked = premiumSimulado, onCheckedChange = {
+                    DebugOverride.setPremiumTeste(context, it)
+                    viewModel.atualizarDireitos()
+                })
+            }
+            LinhaAjuste(icone = Icons.Default.Info, rotulo = "Abrir painel de validação", onClick = {
+                context.startActivity(Intent(context, DebugActivity::class.java))
+            }) { Chevron() }
+            Text("Simulação local, sem compra. Para observar o clima real, deixe o clima forçado desligado no painel.",
+                modifier = Modifier.padding(Spacing.lg), style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
 
         GrupoAjustes(titulo = "Cenário") {
             LinhaAjuste(
@@ -126,6 +151,16 @@ private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> U
         }
 
         GrupoAjustes(titulo = "Personalização") {
+            PainelTelas(viewModel)
+            LinhaAjuste(icone = Icons.Default.Schedule, rotulo = "Chuva ou neve · Premium",
+                onClick = { if (premium) mostrarPrecipitacao = true }) {
+                Text(if (premium) precipitacao.rotulo else "Clima real",
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                if (premium) Chevron()
+            }
+            Text("Quando houver precipitação: no Premium, escolha chuva ou neve. No Free, acompanha o clima real, incluindo neve.",
+                modifier = Modifier.padding(horizontal = Spacing.lg, vertical = Spacing.sm),
+                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Column(modifier = Modifier.padding(horizontal = 20.dp, vertical = 12.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     IconeAjuste(Icons.Default.BrightnessMedium)
@@ -168,6 +203,12 @@ private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> U
                     ),
                 )
             }
+            Text(
+                "Acompanha as páginas da tela inicial. Se o launcher não informar o movimento, tenta acompanhar o gesto horizontal recebido pelo wallpaper.",
+                modifier = Modifier.padding(horizontal = Spacing.lg, vertical = Spacing.sm),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
         }
 
         GrupoAjustes(titulo = "Geral") {
@@ -244,6 +285,23 @@ private fun ListaAjustes(viewModel: MainViewModel, onNavegar: (TelaAjustes) -> U
         }
     }
 
+    if (mostrarPrecipitacao && premium) {
+        androidx.compose.material3.AlertDialog(
+            onDismissRequest = { mostrarPrecipitacao = false },
+            title = { Text("Chuva ou neve") },
+            text = { Column { com.terra.wallpaper.engine.PrecipitacaoVisual.entries.forEach { modo ->
+                Row(modifier = Modifier.fillMaxWidth().clickable {
+                    viewModel.setPrecipitacaoVisual(modo); mostrarPrecipitacao = false
+                }.padding(vertical = Spacing.sm), verticalAlignment = Alignment.CenterVertically) {
+                    androidx.compose.material3.RadioButton(selected = precipitacao == modo, onClick = {
+                        viewModel.setPrecipitacaoVisual(modo); mostrarPrecipitacao = false
+                    })
+                    Text(modo.rotulo)
+                }
+            } } },
+            confirmButton = {}
+        )
+    }
     if (mostrarSeletorIntervalo) {
         SeletorIntervaloDialog(
             atual = intervaloClimaMinutos,

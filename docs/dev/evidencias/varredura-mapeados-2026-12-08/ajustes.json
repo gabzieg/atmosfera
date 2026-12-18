@@ -1,0 +1,1704 @@
+{
+  "resumo": {
+    "cenarios": 35,
+    "artes": 172,
+    "mapas_regionais_pendentes": 8
+  },
+  "artes": [
+    {
+      "cena": "aldeiajapao",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "aldeiajapao",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "apefino",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "apefino",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "apefino",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "apefino",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "apefino",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "babilonia",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "babilonia",
+      "arte": "papelmache",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "babilonia",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "babilonia",
+      "arte": "pixel2",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "baobas",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "baobas",
+      "arte": "papelmache",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "baobas",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "baobas",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "baobas",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "beco",
+      "arte": "chibi",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 13,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "beco",
+      "arte": "impressionista",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 13,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "beco",
+      "arte": "kodomo",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 13,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "beco",
+      "arte": "noite",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 13,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "beco",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 13,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "beco",
+      "arte": "seinen",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 13,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "beco",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 13,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "biblioteca",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "bruxa",
+      "arte": "16bits",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "bruxa",
+      "arte": "16bits2",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "bruxa",
+      "arte": "clay",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "bruxa",
+      "arte": "needlefelting",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "bruxa",
+      "arte": "papelmache",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "bruxa",
+      "arte": "pixel",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "cabana",
+      "arte": "aqua",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "cabana",
+      "arte": "clay",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "cabana",
+      "arte": "doodle",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "cabana",
+      "arte": "needlefelting",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "cabana",
+      "arte": "pixel",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "cabana",
+      "arte": "ukiyoe",
+      "status": "correção anterior preservada",
+      "mapaConferido": true
+    },
+    {
+      "cena": "cabana2",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 6,
+      "fumaca": [
+        {
+          "x": 248,
+          "y": 587,
+          "w": 30,
+          "h": 24
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cabana2",
+      "arte": "poly2",
+      "status": "silhueta recuperada; mapa regional pendente",
+      "mapaConferido": false,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cabana2",
+      "arte": "ukiyoe",
+      "status": "mapa equivalente por imagem idêntica",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [
+        {
+          "x": 147.0,
+          "y": 648,
+          "w": 34
+        }
+      ],
+      "delta_alpha": 0.04445047176943781
+    },
+    {
+      "cena": "cabana2",
+      "arte": "ukiyogpt",
+      "status": "silhueta recuperada; mapa regional pendente",
+      "mapaConferido": false,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cachoeira",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 3,
+      "fumaca": [
+        {
+          "x": 608,
+          "y": 1076,
+          "w": 87,
+          "h": 20
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 3,
+      "fumaca": [
+        {
+          "x": 617,
+          "y": 1063,
+          "w": 84,
+          "h": 18
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 3,
+      "fumaca": [
+        {
+          "x": 617,
+          "y": 1064,
+          "w": 87,
+          "h": 20
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "cafeinterno",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 3,
+      "fumaca": [
+        {
+          "x": 618,
+          "y": 1066,
+          "w": 86,
+          "h": 20
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "camboja",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "camboja",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "camboja",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "camboja",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "castelo",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 51,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "castelo",
+      "arte": "doodle",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 49,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "castelo",
+      "arte": "doodle2",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 50,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "castelo",
+      "arte": "needlefelting",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 51,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "castelo",
+      "arte": "papelmache",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 51,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "castelo",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 51,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "caverna",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "caverna",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "caverna",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "caverna",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "duomo",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "duomo",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "duomo",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "duomo",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "elfico",
+      "arte": "cartoon",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "elfico",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "elfico",
+      "arte": "gizcera",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "elfico",
+      "arte": "lowpoly",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "elfico",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "elfico",
+      "arte": "sfumato",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "elfico",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "esfinge",
+      "arte": "gizcera",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.003980215296643367
+    },
+    {
+      "cena": "esfinge",
+      "arte": "needlefelting",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.003971948353224871
+    },
+    {
+      "cena": "esfinge",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.001434632642471231
+    },
+    {
+      "cena": "esfinge",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.003822507452967451
+    },
+    {
+      "cena": "esfinge",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.004008195720521352
+    },
+    {
+      "cena": "esfinge",
+      "arte": "xilogravura",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 2,
+      "fumaca": [],
+      "delta_alpha": 0.003839677258528942
+    },
+    {
+      "cena": "estrada",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "estrada",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "estrada",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "estrada",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "farol",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 11,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "farol",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 11,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "farol",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 10,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "farol",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 11,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "fiordes",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 88,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "fiordes",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 88,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "heroi",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 3,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "jardim",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "jardim",
+      "arte": "doodle",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "jardim",
+      "arte": "needlefelting",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "jardim",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "jardim",
+      "arte": "pixel2",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "jardim",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 8,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "lavanda",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [
+        {
+          "x": 873,
+          "y": 542,
+          "w": 17,
+          "h": 9
+        }
+      ],
+      "delta_alpha": 0.00013608660704292705
+    },
+    {
+      "cena": "lavanda",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [
+        {
+          "x": 866,
+          "y": 568,
+          "w": 16,
+          "h": 8
+        }
+      ],
+      "delta_alpha": 4.451431071497614e-06
+    },
+    {
+      "cena": "lavanda",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [
+        {
+          "x": 877,
+          "y": 607,
+          "w": 18,
+          "h": 9
+        }
+      ],
+      "delta_alpha": 0.00043814800118026516
+    },
+    {
+      "cena": "lavanda",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [
+        {
+          "x": 866,
+          "y": 568,
+          "w": 16,
+          "h": 8
+        }
+      ],
+      "delta_alpha": 0.00038854634066929174
+    },
+    {
+      "cena": "muralha",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "muralha",
+      "arte": "doodle",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "muralha",
+      "arte": "doodleinf",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "muralha",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "muralha",
+      "arte": "pixel2",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "muralha",
+      "arte": "point",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "muralha",
+      "arte": "point2",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "muralha",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "oasis",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "oasis",
+      "arte": "clay2",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "oasis",
+      "arte": "gizcera",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "oasis",
+      "arte": "papercutout",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "oasis",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 11,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "oasis",
+      "arte": "pixel2",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "oasis",
+      "arte": "xilogravura",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "pantano",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "pantano",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "pantano",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "pantano",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 5,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "postapoc",
+      "arte": "cozy",
+      "status": "silhueta recuperada; mapa regional pendente",
+      "mapaConferido": false,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "postapoc",
+      "arte": "iso",
+      "status": "silhueta recuperada; mapa regional pendente",
+      "mapaConferido": false,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "postapoc",
+      "arte": "needlefelting",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 16,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "postapoc",
+      "arte": "papercutout",
+      "status": "silhueta recuperada; mapa regional pendente",
+      "mapaConferido": false,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "postapoc",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 17,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "postapoc",
+      "arte": "vangogh",
+      "status": "silhueta recuperada; mapa regional pendente",
+      "mapaConferido": false,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "praia",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "praia",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "praia",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "praia",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "16bits",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "papelmache",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "praiaeuropa",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 9,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "savana",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "savana",
+      "arte": "impressionista",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "savana",
+      "arte": "papelmache",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "savana",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "savana",
+      "arte": "point",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "savana",
+      "arte": "rupestre",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "savana",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "tanque",
+      "arte": "needlefelting",
+      "status": "silhueta recuperada; mapa regional pendente",
+      "mapaConferido": false,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "tanque",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "tanque",
+      "arte": "pixelart",
+      "status": "silhueta recuperada; mapa regional pendente",
+      "mapaConferido": false,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "templo",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "templo",
+      "arte": "cozy",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "templo",
+      "arte": "lowpoly",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 3,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "templo",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "templo",
+      "arte": "point",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "templo",
+      "arte": "point2",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "templo",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "templo",
+      "arte": "vivid",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 4,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "trincheira",
+      "arte": "16bits",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 1,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "trincheira",
+      "arte": "8bits",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 1,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "trincheira",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 1,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "trincheira",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 1,
+      "fumaca": [],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "vale",
+      "arte": "cartoon",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 23,
+      "fumaca": [
+        {
+          "x": 963,
+          "y": 805,
+          "w": 13,
+          "h": 20
+        },
+        {
+          "x": 815,
+          "y": 814,
+          "w": 17,
+          "h": 27
+        },
+        {
+          "x": 126,
+          "y": 1110,
+          "w": 24,
+          "h": 28
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "vale",
+      "arte": "clay",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 23,
+      "fumaca": [
+        {
+          "x": 973,
+          "y": 785,
+          "w": 12,
+          "h": 20
+        },
+        {
+          "x": 824,
+          "y": 794,
+          "w": 17,
+          "h": 27
+        },
+        {
+          "x": 134,
+          "y": 1091,
+          "w": 24,
+          "h": 28
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "vale",
+      "arte": "impressionista",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 23,
+      "fumaca": [
+        {
+          "x": 958,
+          "y": 816,
+          "w": 12,
+          "h": 19
+        },
+        {
+          "x": 814,
+          "y": 823,
+          "w": 17,
+          "h": 26
+        },
+        {
+          "x": 147,
+          "y": 1100,
+          "w": 23,
+          "h": 27
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "vale",
+      "arte": "lowpoly",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 23,
+      "fumaca": [
+        {
+          "x": 966,
+          "y": 839,
+          "w": 12,
+          "h": 19
+        },
+        {
+          "x": 830,
+          "y": 850,
+          "w": 15,
+          "h": 25
+        },
+        {
+          "x": 200,
+          "y": 1135,
+          "w": 22,
+          "h": 25
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "vale",
+      "arte": "papercutout",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 23,
+      "fumaca": [
+        {
+          "x": 975,
+          "y": 853,
+          "w": 12,
+          "h": 19
+        },
+        {
+          "x": 837,
+          "y": 865,
+          "w": 15,
+          "h": 24
+        },
+        {
+          "x": 198,
+          "y": 1154,
+          "w": 21,
+          "h": 26
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "vale",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 23,
+      "fumaca": [
+        {
+          "x": 953,
+          "y": 845,
+          "w": 10,
+          "h": 17
+        },
+        {
+          "x": 820,
+          "y": 856,
+          "w": 14,
+          "h": 23
+        },
+        {
+          "x": 206,
+          "y": 1134,
+          "w": 20,
+          "h": 24
+        }
+      ],
+      "delta_alpha": 0.0
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "aqua",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.1391506164675361
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "pixel",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.14074726420673123
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "ukiyoe",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.1088085866710753
+    },
+    {
+      "cena": "velhooeste",
+      "arte": "vangogh",
+      "status": "dados individuais recuperados",
+      "mapaConferido": true,
+      "luzes": 0,
+      "fumaca": [],
+      "delta_alpha": 0.11208263653531891
+    }
+  ]
+}

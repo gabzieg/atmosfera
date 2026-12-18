@@ -605,6 +605,7 @@ internal fun wallpaperAtivo(context: Context): Boolean {
 }
 
 internal fun abrirSeletorWallpaper(context: Context) {
+    com.terra.wallpaper.engine.PerfisTelas.definirPrevia(context,com.terra.wallpaper.engine.TelaWallpaper.INICIAL)
     try {
         context.startActivity(
             Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER).putExtra(

@@ -1,0 +1,46 @@
+{
+  "data_cliente": "2026-12-17 America/Sao_Paulo",
+  "testes": {
+    "tests": 184,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 35
+  },
+  "lint_erros": 0,
+  "lint_avisos": 62,
+  "baseline_alterado": false,
+  "arquivos_corretivos_conferidos_APK": 719,
+  "reproducao_script": "5 arquivos idênticos byte a byte",
+  "revisao_independente": "sem P1/P2",
+  "visual": "contato estático conferido; Android pendente",
+  "laboratorio": "R6 permanece instalado; nenhum APK de laboratório novo nesta rodada",
+  "assets_enseada": [
+    {
+      "arquivo": "ajuste.json",
+      "bytes": 12492,
+      "sha256": "898553b369aaabe6343af3dc28c40289774fe745f3b16ae21cf39a124a836166"
+    },
+    {
+      "arquivo": "distancia_clima.png",
+      "bytes": 47264,
+      "sha256": "35c9edf3e9b023e6b9c4844f51a4b6e3faf7dea526393a6d6b5abe5e4dcc633e"
+    },
+    {
+      "arquivo": "profundidade.png",
+      "bytes": 47264,
+      "sha256": "35c9edf3e9b023e6b9c4844f51a4b6e3faf7dea526393a6d6b5abe5e4dcc633e"
+    },
+    {
+      "arquivo": "silhueta.png",
+      "bytes": 4407,
+      "sha256": "1c7d200b460de8918879a13bcfbe623654ff6ba9c596bbe26c74d4ef2491dcaa"
+    },
+    {
+      "arquivo": "zonas.png",
+      "bytes": 12339,
+      "sha256": "ee48cf65767dca38eeee86dafbe950df9f0b24f8cc364ee3f7260a126d55d043"
+    }
+  ],
+  "nota_hash": "JSON: SHA dos bytes locais Windows, sujeitos a normalização CRLF/LF no Git; PNG invariável"
+}

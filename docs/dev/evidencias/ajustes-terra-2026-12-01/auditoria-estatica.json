@@ -1,0 +1,485 @@
+{
+  "tipo": "auditoria_estatica_sem_execucao_android",
+  "artes_embarcadas": [
+    {
+      "cena": "bruxa",
+      "arte": "clay",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 816497,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            217,
+            0,
+            869,
+            1448
+          ],
+          "ceu_visivel_percentual": 43.68
+        },
+        "9x16": {
+          "janela_na_arte": [
+            136,
+            0,
+            950,
+            1448
+          ],
+          "ceu_visivel_percentual": 45.64
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            0,
+            1086,
+            1448
+          ],
+          "ceu_visivel_percentual": 46.07
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            317,
+            1086,
+            1131
+          ],
+          "ceu_visivel_percentual": 43.62
+        }
+      }
+    },
+    {
+      "cena": "bruxa",
+      "arte": "pixel",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 816497,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            217,
+            0,
+            869,
+            1448
+          ],
+          "ceu_visivel_percentual": 43.68
+        },
+        "9x16": {
+          "janela_na_arte": [
+            136,
+            0,
+            950,
+            1448
+          ],
+          "ceu_visivel_percentual": 45.64
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            0,
+            1086,
+            1448
+          ],
+          "ceu_visivel_percentual": 46.07
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            317,
+            1086,
+            1131
+          ],
+          "ceu_visivel_percentual": 43.62
+        }
+      }
+    },
+    {
+      "cena": "cabana",
+      "arte": "pixel",
+      "dimensoes": [
+        688,
+        1538
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 190323,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            0,
+            5,
+            688,
+            1533
+          ],
+          "ceu_visivel_percentual": 25.13
+        },
+        "9x16": {
+          "janela_na_arte": [
+            0,
+            157,
+            688,
+            1381
+          ],
+          "ceu_visivel_percentual": 18.95
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            310,
+            688,
+            1228
+          ],
+          "ceu_visivel_percentual": 8.95
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            511,
+            688,
+            1027
+          ],
+          "ceu_visivel_percentual": 0.0
+        }
+      }
+    },
+    {
+      "cena": "esfinge",
+      "arte": "pixel",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 665525,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            217,
+            0,
+            869,
+            1448
+          ],
+          "ceu_visivel_percentual": 49.74
+        },
+        "9x16": {
+          "janela_na_arte": [
+            136,
+            0,
+            950,
+            1448
+          ],
+          "ceu_visivel_percentual": 49.05
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            0,
+            1086,
+            1448
+          ],
+          "ceu_visivel_percentual": 48.21
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            317,
+            1086,
+            1131
+          ],
+          "ceu_visivel_percentual": 46.82
+        }
+      }
+    },
+    {
+      "cena": "esfinge",
+      "arte": "vangogh",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 665525,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            217,
+            0,
+            869,
+            1448
+          ],
+          "ceu_visivel_percentual": 49.86
+        },
+        "9x16": {
+          "janela_na_arte": [
+            136,
+            0,
+            950,
+            1448
+          ],
+          "ceu_visivel_percentual": 49.17
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            0,
+            1086,
+            1448
+          ],
+          "ceu_visivel_percentual": 48.32
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            317,
+            1086,
+            1131
+          ],
+          "ceu_visivel_percentual": 47.02
+        }
+      }
+    },
+    {
+      "cena": "jardim",
+      "arte": "pixel",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 878464,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            0,
+            1,
+            841,
+            1869
+          ],
+          "ceu_visivel_percentual": 21.5
+        },
+        "9x16": {
+          "janela_na_arte": [
+            0,
+            187,
+            841,
+            1683
+          ],
+          "ceu_visivel_percentual": 15.63
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            374,
+            841,
+            1496
+          ],
+          "ceu_visivel_percentual": 11.66
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            620,
+            841,
+            1250
+          ],
+          "ceu_visivel_percentual": 1.63
+        }
+      }
+    },
+    {
+      "cena": "jardim",
+      "arte": "ukiyoe",
+      "dimensoes": [
+        841,
+        1870
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 878464,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            0,
+            1,
+            841,
+            1869
+          ],
+          "ceu_visivel_percentual": 25.0
+        },
+        "9x16": {
+          "janela_na_arte": [
+            0,
+            187,
+            841,
+            1683
+          ],
+          "ceu_visivel_percentual": 18.79
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            374,
+            841,
+            1496
+          ],
+          "ceu_visivel_percentual": 12.45
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            620,
+            841,
+            1250
+          ],
+          "ceu_visivel_percentual": 3.46
+        }
+      }
+    },
+    {
+      "cena": "lavanda",
+      "arte": "aqua",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 803599,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            217,
+            0,
+            869,
+            1448
+          ],
+          "ceu_visivel_percentual": 38.43
+        },
+        "9x16": {
+          "janela_na_arte": [
+            136,
+            0,
+            950,
+            1448
+          ],
+          "ceu_visivel_percentual": 38.5
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            0,
+            1086,
+            1448
+          ],
+          "ceu_visivel_percentual": 38.49
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            317,
+            1086,
+            1131
+          ],
+          "ceu_visivel_percentual": 29.53
+        }
+      }
+    },
+    {
+      "cena": "lavanda",
+      "arte": "pixel",
+      "dimensoes": [
+        1086,
+        1448
+      ],
+      "pixels_profundidade_antes_descartados_por_sinal": 803599,
+      "cover_central": {
+        "9x20": {
+          "janela_na_arte": [
+            217,
+            0,
+            869,
+            1448
+          ],
+          "ceu_visivel_percentual": 37.36
+        },
+        "9x16": {
+          "janela_na_arte": [
+            136,
+            0,
+            950,
+            1448
+          ],
+          "ceu_visivel_percentual": 37.38
+        },
+        "tablet_retrato": {
+          "janela_na_arte": [
+            0,
+            0,
+            1086,
+            1448
+          ],
+          "ceu_visivel_percentual": 37.41
+        },
+        "tablet_paisagem": {
+          "janela_na_arte": [
+            0,
+            317,
+            1086,
+            1131
+          ],
+          "ceu_visivel_percentual": 27.61
+        }
+      }
+    }
+  ],
+  "exemplos_colecoes_validos": {
+    "aguas_ukiyoe": [
+      [
+        "cabana",
+        "ukiyoe"
+      ],
+      [
+        "cachoeira",
+        "ukiyoe"
+      ],
+      [
+        "praia",
+        "ukiyoe"
+      ],
+      [
+        "farol",
+        "ukiyoe"
+      ]
+    ],
+    "costa_aquarela": [
+      [
+        "cabana",
+        "aqua"
+      ],
+      [
+        "cachoeira",
+        "aqua"
+      ],
+      [
+        "praia",
+        "aqua"
+      ],
+      [
+        "farol",
+        "aqua"
+      ]
+    ],
+    "viagem_pixel": [
+      [
+        "fiordes",
+        "pixel"
+      ],
+      [
+        "farol",
+        "pixel"
+      ],
+      [
+        "cachoeira",
+        "pixel"
+      ],
+      [
+        "lavanda",
+        "pixel"
+      ]
+    ]
+  },
+  "limite": "N\u00e3o \u00e9 aceite visual/din\u00e2mico. Artes remotas, m\u00e1scaras e consumo exigem execu\u00e7\u00e3o pr\u00f3pria."
+}

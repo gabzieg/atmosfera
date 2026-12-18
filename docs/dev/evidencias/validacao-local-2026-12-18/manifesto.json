@@ -1,0 +1,97 @@
+{
+  "data": "2026-12-18",
+  "commit_codigo": "23dfea2b49258a2c0b6458c17e6ab9e28b3b3117",
+  "nota": "Capturas do R7 identificadas por cenário; capturas play8 pertencem ao aplicativo 1.0.5 (8), não ao laboratório. Anúncios na borda são do BlueStacks.",
+  "arquivos": [
+    {
+      "arquivo": "comparador-r7.png",
+      "bytes": 98428,
+      "sha256": "0ef72836efff0eef82d56847906d2ca7acbbdfa4065bd978d6c12c6b9a215a3f"
+    },
+    {
+      "arquivo": "enseada-aquarela.png",
+      "bytes": 265959,
+      "sha256": "64ca925c00e71a355a087b8e265fffa95f713d9fc5f7108383a655e014062cb4"
+    },
+    {
+      "arquivo": "enseada-pixel-neve.png",
+      "bytes": 187403,
+      "sha256": "d06f31ef6fb06380489ca7c42122b21a1d919562e812acae709ce08824e1ff1d"
+    },
+    {
+      "arquivo": "enseada-pixel-sol.png",
+      "bytes": 177976,
+      "sha256": "3d4892953f306b157f4069558170cb105c6206e5242e5d790c3c06f06f9a279e"
+    },
+    {
+      "arquivo": "enseada-ukiyoe.png",
+      "bytes": 252640,
+      "sha256": "368b4c2913ad942ff088420d3680581029e18fdd293700779f83e21e0746360b"
+    },
+    {
+      "arquivo": "enseada-vangogh-noite.png",
+      "bytes": 188397,
+      "sha256": "de4452bc053754ee21e3acb0f1b9478a84a88eb86fd54ea22a8891dfe4b64551"
+    },
+    {
+      "arquivo": "enseada-vangogh.png",
+      "bytes": 283277,
+      "sha256": "600c144670660a7c01e9f8423c88bc9070f36f1de9e22c5014ddb879c6040293"
+    },
+    {
+      "arquivo": "home-r7.png",
+      "bytes": 123180,
+      "sha256": "51aa4695e2b1923863310824cd80d1af170deef713297efaccfafe5a52045ef8"
+    },
+    {
+      "arquivo": "natalsala-pixel-free.png",
+      "bytes": 161725,
+      "sha256": "b624c0cc65de9a3f5eceaee01d72e215d3af6db1d48f65a1ecf00fc4375f918d"
+    },
+    {
+      "arquivo": "natalsala-pixel-meia-noite.png",
+      "bytes": 157435,
+      "sha256": "6f9cbad99457b0fbe8992eb6cc00ff6b81e42e5e46ecaf18231a17d117a7e9a6"
+    },
+    {
+      "arquivo": "natalsala-pixel-neve-janela.png",
+      "bytes": 147552,
+      "sha256": "88ab1a60bf7c287365ca9be7ef947c49e5a6f17021a9de616b60798dab888887"
+    },
+    {
+      "arquivo": "natalsala-pixel-neve3.png",
+      "bytes": 145894,
+      "sha256": "c1360b1606d954d2e4b56d6ec8144afaac35d60b709aeefe6189abcfc0f750d6"
+    },
+    {
+      "arquivo": "natalsala-pixel-premium.png",
+      "bytes": 146756,
+      "sha256": "fef363aebcbe5943b0417b68a70ca0ab9d5b48fd4046e3623ee8408e6b0d49c1"
+    },
+    {
+      "arquivo": "play8-clay-download.png",
+      "bytes": 142484,
+      "sha256": "87e2a76f7aed04ad0418c1af49afd89a15620cc4f42f282c4144ce79e24dfbca"
+    },
+    {
+      "arquivo": "play8-clay-falha-confirmacao.png",
+      "bytes": 140728,
+      "sha256": "02156ff0fac09b008b785532e7535dbce2f746e0f80dcb5aac6fea6ac2d6f433"
+    },
+    {
+      "arquivo": "play8-clay-restaurada.png",
+      "bytes": 132264,
+      "sha256": "7b2fedc2eead1dcc43ce2c226043c3752063cee1dc1bd9f5aab0fd482801857b"
+    },
+    {
+      "arquivo": "play8-dados-zerados.png",
+      "bytes": 118148,
+      "sha256": "f9c4b59a88e2c447194fcc01b9862946e92f42691fd806eb309a1df7700dc662"
+    },
+    {
+      "arquivo": "play8-premium-restaurado.png",
+      "bytes": 135358,
+      "sha256": "5322607317fb8d9d4b49becfc6d8ac7a38015ebc3855b3b8583a42c16abf84c8"
+    }
+  ]
+}

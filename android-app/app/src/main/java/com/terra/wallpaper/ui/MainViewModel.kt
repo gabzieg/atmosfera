@@ -10,6 +10,7 @@ import androidx.preference.PreferenceManager
 import com.terra.wallpaper.billing.BillingManager
 import com.terra.wallpaper.billing.Plano
 import com.terra.wallpaper.debug.DebugOverride
+import com.terra.wallpaper.engine.ExperimentoArte
 import com.terra.wallpaper.engine.ArteFundo
 import com.terra.wallpaper.engine.AcessoArte
 import com.terra.wallpaper.engine.Acervo
@@ -50,12 +51,14 @@ data class ClimaInfo(
             lugar != null -> lugar
             else -> null
         }
-        return when {
+        val resumo = when {
             onde != null && hora != null -> "$onde · atualizado $hora"
             hora != null -> "atualizado $hora"
             onde != null -> onde
             else -> null
         }
+        return if (atualizadoEmMs > 0 && System.currentTimeMillis() - atualizadoEmMs >= com.terra.wallpaper.weather.ClimaExibicao.MAX_IDADE_MS)
+            "$resumo · previsão antiga, efeitos do clima suspensos" else resumo
     }
 }
 
@@ -74,11 +77,12 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
     private val _downloadArte = MutableStateFlow(DownloadArte())
     val downloadArte: StateFlow<DownloadArte> = _downloadArte
     private var downloadJob: Job? = null
+    private var destinoDownload: com.terra.wallpaper.engine.TelaWallpaper? = null
 
     private val _hasLocationPermission = MutableStateFlow(checkPermission())
     val hasLocationPermission: StateFlow<Boolean> = _hasLocationPermission
 
-    private val _weatherState = MutableStateFlow<WeatherState?>(weatherCache.get())
+    private val _weatherState = MutableStateFlow<WeatherState?>(climaExibivel())
     val weatherState: StateFlow<WeatherState?> = _weatherState
 
     // DE ONDE e DE QUANDO é o clima que está na tela. Nasceu de uma pergunta
@@ -115,6 +119,13 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
 
     private val _parallaxAtivo = MutableStateFlow(PersonalizacaoPref.parallaxAtivo(context))
     val parallaxAtivo: StateFlow<Boolean> = _parallaxAtivo
+    private val _precipitacaoVisual = MutableStateFlow(PersonalizacaoPref.precipitacao(context))
+    val precipitacaoVisual: StateFlow<com.terra.wallpaper.engine.PrecipitacaoVisual> = _precipitacaoVisual
+    fun setPrecipitacaoVisual(modo: com.terra.wallpaper.engine.PrecipitacaoVisual) {
+        if (!Plano.isPremium(context)) return
+        PersonalizacaoPref.definirPrecipitacao(context, modo)
+        _precipitacaoVisual.value = modo
+    }
 
     init {
         // Preferências de versões anteriores podem apontar para um cenário que
@@ -163,12 +174,16 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
         _hasLocationPermission.value = false
     }
 
+    private fun climaExibivel(): WeatherState? = com.terra.wallpaper.weather.ClimaExibicao.paraMotor(
+        weatherCache.get(), System.currentTimeMillis() - weatherCache.ultimaBuscaMs(),
+        com.terra.wallpaper.weather.ClimaExibicao.origemCompativel(checkPermission(), weatherCache.permissaoNaBusca()))
+
     /** O companion mostra o último clima salvo; só o wallpaper na home consulta. */
     fun refreshWeather() {
         // #86, 11/11/2026: onResume também deve refletir revogação nos Ajustes.
         // Só observa a permissão e o cache; a consulta continua no wallpaper.
         _hasLocationPermission.value = checkPermission()
-        _weatherState.value = weatherCache.get()
+        _weatherState.value = climaExibivel()
         _climaInfo.value = ClimaInfo(weatherCache.lugar(), weatherCache.ultimaBuscaMs(),
             weatherCache.localPadrao())
     }
@@ -229,6 +244,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
         val cenario = Catalogo.por(sceneId) ?: return
         if (!isArtUnlocked(cenario, arteId)) return
         if (!arteInstalada(cenario, arteId)) return
+        ExperimentoArte.encerrar(context)
         setScene(sceneId)
         setArt(arteId)
     }
@@ -307,33 +323,86 @@ class MainViewModel(application: Application) : AndroidViewModel(application), S
         arteInstalada(cenario, arte) || Acervo.base(context).isNotEmpty()
 
     fun cancelarDownload() {
+        destinoDownload=null
         downloadJob?.cancel()
         _downloadArte.value = DownloadArte(mensagem = "Download cancelado.")
     }
 
-    fun baixarEAplicar(cenario: com.terra.wallpaper.engine.Cenario, arte: String) {
+    fun baixarEAplicar(cenario: com.terra.wallpaper.engine.Cenario, arte: String,
+                       tela: com.terra.wallpaper.engine.TelaWallpaper = com.terra.wallpaper.engine.TelaWallpaper.INICIAL) {
         if (!isArtUnlocked(cenario, arte)) return
-        if (arteInstalada(cenario, arte)) { aplicar(cenario.id, arte); return }
-        val anterior = downloadJob
+        val anterior=downloadJob
+        destinoDownload=tela
         anterior?.cancel()
-        val id = "${cenario.id}/$arte"
-        downloadJob = viewModelScope.launch {
+        val id="${cenario.id}/$arte"
+        fun selecionar(): Boolean {
+            if (!isArtUnlocked(cenario,arte) || !arteInstalada(cenario,arte)) return false
+            return if (tela == com.terra.wallpaper.engine.TelaWallpaper.INICIAL) { aplicar(cenario.id,arte); true }
+            else com.terra.wallpaper.engine.PerfisTelas.definirBloqueio(context,
+                com.terra.wallpaper.engine.ArteTela(cenario.id,arte))
+        }
+        downloadJob=viewModelScope.launch {
             anterior?.cancelAndJoin()
-            Acervo.baixarArte(context, cenario.id, arte).collect { estado ->
-                when (estado) {
-                    is Acervo.Progresso.Baixando -> _downloadArte.value = DownloadArte(id, estado.fracao)
-                    is Acervo.Progresso.Erro -> _downloadArte.value = DownloadArte(id, mensagem = estado.motivo)
+            if (arteInstalada(cenario,arte)) {
+                val sucesso=selecionar()
+                _downloadArte.value=DownloadArte(id,mensagem=if(sucesso) "Arte configurada." else "Não foi possível configurar esta arte.")
+                return@launch
+            }
+            Acervo.baixarArte(context,cenario.id,arte).collect { estado ->
+                when(estado) {
+                    is Acervo.Progresso.Baixando -> _downloadArte.value=DownloadArte(id,estado.fracao)
+                    is Acervo.Progresso.Erro -> _downloadArte.value=DownloadArte(id,mensagem=estado.motivo)
                     Acervo.Progresso.Ok -> {
-                        if (isArtUnlocked(cenario, arte)) aplicar(cenario.id, arte)
-                        _downloadArte.value = DownloadArte(id, mensagem = "Arte instalada.")
+                        val sucesso=selecionar()
+                        _downloadArte.value=DownloadArte(id,mensagem=if(sucesso) "Arte configurada." else "Arte baixada; acesso indisponível para configurar.")
                     }
                 }
             }
         }
     }
 
+    fun acompanharTelaInicial() {
+        if(destinoDownload==com.terra.wallpaper.engine.TelaWallpaper.BLOQUEIO && downloadJob?.isActive==true) cancelarDownload()
+        com.terra.wallpaper.engine.PerfisTelas.acompanharInicial(context)
+    }
+
+    /** Baixa pelos mesmos hashes, sem conceder posse nem iniciar o relógio. */
+    fun prepararExperimento(cenario: com.terra.wallpaper.engine.Cenario, arte: String) {
+        if (arte !in cenario.artes || arteInstalada(cenario, arte)) return
+        destinoDownload=null
+        val anterior = downloadJob
+        anterior?.cancel()
+        val id = "${cenario.id}/$arte"
+        downloadJob = viewModelScope.launch {
+            anterior?.cancelAndJoin()
+            Acervo.baixarArte(context, cenario.id, arte).collect { estado ->
+                _downloadArte.value = when (estado) {
+                    is Acervo.Progresso.Baixando -> DownloadArte(id, estado.fracao)
+                    is Acervo.Progresso.Erro -> DownloadArte(id, mensagem = estado.motivo)
+                    Acervo.Progresso.Ok -> DownloadArte(id, mensagem = "Arte pronta para testar por 5 minutos.")
+                }
+            }
+        }
+    }
+
+    fun iniciarExperimento(cenario: com.terra.wallpaper.engine.Cenario, arte: String): Boolean {
+        val iniciou = ExperimentoArte.iniciar(context, cenario.id, arte)
+        if (!iniciou) _downloadArte.value = DownloadArte(mensagem = "Não foi possível iniciar o teste. Confira o download e tente novamente.")
+        return iniciou
+    }
+
+    fun falhaExperimento() {
+        encerrarExperimento()
+        _downloadArte.value = DownloadArte(mensagem = "O Android não abriu o seletor de wallpaper. Teste encerrado.")
+    }
+
+    fun encerrarExperimento() { ExperimentoArte.encerrar(context) }
+
     fun removerDownloads(): Boolean {
-        if (downloadJob?.isActive == true) return false
+        if (downloadJob?.isActive == true || ExperimentoArte.atual(context) != null) return false
+        com.terra.wallpaper.engine.PerfisTelas.bloqueioPersonalizado(context)?.let { perfil ->
+            if (Catalogo.por(perfil.cena)?.artesRemotas?.contains(perfil.arte) == true) return false
+        }
         val cena = Catalogo.por(Cena.atual(context))
         val arte = ArteFundo.atual(context)
         if (cena != null && arte in cena.artesRemotas) return false

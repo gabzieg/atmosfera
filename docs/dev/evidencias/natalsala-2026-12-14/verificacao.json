@@ -1,0 +1,19 @@
+{
+  "tests": 181,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "suites": 34,
+  "revisao_independente": "Sem P1/P2, incluindo delta neve forte sem trovoada",
+  "visual_android": "Pendente: sem aceite de efeitos em movimento",
+  "fonte_psd_preservada": true,
+  "gate": "testDebugUnitTest lintDebug assembleDebug: BUILD SUCCESSFUL",
+  "lint": {
+    "Hint": 4,
+    "Warning": 62
+  },
+  "baseline": "Preservado; sem diff",
+  "assets_corretivos_verificados": 714,
+  "apk_verificacao_sha256": "e6159258dc44cd3bdbf799b241a1f2d6681e8109a9d003ac0820e2c1ee89f02b",
+  "sha256_psd": "22f5fa1e6cca27f045947f99ac7c338a56fcd4ffd3f7f239784eecf04ff46e36"
+}

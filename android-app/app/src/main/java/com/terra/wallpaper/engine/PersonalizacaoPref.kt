@@ -10,7 +10,19 @@ import androidx.preference.PreferenceManager
  * [com.terra.wallpaper.weather.IntervaloClima]/`Cena`/`Plano` — o projeto
  * não tem injeção de dependência.
  */
+enum class PrecipitacaoVisual(val rotulo: String) {
+    REAL("Seguir clima real"), CHUVA("Chuva"), NEVE("Neve")
+}
+
 object PersonalizacaoPref {
+    private const val KEY_PRECIPITACAO = "personalizacao_precipitacao"
+    fun precipitacao(context: Context): PrecipitacaoVisual = runCatching {
+        PrecipitacaoVisual.valueOf(PreferenceManager.getDefaultSharedPreferences(context).getString(KEY_PRECIPITACAO, "REAL") ?: "REAL")
+    }.getOrDefault(PrecipitacaoVisual.REAL)
+    fun definirPrecipitacao(context: Context, modo: PrecipitacaoVisual) {
+        PreferenceManager.getDefaultSharedPreferences(context).edit { putString(KEY_PRECIPITACAO, modo.name) }
+    }
+
 
     private const val KEY_BRILHO = "personalizacao_brilho"
     private const val KEY_PARALLAX = "personalizacao_parallax"

@@ -1,0 +1,201 @@
+[
+  {
+    "cena": "cabana",
+    "arte": "aqua",
+    "sha256Pack": "23400dcd0fdc7851e31f5e378fa90c1e9bba1d8dfc4341a7315c034f71554808",
+    "luzes": 5,
+    "fumaca": [
+      {
+        "x": 154.0,
+        "y": 649.0,
+        "w": 24
+      }
+    ],
+    "faixas_agua": 714,
+    "mapa_manual_proprio_na_fonte": false,
+    "alpha_fonte_sha256": "b2e660518bfc9dd72431e650e11292764494f66007a1b80e35a34d62d407a815"
+  },
+  {
+    "cena": "cabana",
+    "arte": "clay",
+    "sha256Pack": "79b823ca09b9deddd57608c76e05dfe10066d886b39bba1d595cd63c19218a38",
+    "luzes": 5,
+    "fumaca": [
+      {
+        "x": 154.0,
+        "y": 649.0,
+        "w": 24
+      }
+    ],
+    "faixas_agua": 887,
+    "mapa_manual_proprio_na_fonte": false,
+    "alpha_fonte_sha256": "656831fb6541900dbdc9def4f50a92c79f5dd7fbdd0cf2b198e8fece9f04d703"
+  },
+  {
+    "cena": "cabana",
+    "arte": "doodle",
+    "sha256Pack": "574e782f500d7933bf33ffaba716c7b1d18a8b7de386a771193708982af8333f",
+    "luzes": 5,
+    "fumaca": [
+      {
+        "x": 223.68725617685305,
+        "y": 567.630689206762,
+        "w": 31.979193758127437
+      }
+    ],
+    "faixas_agua": 2189,
+    "mapa_manual_proprio_na_fonte": true,
+    "alpha_fonte_sha256": "7237571e31e77cd5ae34181dc044e8e13d8f3e86bbc3de5f3dfe1e56b6e2630c",
+    "fundo_original_sha256": "25a58c600a8c9b7207fc602d7b4410b76b24abc053e5e9232da5ff3537fab4b9"
+  },
+  {
+    "cena": "cabana",
+    "arte": "needlefelting",
+    "sha256Pack": "ebfc757a3e86f0711ea6215a165b9a4c286dc490313141a51c88a0ace4dcdc34",
+    "luzes": 5,
+    "fumaca": [
+      {
+        "x": 144.0,
+        "y": 579,
+        "w": 38
+      }
+    ],
+    "faixas_agua": 931,
+    "mapa_manual_proprio_na_fonte": false,
+    "alpha_fonte_sha256": "6ecc38a3e5957aca3606d97ce84e6b8a079a5db79e97eefbb9741f6aabc0165b"
+  },
+  {
+    "cena": "cabana",
+    "arte": "pixel",
+    "sha256Pack": "efcbae209500b01f2090c52676d6546583a6cb21c5152ef3bdc39d7a1d016281",
+    "luzes": 5,
+    "fumaca": [
+      {
+        "x": 154.0,
+        "y": 649.0,
+        "w": 24
+      }
+    ],
+    "faixas_agua": 694,
+    "mapa_manual_proprio_na_fonte": false,
+    "alpha_fonte_sha256": "8d3493b61e7ca9e85521bf3afcf8dd3667b86c1dc6bfc826c5ada77696a4c12f"
+  },
+  {
+    "cena": "cabana",
+    "arte": "ukiyoe",
+    "sha256Pack": "fa5653f21f8d98156824a31089a26da7b76b0f0ef3705dda286b55f279585c86",
+    "luzes": 4,
+    "fumaca": [
+      {
+        "x": 147.0,
+        "y": 648,
+        "w": 34
+      }
+    ],
+    "faixas_agua": 817,
+    "mapa_manual_proprio_na_fonte": false,
+    "alpha_fonte_sha256": "f76787386e98bf0f7e3b759264714474f9797877c3344c6dec0176b8ef15f0b7"
+  },
+  {
+    "cena": "bruxa",
+    "arte": "16bits",
+    "sha256Pack": "32e4c3a0a0abafcbdab6b0487a314f37dfd35915c096de3ccace39767cfc3d73",
+    "luzes": 9,
+    "fumaca": [
+      {
+        "x": 439,
+        "y": 300,
+        "w": 24,
+        "h": 11
+      }
+    ],
+    "faixas_agua": 84,
+    "mapa_manual_proprio_na_fonte": true,
+    "alpha_fonte_sha256": "58b8366fc6ce5948fce93003df74743758b6c0f006b66ba55b64a1e2b40c19b4"
+  },
+  {
+    "cena": "bruxa",
+    "arte": "16bits2",
+    "sha256Pack": "656c1678e4a70ae784df92bcd59b30540063f9d4ed0ec85ba32aae6d3eec0b31",
+    "luzes": 9,
+    "fumaca": [
+      {
+        "x": 440,
+        "y": 299,
+        "w": 24,
+        "h": 10
+      }
+    ],
+    "faixas_agua": 124,
+    "mapa_manual_proprio_na_fonte": true,
+    "alpha_fonte_sha256": "ea614975cacc996b452dc6f29391965c12de961c3e29e653d17aee9c1fc41f30"
+  },
+  {
+    "cena": "bruxa",
+    "arte": "clay",
+    "sha256Pack": "9d46fb4f8d3ddec3a756089759b36eded7ba53e27c8c208dae0fe775bca10b5a",
+    "luzes": 9,
+    "fumaca": [
+      {
+        "x": 453,
+        "y": 277,
+        "w": 26,
+        "h": 11
+      }
+    ],
+    "faixas_agua": 0,
+    "mapa_manual_proprio_na_fonte": true,
+    "alpha_fonte_sha256": "4ef5d5cf647a34309cc326b558c1068cc7981aeb99f3797c59eba494fde087fc"
+  },
+  {
+    "cena": "bruxa",
+    "arte": "needlefelting",
+    "sha256Pack": "94c36a78e80f433d9d3343927dbb6237000896a0f6a9b9f5bb792805e4c43f33",
+    "luzes": 9,
+    "fumaca": [
+      {
+        "x": 450,
+        "y": 254,
+        "w": 28,
+        "h": 12
+      }
+    ],
+    "faixas_agua": 0,
+    "mapa_manual_proprio_na_fonte": true,
+    "alpha_fonte_sha256": "7a700df01823b18f4f05a8e92868bf26437efc007fad11ca323e4c67d05fee26"
+  },
+  {
+    "cena": "bruxa",
+    "arte": "papelmache",
+    "sha256Pack": "2740d81d8fc934572bf12842d7dbe93ddd53def4eab2c09a665ced108a064c2f",
+    "luzes": 9,
+    "fumaca": [
+      {
+        "x": 449,
+        "y": 259,
+        "w": 28,
+        "h": 12
+      }
+    ],
+    "faixas_agua": 0,
+    "mapa_manual_proprio_na_fonte": true,
+    "alpha_fonte_sha256": "c126c4f403c1f537e28f4c2b0f2ac4f23f2e3d9e3740e4fb32b788d81706bbb0"
+  },
+  {
+    "cena": "bruxa",
+    "arte": "pixel",
+    "sha256Pack": "404556ebd1e8d7b4bbff2ed60ea7277a64ee0f5452b171d5e506e44cbf0f34f5",
+    "luzes": 9,
+    "fumaca": [
+      {
+        "x": 447,
+        "y": 341,
+        "w": 22,
+        "h": 9
+      }
+    ],
+    "faixas_agua": 150,
+    "mapa_manual_proprio_na_fonte": true,
+    "alpha_fonte_sha256": "f2e56f1f30b78f8e469ac98457ceeb309d35c52f103e8af7d7ebbea6734b9cbe"
+  }
+]

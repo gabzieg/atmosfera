@@ -1,0 +1,116 @@
+[
+  {
+    "cena": "cabana2",
+    "arte": "poly2",
+    "pares": 12,
+    "aceito": false
+  },
+  {
+    "cena": "cabana2",
+    "arte": "ukiyoe",
+    "pares": 14,
+    "aceito": false
+  },
+  {
+    "cena": "cabana2",
+    "arte": "ukiyogpt",
+    "pares": 10,
+    "aceito": false
+  },
+  {
+    "cena": "postapoc",
+    "arte": "cozy",
+    "pares": 31,
+    "aceito": false,
+    "inliers": 7,
+    "fracao": 0.22580645161290322,
+    "abrangencia": [
+      0.07421200578383978,
+      0.06965375868655041
+    ],
+    "escala": 1.0600772001463086,
+    "rotacao": -0.4122253039575705,
+    "matriz": [
+      [
+        1.0600497635866035,
+        0.00762685977468548,
+        -68.54871446995874
+      ],
+      [
+        -0.00762685977468548,
+        1.0600497635866035,
+        -170.12054035592266
+      ]
+    ]
+  },
+  {
+    "cena": "postapoc",
+    "arte": "iso",
+    "pares": 16,
+    "aceito": false
+  },
+  {
+    "cena": "postapoc",
+    "arte": "papercutout",
+    "pares": 7,
+    "aceito": false
+  },
+  {
+    "cena": "postapoc",
+    "arte": "vangogh",
+    "pares": 14,
+    "aceito": false
+  },
+  {
+    "cena": "tanque",
+    "arte": "needlefelting",
+    "pares": 33,
+    "aceito": false,
+    "inliers": 7,
+    "fracao": 0.21212121212121213,
+    "abrangencia": [
+      0.440454970958621,
+      0.13478171825408936
+    ],
+    "escala": 1.526677727160011,
+    "rotacao": -1.3098073884061296,
+    "matriz": [
+      [
+        1.5262788234574831,
+        0.03489750237048104,
+        -202.2488394466129
+      ],
+      [
+        -0.03489750237048104,
+        1.5262788234574831,
+        -358.59247448024996
+      ]
+    ]
+  },
+  {
+    "cena": "tanque",
+    "arte": "pixelart",
+    "pares": 45,
+    "aceito": false,
+    "inliers": 19,
+    "fracao": 0.4222222222222222,
+    "abrangencia": [
+      0.3887687505677689,
+      0.21055070559183756
+    ],
+    "escala": 1.4573650256476665,
+    "rotacao": 0.3641570406964568,
+    "matriz": [
+      [
+        1.4573355903086043,
+        -0.00926256988614193,
+        -148.11259638661056
+      ],
+      [
+        0.00926256988614193,
+        1.4573355903086043,
+        -288.10869757576523
+      ]
+    ]
+  }
+]

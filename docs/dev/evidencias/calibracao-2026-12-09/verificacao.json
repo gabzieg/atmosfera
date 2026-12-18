@@ -1,0 +1,16 @@
+{
+  "testes": {
+    "tests": 158,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 31
+  },
+  "lint_erros": 0,
+  "lint_avisos": 55,
+  "arquivos_corretivos_conferidos_APK": 704,
+  "baseline_alterado": false,
+  "revisao_independente": "sem P1/P2 no código e dados finais",
+  "visual": "contatos estáticos conferidos; efeitos em movimento e aceite por arte pendentes",
+  "regressoes_produtos": "17 passaram em Windows UTF8; teste symlink exige privilégio e fica para CI Linux"
+}

@@ -1,0 +1,319 @@
+{
+  "gate": "testDebugUnitTest lintDebug assembleDebug",
+  "testes": 147,
+  "suites": 29,
+  "falhas": 0,
+  "erros": 0,
+  "lint": {
+    "erros": 0,
+    "avisos": 46,
+    "hints": 2,
+    "baseline_alterado": false
+  },
+  "revisao_independente": "sem P1/P2 no diff consolidado",
+  "aceite_visual": "adiado para o fim da passagem pelos demais cenários por decisão de Rafael em 08/12",
+  "apk_laboratorio_instalado": "preservado; não instalado/substituído por esta rodada",
+  "arquivos_ajustes": [
+    {
+      "arquivo": "bruxa__16bits/ajuste.json",
+      "bytes": 4014,
+      "sha256": "dab6d68830d8a1d69da8364761ffaa3ab544d7832768bcb831efbf4d1a5b7042"
+    },
+    {
+      "arquivo": "bruxa__16bits/neve.png",
+      "bytes": 19972,
+      "sha256": "13c529897a4fe1dc408e3c1bfe07d4665f506aa74b611697e53c8a445984a996"
+    },
+    {
+      "arquivo": "bruxa__16bits/profundidade.png",
+      "bytes": 71518,
+      "sha256": "c3664e406faee1a75ad60f60e824923a4f18b3216cc4aa38257dfd6c9c9c8c5e"
+    },
+    {
+      "arquivo": "bruxa__16bits/silhueta.png",
+      "bytes": 13623,
+      "sha256": "e819284178f7bb858b38d12196ba9414c7440f9df443e0091a781f1e87f40c2c"
+    },
+    {
+      "arquivo": "bruxa__16bits/zonas.png",
+      "bytes": 7785,
+      "sha256": "2d84d5f5e1c1835510fa58d9abc4d069e1072d01e8c577bd5e6e9155d87ad018"
+    },
+    {
+      "arquivo": "bruxa__16bits2/ajuste.json",
+      "bytes": 4920,
+      "sha256": "bf04e3fb58549729351d1ae582e200c353e7b25beee553dd45dd28167b876301"
+    },
+    {
+      "arquivo": "bruxa__16bits2/neve.png",
+      "bytes": 20497,
+      "sha256": "ef78f226adb3c6e1c9b5fe65c5c9cb633e1a85a2d56523174ab0928b6f481ca0"
+    },
+    {
+      "arquivo": "bruxa__16bits2/profundidade.png",
+      "bytes": 71747,
+      "sha256": "920511d63f2c7ee096fea8c67785336cb1df173d7faf81efde817914fef76c13"
+    },
+    {
+      "arquivo": "bruxa__16bits2/silhueta.png",
+      "bytes": 12477,
+      "sha256": "e96aebd7151f502c3000866aee7727d841bad1caa80f96ddd37a58c6501b5cca"
+    },
+    {
+      "arquivo": "bruxa__16bits2/zonas.png",
+      "bytes": 7844,
+      "sha256": "851d81e0e6fffe484097d17d29553485e2e4835a1ab8753d65fab01d68b705e1"
+    },
+    {
+      "arquivo": "bruxa__clay/ajuste.json",
+      "bytes": 1901,
+      "sha256": "bab3ca769e51fecb1bfa93cfb7e5c18dfe295a5e4f7dea2e55dcc91f8d994e74"
+    },
+    {
+      "arquivo": "bruxa__clay/neve.png",
+      "bytes": 21145,
+      "sha256": "0499236a85e0a7ce6645b2c6c0c74f1f79f94b22a28d88f3cb3fa426dcc46599"
+    },
+    {
+      "arquivo": "bruxa__clay/profundidade.png",
+      "bytes": 74734,
+      "sha256": "dc411983f8e723d619779c97be5378ef106bb0de10d38007b71467fcc52fbeb3"
+    },
+    {
+      "arquivo": "bruxa__clay/silhueta.png",
+      "bytes": 18162,
+      "sha256": "6b76c3b997ee0702167162c6971dd87483c7d99df7bfbc85ca6c28e39656083c"
+    },
+    {
+      "arquivo": "bruxa__clay/zonas.png",
+      "bytes": 7272,
+      "sha256": "287b919a9b9c71227e3ea91844fcb85d430e872be7722bd8f1b6465f67e3c23e"
+    },
+    {
+      "arquivo": "bruxa__needlefelting/ajuste.json",
+      "bytes": 1754,
+      "sha256": "5b155fc292f2ea6bca88e351b2e2884a13c832c593e9c360dd4ac7fe2c43cf40"
+    },
+    {
+      "arquivo": "bruxa__needlefelting/neve.png",
+      "bytes": 22134,
+      "sha256": "be4e867382875b5395a6f06333eeb14b1f427715a3dcb595cf5cef038c22bc0e"
+    },
+    {
+      "arquivo": "bruxa__needlefelting/profundidade.png",
+      "bytes": 72009,
+      "sha256": "21727a3371dd6bfc8ccdbb22bece80bad46f44106c76a680cdb1c02339189a35"
+    },
+    {
+      "arquivo": "bruxa__needlefelting/silhueta.png",
+      "bytes": 19106,
+      "sha256": "af0bb77a8093b45cbe6a8c6407107aee39ecf0e42142142a3fc29e197f8fdd84"
+    },
+    {
+      "arquivo": "bruxa__needlefelting/zonas.png",
+      "bytes": 7138,
+      "sha256": "71b8dc387fc2d260324a44f3bb22c84a6552cceab19043b5868aa3436abb5ec2"
+    },
+    {
+      "arquivo": "bruxa__papelmache/ajuste.json",
+      "bytes": 1806,
+      "sha256": "0ce4f64c5902ef7c40462c7916e13b8dc409828b2346adf73e78a2129f147bfa"
+    },
+    {
+      "arquivo": "bruxa__papelmache/neve.png",
+      "bytes": 23992,
+      "sha256": "cdcf91af60f69bf7a7582fc32ddcaf44acaa8378a5d58e15ef1e1f0d04b8091f"
+    },
+    {
+      "arquivo": "bruxa__papelmache/profundidade.png",
+      "bytes": 70657,
+      "sha256": "730625466025f077b1b37f54b74d96d0584f3f920469cfc4c20df43be6a912cd"
+    },
+    {
+      "arquivo": "bruxa__papelmache/silhueta.png",
+      "bytes": 17939,
+      "sha256": "9955f025c9add59ce0dc5b0267dcd2dfb2408b77e4bf99cae8a2e5ab5d06574f"
+    },
+    {
+      "arquivo": "bruxa__papelmache/zonas.png",
+      "bytes": 7232,
+      "sha256": "2430ae7d9976b0ff7b9d20955c6418ec6dc76f4aaf04d3e12072dc4a4c491180"
+    },
+    {
+      "arquivo": "bruxa__pixel/ajuste.json",
+      "bytes": 6100,
+      "sha256": "049828bd21737288d0eabdf3c1445d8030ae1ca30636ab0d7cd137fa38aa9960"
+    },
+    {
+      "arquivo": "bruxa__pixel/neve.png",
+      "bytes": 18175,
+      "sha256": "0b59c4d5665c465375ae942d001c5c773c5272737829c2c5fa3a7e2b33ce62de"
+    },
+    {
+      "arquivo": "bruxa__pixel/profundidade.png",
+      "bytes": 73363,
+      "sha256": "30af14fc591bb7f311ca9b5aae6b8be93cef1f13dc7e595ba2e72801809463bb"
+    },
+    {
+      "arquivo": "bruxa__pixel/silhueta.png",
+      "bytes": 10504,
+      "sha256": "f861198bcd633e2f56125515c7c3134bcaffb8f504899c3e13d93660c8ebf0a8"
+    },
+    {
+      "arquivo": "bruxa__pixel/zonas.png",
+      "bytes": 7916,
+      "sha256": "ee4935701b7c94ee540331eb943ee2e0d4afbe10ca77b662bdc78c05f9604c56"
+    },
+    {
+      "arquivo": "cabana__aqua/ajuste.json",
+      "bytes": 11385,
+      "sha256": "6e2642114d99bc748dc549eef39969dbd6492f1164b0e6ab1f4129f9dde8c317"
+    },
+    {
+      "arquivo": "cabana__aqua/neve.png",
+      "bytes": 36934,
+      "sha256": "c003dcb0cf5f0b4668ea10f9e119840282545de6d723d9898d81c3b4006ee917"
+    },
+    {
+      "arquivo": "cabana__aqua/profundidade.png",
+      "bytes": 12337,
+      "sha256": "c1761830de0939b666fb40ebcd4aabab0c0aab341686f18eef2249ab124ce776"
+    },
+    {
+      "arquivo": "cabana__aqua/silhueta.png",
+      "bytes": 9238,
+      "sha256": "3cb663b92529d9a421f064a134b17fbfdbd40c7978c5be8baae169d35ea3c392"
+    },
+    {
+      "arquivo": "cabana__aqua/zonas.png",
+      "bytes": 8442,
+      "sha256": "1a40ad5a94f201ce7817a85c7cd0ac75526aac62663fd619dec789a2a3e54ddf"
+    },
+    {
+      "arquivo": "cabana__clay/ajuste.json",
+      "bytes": 13955,
+      "sha256": "42394071363fbc4d2d631c14ced478e05458bbe4bd0ed5d120f0f388dbeaa870"
+    },
+    {
+      "arquivo": "cabana__clay/neve.png",
+      "bytes": 33704,
+      "sha256": "b2d715ca6b020bea48e5496284e3851b3949ee65faf72c1dd5112f77d7b8f32c"
+    },
+    {
+      "arquivo": "cabana__clay/profundidade.png",
+      "bytes": 12291,
+      "sha256": "e5773799488eff653537fb0973b5779b9f86fab6795daaf5b66692637d40289a"
+    },
+    {
+      "arquivo": "cabana__clay/silhueta.png",
+      "bytes": 8381,
+      "sha256": "d06fcdaddc6edc8978d9991d40f9de0e88427dfeb0ae589bc9ea54450b3ccff6"
+    },
+    {
+      "arquivo": "cabana__clay/zonas.png",
+      "bytes": 8442,
+      "sha256": "1a40ad5a94f201ce7817a85c7cd0ac75526aac62663fd619dec789a2a3e54ddf"
+    },
+    {
+      "arquivo": "cabana__doodle/ajuste.json",
+      "bytes": 141716,
+      "sha256": "f8be81e2cab436500a867a2ae389fef4d280ca60c8764b3affa652bef4e2602f"
+    },
+    {
+      "arquivo": "cabana__doodle/fundo.png",
+      "bytes": 3706935,
+      "sha256": "5eeadf93d0124242ee530cfb6a72f255cade73e62c0078aa4453671640e5eb02"
+    },
+    {
+      "arquivo": "cabana__doodle/neve.png",
+      "bytes": 64178,
+      "sha256": "6e312c6639cf7f5f137f282881208991aad594bd7bf4298aa0868467d67a2a10"
+    },
+    {
+      "arquivo": "cabana__doodle/profundidade.png",
+      "bytes": 13572,
+      "sha256": "69ad50fc499a776a4d35964ec1f0f909f775a5d2bcae398c4a8ef93431355a4d"
+    },
+    {
+      "arquivo": "cabana__doodle/silhueta.png",
+      "bytes": 10729,
+      "sha256": "60fd75c21146c594e2323f32e9bd8eb4c455e955dd5b8fe01614c50719c16c25"
+    },
+    {
+      "arquivo": "cabana__doodle/zonas.png",
+      "bytes": 12499,
+      "sha256": "30b8eb4142b31c0f18fc85785fdd3898b19e787c049b6296b3c8362379595c9a"
+    },
+    {
+      "arquivo": "cabana__needlefelting/ajuste.json",
+      "bytes": 14561,
+      "sha256": "f3d54c4724879208c4ae12d215f18fbeb7fec1dd71a4c9fb2a50193bfca901ef"
+    },
+    {
+      "arquivo": "cabana__needlefelting/neve.png",
+      "bytes": 27182,
+      "sha256": "7777e7c93ee4b04c467b6ad227fc628827fa4b32abb0b01da7af989c7bf73e31"
+    },
+    {
+      "arquivo": "cabana__needlefelting/profundidade.png",
+      "bytes": 13143,
+      "sha256": "6ce537bc1cc8d64393a2fb3fddffd5de08b8a45410505a5b4223f0f1e60b54a6"
+    },
+    {
+      "arquivo": "cabana__needlefelting/silhueta.png",
+      "bytes": 7271,
+      "sha256": "3ccb4f736ab680c85726cd6ad946a25823bd40104f9f57ebd3886dff79f52d34"
+    },
+    {
+      "arquivo": "cabana__needlefelting/zonas.png",
+      "bytes": 8160,
+      "sha256": "6d9ab2d852b7f19c9d3f1d880ed787bc8b2d44fe1833f9b1fdf1fd9e0d72585d"
+    },
+    {
+      "arquivo": "cabana__pixel/ajuste.json",
+      "bytes": 11030,
+      "sha256": "3b67dfc4fdd678600c2685ee37183f3abc37f999ffe69fdfbfa714acf8fea622"
+    },
+    {
+      "arquivo": "cabana__pixel/profundidade.png",
+      "bytes": 13031,
+      "sha256": "bae331285c07d288f1d0f696339de1ec2644ef8f0a5d8b60efb7f51931534d53"
+    },
+    {
+      "arquivo": "cabana__pixel/silhueta.png",
+      "bytes": 6410,
+      "sha256": "57b9a4808d3fb70248d13afc3e4881b8d7a71441f96cd1f2ffd5ae496db8f2c6"
+    },
+    {
+      "arquivo": "cabana__pixel/zonas.png",
+      "bytes": 8442,
+      "sha256": "1a40ad5a94f201ce7817a85c7cd0ac75526aac62663fd619dec789a2a3e54ddf"
+    },
+    {
+      "arquivo": "cabana__ukiyoe/ajuste.json",
+      "bytes": 12763,
+      "sha256": "b52a054934c6f4f62541264ecf7010e12bebb31d9812b8b38c386cc9bd0f46de"
+    },
+    {
+      "arquivo": "cabana__ukiyoe/neve.png",
+      "bytes": 23492,
+      "sha256": "520cb13c0f797d659da21dc78a63e1881311e032c99d8199d0f53e2671540ce3"
+    },
+    {
+      "arquivo": "cabana__ukiyoe/profundidade.png",
+      "bytes": 11249,
+      "sha256": "8a85564815d58a70537da56eecfe5d1bb48dc8998e4c5d1a0841793372fe83ce"
+    },
+    {
+      "arquivo": "cabana__ukiyoe/silhueta.png",
+      "bytes": 15745,
+      "sha256": "1353657bc618b7a3aea96f25ac7ee063e666d3f9d444378b703f96475795d8af"
+    },
+    {
+      "arquivo": "cabana__ukiyoe/zonas.png",
+      "bytes": 7678,
+      "sha256": "8f528ec18a7eb661926d2e66f3657a28a9e375826207b86968436ca2f6e81ab5"
+    }
+  ],
+  "assets_no_apk_debug": "60/60 conferidos por tamanho e SHA-256; APK apenas de verificação, não distribuído"
+}

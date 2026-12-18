@@ -31,7 +31,7 @@ class HomePermissionTest {
             }
         }
         compose.onNodeWithText("Local padrão: São Paulo, SP").assertIsDisplayed()
-        compose.onNodeWithText("Ainda não há clima salvo.", substring = true).assertIsDisplayed()
+        compose.onNodeWithText("Sem previsão atual", substring = true).assertIsDisplayed()
         compose.onNodeWithText("Conceder permissão").performClick()
         assertEquals(1, requests)
     }
@@ -40,15 +40,22 @@ class HomePermissionTest {
         val application = org.robolectric.RuntimeEnvironment.getApplication()
         val shadow = org.robolectric.Shadows.shadowOf(application)
         shadow.grantPermissions(android.Manifest.permission.ACCESS_COARSE_LOCATION)
+        val cache = com.terra.wallpaper.weather.WeatherCache(application)
+        cache.save(WeatherState(WeatherCondition.LIGHT_RAIN, DayPeriod.AFTERNOON,
+            23.0, 24.0, "Chuva fraca"), -23.55, -46.63, localPadrao = false)
         val model = com.terra.wallpaper.ui.MainViewModel(application)
         try {
             org.junit.Assert.assertTrue(model.hasLocationPermission.value)
+            org.junit.Assert.assertEquals(WeatherCondition.LIGHT_RAIN, model.weatherState.value?.condition)
             shadow.denyPermissions(android.Manifest.permission.ACCESS_COARSE_LOCATION)
             model.refreshWeather() // Mesma entrada chamada por MainActivity.onResume.
             org.junit.Assert.assertFalse(model.hasLocationPermission.value)
+            org.junit.Assert.assertNull(model.weatherState.value)
+            org.junit.Assert.assertNotNull(cache.get()) // Retenção preservada; só exibição suspensa.
             shadow.grantPermissions(android.Manifest.permission.ACCESS_COARSE_LOCATION)
             model.refreshWeather()
             org.junit.Assert.assertTrue(model.hasLocationPermission.value)
+            org.junit.Assert.assertEquals(WeatherCondition.LIGHT_RAIN, model.weatherState.value?.condition)
         } finally {
             androidx.lifecycle.ViewModelStore().apply { put("model", model); clear() }
         }

@@ -1,0 +1,15 @@
+{
+  "testes": {
+    "tests": 171,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 33
+  },
+  "lint_erros": 0,
+  "lint_avisos": 58,
+  "baseline_alterado": false,
+  "revisao_independente": "sem P1/P2 após listener de perfil e cancelamento da troca de bloqueio pendente",
+  "visual": "pendente; captura Windows indisponível na rodada anterior",
+  "android14_bloqueio_independente": "requer validação em aparelho compatível; Pie64 não comprova"
+}

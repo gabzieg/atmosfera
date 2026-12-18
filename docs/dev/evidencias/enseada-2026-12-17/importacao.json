@@ -1,0 +1,50 @@
+{
+  "arquivoPSD": "pixel21.psd",
+  "sha256PSD": "76fc5707bfdccb2933258203ef08f342787d5fa72106031cf3d5867e8ec81d18",
+  "sha256Pack": "d11edf61d74105e46864a4fc188c88605264d86c691236659b3f949c4254a630",
+  "dimensoes": [
+    1086,
+    1448
+  ],
+  "camadasPSD": 1,
+  "ceu_pixels": 391632,
+  "solido_pixels": 82314,
+  "agua_pixels": 251539,
+  "luzes": [
+    {
+      "x": 743,
+      "y": 783,
+      "w": 13,
+      "h": 40,
+      "vidro": [
+        743,
+        783,
+        13,
+        40
+      ],
+      "tipo": "parcial"
+    },
+    {
+      "x": 764,
+      "y": 784,
+      "w": 18,
+      "h": 40,
+      "vidro": [
+        764,
+        784,
+        18,
+        40
+      ],
+      "tipo": "parcial"
+    }
+  ],
+  "cores_cinza_distintas": 249,
+  "faixas_agua": 858,
+  "validacao_alinhamento": "contato estático conferido; PSD contém mapa sem RGB original, não há comparação RGB fonte-pack",
+  "variantes_restantes": [
+    "aqua",
+    "ukiyoe",
+    "vangogh"
+  ],
+  "aceite_visual_Android": "pendente"
+}

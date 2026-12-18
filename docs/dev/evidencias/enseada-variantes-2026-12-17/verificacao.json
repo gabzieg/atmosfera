@@ -1,0 +1,99 @@
+{
+  "data_cliente": "2026-12-17 America/Sao_Paulo",
+  "testes": {
+    "tests": 186,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": 35
+  },
+  "lint_erros": 0,
+  "lint_avisos": 62,
+  "baseline_alterado": false,
+  "arquivos_corretivos_conferidos_APK": 734,
+  "reproducao": "15 arquivos idênticos byte a byte",
+  "origem_PSD_preservada": "76fc5707bfdccb2933258203ef08f342787d5fa72106031cf3d5867e8ec81d18",
+  "Pixel_preservada": "sem diff em relação a 38f257e",
+  "revisao_independente": "sem P1/P2",
+  "ensaio_inicial": "186 testes, uma falha no ponto de prova do deque: a coordenada comum ficava fora da região marcada em Ukiyo-e. Corrigido o ponto para o interior do deque nas três artes, após conferência das imagens; gate final aprovado sem mudar os mapas.",
+  "visual": "três recortes/regiões/vidros conferidos em contato estático; Android e efeitos em movimento pendentes ao fim da fila",
+  "laboratorio": "nenhum APK de laboratório novo; R6 permanece instalado",
+  "arquivos_adaptados": [
+    {
+      "arquivo": "enseada__aqua/ajuste.json",
+      "sha256": "fd4f26a78da36cf05850769ddfe736d0e23da53cb68d529bae05f978f09edcad",
+      "bytes": 13341
+    },
+    {
+      "arquivo": "enseada__aqua/distancia_clima.png",
+      "sha256": "c811eeb02060857e2793dc52f9ecd17d80a4ec2d51a11048c53dd18a3ba39ca5",
+      "bytes": 50111
+    },
+    {
+      "arquivo": "enseada__aqua/profundidade.png",
+      "sha256": "c811eeb02060857e2793dc52f9ecd17d80a4ec2d51a11048c53dd18a3ba39ca5",
+      "bytes": 50111
+    },
+    {
+      "arquivo": "enseada__aqua/silhueta.png",
+      "sha256": "eb0e0d748c3d7e06882d4ed89c1bd919ff29a08521c09b07c2dd03fc27cc6cc8",
+      "bytes": 4820
+    },
+    {
+      "arquivo": "enseada__aqua/zonas.png",
+      "sha256": "311febe8e7cc86379e35691efd691abebc4f35bf7960a14bb1146e152722913e",
+      "bytes": 12740
+    },
+    {
+      "arquivo": "enseada__ukiyoe/ajuste.json",
+      "sha256": "d95696c47d2bf69f3d72465c4a9bd085718ecc2d081d793bb27605730fe1eca8",
+      "bytes": 12621
+    },
+    {
+      "arquivo": "enseada__ukiyoe/distancia_clima.png",
+      "sha256": "07ee139e2c683c613374d0eb18a4426f1ebe265d97f0d17e3735d5fbed6dc3b2",
+      "bytes": 52536
+    },
+    {
+      "arquivo": "enseada__ukiyoe/profundidade.png",
+      "sha256": "07ee139e2c683c613374d0eb18a4426f1ebe265d97f0d17e3735d5fbed6dc3b2",
+      "bytes": 52536
+    },
+    {
+      "arquivo": "enseada__ukiyoe/silhueta.png",
+      "sha256": "977ecb4c4506b558d23581a66e4852f9d25215aad43fd3500bf22e90b5216d81",
+      "bytes": 4565
+    },
+    {
+      "arquivo": "enseada__ukiyoe/zonas.png",
+      "sha256": "94ca1f4148e92142083903736a513f790a70ff3f7e65cf52a924a46dec645b10",
+      "bytes": 12447
+    },
+    {
+      "arquivo": "enseada__vangogh/ajuste.json",
+      "sha256": "6e60df07df6f3afb0f0620efc4c2220de211feee68a6b6a7a2c4766910c00037",
+      "bytes": 13170
+    },
+    {
+      "arquivo": "enseada__vangogh/distancia_clima.png",
+      "sha256": "544d2556201296a1b5a368bbedfd897f9684d73c13092cee34d27d61719383a6",
+      "bytes": 51615
+    },
+    {
+      "arquivo": "enseada__vangogh/profundidade.png",
+      "sha256": "544d2556201296a1b5a368bbedfd897f9684d73c13092cee34d27d61719383a6",
+      "bytes": 51615
+    },
+    {
+      "arquivo": "enseada__vangogh/silhueta.png",
+      "sha256": "caf3551bf85c6e20452cf645a61fc11189e6dfc364c97f56179c3f94db277baf",
+      "bytes": 4786
+    },
+    {
+      "arquivo": "enseada__vangogh/zonas.png",
+      "sha256": "75a79832339147e1197f7d2aa56f7f325c99b7c3a4e60c871f9cc6bb1dfc32f5",
+      "bytes": 12602
+    }
+  ],
+  "nota_hash": "JSON: bytes locais Windows sujeitos à normalização CRLF/LF pelo Git; PNG invariável"
+}

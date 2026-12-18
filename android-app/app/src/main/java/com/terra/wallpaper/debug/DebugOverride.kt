@@ -24,6 +24,7 @@ object DebugOverride {
     private const val K_TEMP = "temp"
     private const val K_VENTO = "vento"
     private const val K_HORA = "hora"           // -1 = relógio real
+    private const val K_LUA = "lua_fase"
     private const val K_NEVOA = "nevoa"         // -1 = derivada da condição
     private const val K_DESTRAVAR = "destravar" // conteúdo Premium liberado p/ teste
     private const val K_PREMIUM_TESTE = "premium_teste"
@@ -36,7 +37,7 @@ object DebugOverride {
     fun setAtivo(c: Context, v: Boolean) = p(c).edit().putBoolean(K_ATIVO, v).apply()
 
     fun condicao(c: Context): WeatherCondition =
-        WeatherCondition.entries[p(c).getInt(K_COND, WeatherCondition.SNOW.ordinal)]
+        WeatherCondition.entries.getOrNull(p(c).getInt(K_COND, WeatherCondition.SNOW.ordinal)) ?: WeatherCondition.SNOW
     fun setCondicao(c: Context, w: WeatherCondition) = p(c).edit().putInt(K_COND, w.ordinal).apply()
 
     /** Nível de neve 1..3 (fraca/forte/temporal). */
@@ -56,6 +57,9 @@ object DebugOverride {
     /** Névoa forçada 0..1, ou -1 para deixar a condição decidir. */
     fun nevoa(c: Context) = p(c).getFloat(K_NEVOA, -1f)
     fun setNevoa(c: Context, v: Float) = p(c).edit().putFloat(K_NEVOA, v).apply()
+
+    fun luaFase(c: Context): Float = p(c).getFloat(K_LUA, -1f)
+    fun setLuaFase(c: Context, v: Float) = p(c).edit().putFloat(K_LUA, if (v < 0f) -1f else v.coerceIn(0f, 1f)).apply()
 
     /**
      * Libera os cenários PAGOS sem passar pelo Google Play — só para teste.
@@ -107,6 +111,7 @@ object DebugOverride {
         SceneState.aplicarClima(estado, buildWeatherState(c), Plano.isPremium(c))
         val nv = nevoa(c)
         if (nv >= 0f) estado.nevoa = nv
+        if (BuildConfig.DEBUG && estado.premium && luaFase(c) >= 0f) estado.luaFase = luaFase(c)
     }
 
     /** Hora a usar (respeita o override; senão o relógio real). */

@@ -1,0 +1,27 @@
+{
+  "data": "2026-12-15 America/Sao_Paulo",
+  "arquivo": "TERRA-Laboratorio-Offline-R6.apk",
+  "pacote": "com.terra.wallpaper.laboratorio",
+  "commit": "d761f4e",
+  "bytes": 486102362,
+  "sha256": "46fd2c23f16dd1f2eeaff3293601814410fc0d86c49b5c7e42d8e4fade243274",
+  "artes": 358,
+  "cenarios": 69,
+  "pacotes_verificados": 427,
+  "assets_corretivos_verificados": 714,
+  "assinatura": "apksigner verify; certificado igual ao R1",
+  "execucao_visual_bluestacks": "Laboratorio R6 aberto e identificação de versão vista; novos controles e efeitos em movimento pendentes",
+  "mapas_regionais_pendentes": 8,
+  "neve": "13 artes com acumulo configurado; 345 ainda sem acumulo proprio",
+  "ci_codigo": "Consultar checks do PR #124 para o commit d761f4e",
+  "gate_fonte": "181 testes/34 suites, zero falhas/erros; lint sem erros; assembleDebug",
+  "instalacao_android": [
+    "versionCode=8 minSdk=26 targetSdk=36",
+    "versionName=1.0.5-laboratorio-offline-r6",
+    "firstInstallTime=2026-12-07 22:54:32",
+    "lastUpdateTime=2026-12-15 21:32:47"
+  ],
+  "captura_android": "laboratorio-r6.png",
+  "controle_windows": "Falha: unknown or expired node_repl continuation; recuperação perdeu sky. Sem entrada Windows executada.",
+  "instalacao_tentativas": "Boot inicialmente manteve R5; instalador recusou C: com 913 MB livres, exigindo 2 GB. Removidos 1,52 GB de temporários próprios de build, APK final preservado por SHA. Instalação concluída após liberar 2,43 GB."
+}
