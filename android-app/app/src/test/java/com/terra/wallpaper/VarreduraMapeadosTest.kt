@@ -115,6 +115,14 @@ class VarreduraMapeadosTest {
         assertArrayEquals(base,IluminacaoAmbiente.ajustar("esfinge",.3f,base))
     }
 
+    @Test fun `enseada ganha luar discreto sem alterar outras cenas ou o dia`() {
+        val base = intArrayOf(55, 63, 101)
+        assertArrayEquals(intArrayOf(68, 77, 111), IluminacaoAmbiente.ajustar("enseada", .8f, base))
+        assertSame(base, IluminacaoAmbiente.ajustar("enseada", .3f, base))
+        assertSame(base, IluminacaoAmbiente.ajustar("natalsala", .8f, base))
+        assertArrayEquals(intArrayOf(55, 63, 101), base)
+    }
+
     @Test fun `composicao em blocos preserva a ultima linha e apaga apenas o vidro marcado`() {
         val fundo=Bitmap.createBitmap(4,65,Bitmap.Config.ARGB_8888).apply {eraseColor(Color.rgb(220,170,90))}
         val mask=Bitmap.createBitmap(4,65,Bitmap.Config.ARGB_8888).apply {

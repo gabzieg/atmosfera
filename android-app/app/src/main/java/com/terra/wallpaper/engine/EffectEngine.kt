@@ -141,6 +141,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private val pSprite = Paint(Paint.ANTI_ALIAS_FLAG).apply { isFilterBitmap = false }
     private val pSmooth = Paint(Paint.ANTI_ALIAS_FLAG).apply { isFilterBitmap = true }
     private val pFill = Paint()
+    private val pOndas = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE }
     private val pStroke = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.STROKE; strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND
     }
@@ -148,6 +149,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private val dst = RectF()
     private val path = Path()
     private val recorteChuva = Path()
+    private val recorteAguaEnseada = Path()
     private val recorteChuvaTela = Path()
     private val matrizRecorteChuva = Matrix()
     private var recorteTf: Tf? = null
@@ -256,6 +258,12 @@ class EffectEngine(val estado: SceneState = SceneState()) {
             else -> DadosMarcacao.ler(assets, cenaCfg.prefixo)
         }
         marca = AjustesLuzesArte.aplicar(assets, cenaId, arte, marca)
+        recorteAguaEnseada.reset()
+        if (cenaId == "enseada") {
+            marca.mar.forEach {
+                recorteAguaEnseada.addRect(it.x0, it.y, it.x1 + 1f, it.y + 1f, Path.Direction.CW)
+            }
+        }
         fatorImpactosArte = if (ajusteMapa == null) 1f else org.json.JSONObject(ajusteMapa.json)
             .optDouble("fatorImpactos", 1.0).toFloat().coerceIn(.1f, 1f)
         if (ajusteMapa != null) {
@@ -550,7 +558,9 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         aoCob = (roofPts.size + lakePts.size) * (step * step).toFloat() /
             (w * h).toFloat()
         aoMask?.recycle()
-        aoMask = if (aoCob > 0.002f && aoCob < AO_LIMIAR)
+        // Na Enseada, as zonas são áreas de impacto, não limites de luz ambiente.
+        // Usá-las como oclusão revela os polígonos sobre a água e as tábuas.
+        aoMask = if (cenaId != "enseada" && aoCob > 0.002f && aoCob < AO_LIMIAR)
             Bitmap.createScaledBitmap(z, maxOf(8, w / 14), maxOf(8, h / 14), true)
         else null
         z.recycle()
@@ -1197,15 +1207,42 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     private fun escalaProf(d: Float): Float = if (d < 0f) 1f else 0.35f + 0.65f * d
     private fun desenharImpactos(c: Canvas, tf: Tf) {
         val sc = tf.s * estado.scaleMult
+        if (cenaId == "enseada") desenharOndasEnseada(c, tf)
         pSprite.xfermode = null; setA(pSprite, 1f)
         for (im in impacts) {
+            if (cenaId == "enseada" && im.seq == Atlas.seqLago) continue
             val fi = min((im.t / estado.frameMs).toInt(), im.seq.size - 1)
             val sp = Atlas[im.seq[fi]]
             val px = tf.ox + im.ix * tf.s; val py = tf.oy + im.iy * tf.s
             val e = im.esc * cenaCfg.escImpacto
             val dw = sp.w * sc * e; val dh = sp.h * sc * e
+            if (cenaId == "enseada") {
+                val progresso = (im.t / (im.seq.size * estado.frameMs)).coerceIn(0f, 1f)
+                setA(pSprite, .55f * (1f - progresso))
+            }
             blit(c, sp, px - dw / 2, py - dh, dw, dh, pSprite)
         }
+        setA(pSprite, 1f)
+    }
+
+    /** Os pontos da zona apenas geram impactos: na água desenhamos ondas transitórias. */
+    private fun desenharOndasEnseada(c: Canvas, tf: Tf) {
+        val save = c.save()
+        c.translate(tf.ox, tf.oy)
+        c.scale(tf.s, tf.s)
+        // Recorte próprio de cada arte impede ondas sobre barco, píer e margem.
+        c.clipPath(recorteAguaEnseada)
+        for (im in impacts) {
+            if (im.seq != Atlas.seqLago) continue
+            val progresso = (im.t / (im.seq.size * estado.frameMs)).coerceIn(0f, 1f)
+            val escala = im.esc * cenaCfg.escImpacto * estado.scaleMult
+            val raio = (2f + 10f * progresso) * escala
+            val altura = raio * .28f
+            pOndas.strokeWidth = max(.8f, escala)
+            pOndas.color = Color.argb((140f * (1f - progresso) * (1f - progresso)).toInt(), 180, 210, 225)
+            c.drawOval(im.ix - raio, im.iy - altura, im.ix + raio, im.iy + altura, pOndas)
+        }
+        c.restoreToCount(save)
     }
     private class FaseRaio(val frame: Int, val flash: Float)
     private fun faseRaio(t: Float, dupla: Boolean): FaseRaio? = when {
@@ -2162,6 +2199,7 @@ class EffectEngine(val estado: SceneState = SceneState()) {
     /** Alcance do derrame em px de CENA (medido numa arte de 1086 de largura). */
     private fun luzAlcance(l: LuzCena, peso: Float) =
         (when {
+            cenaId == "enseada" -> 110f
             l.modo == "fogueira" -> LUZ_ALCANCE_FOGO
             l.tipo == "completa" -> LUZ_ALCANCE
             else -> LUZ_ALCANCE_JANELA
@@ -2181,7 +2219,12 @@ class EffectEngine(val estado: SceneState = SceneState()) {
         // AMBIENTE. Com marcação: `abrigo` do tint em tudo, e o resto só onde a
         // superfície vê o céu (a marca de pingo). Sem marcação: tint chapado.
         val mask = aoMask
-        val abrigo = if (mask != null) 1f - (1f - AO_ABRIGO) * min(1f, escuro / 0.8f) else 1f
+        val abrigoBase = when {
+            cenaId == "enseada" -> .8f
+            mask != null -> AO_ABRIGO
+            else -> 1f
+        }
+        val abrigo = 1f - (1f - abrigoBase) * min(1f, escuro / 0.8f)
         lc.drawColor(Color.rgb((tc[0] * abrigo).toInt(), (tc[1] * abrigo).toInt(),
             (tc[2] * abrigo).toInt()), android.graphics.PorterDuff.Mode.SRC)
         if (mask != null && abrigo < 0.999f) {
@@ -2218,10 +2261,15 @@ class EffectEngine(val estado: SceneState = SceneState()) {
                 cores[j] = Color.argb((kq * a * 255).toInt().coerceIn(0, 255),
                     Color.red(l.cor), Color.green(l.cor), Color.blue(l.cor))
             }
-            pGlow.shader = android.graphics.RadialGradient(px, py, r, cores, paradas,
+            // O vidro continua no lugar marcado. Só o derrame alcança mais piso/poste.
+            val save = lc.save()
+            lc.translate(px, py)
+            if (cenaId == "enseada") lc.scale(1.35f, 1.5f)
+            pGlow.shader = android.graphics.RadialGradient(0f, 0f, r, cores, paradas,
                 android.graphics.Shader.TileMode.CLAMP)
-            lc.drawCircle(px, py, r, pGlow)
+            lc.drawCircle(0f, 0f, r, pGlow)
             pGlow.shader = null
+            lc.restoreToCount(save)
         }
         pGlow.xfermode = null
         // o mapa MULTIPLICA a cena (o borrão do upscale É o degradê)

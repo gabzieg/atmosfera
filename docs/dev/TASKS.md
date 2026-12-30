@@ -1,5 +1,9 @@
 # Atmosfera — checklist operacional
 
+## Complemento — Enseada, chuva e luz R2
+
+No acompanhamento **6.10**, corrigidas as placas claras das zonas de pingos na água e no deck, preservando chuva/impactos; ajustados o alcance local da lanterna e o luar somente da Enseada. Conferidos Pixel, Aquarela, Ukiyo-e e Van Gogh à noite com chuva no laboratório R2 instalado no BlueStacks. Gate aprovado: 189 testes/36 suítes, lint sem erros e assembleDebug. [Causa, capturas e limites](ENSEADA-CHUVA-LUZ-R2.md). Commit autorizado diretamente por Rafael nesta conversa. O alvo congelado da PR #126 permanece preservado; integração, nova preparação de candidato e revisão explícita desse alvo seguem posteriores. Este complemento supera somente o estado do laboratório quanto a esse defeito, sem encerrar 6.10 ou testes físicos globais.
+
 ## Estado conciliado — 18/12/2026
 
 Rafael autorizou seguir com revisão, integração e preparação autônomas, sem aguardar testes físicos durante seu horário de trabalho. [Evidências, candidatos e limites](VALIDACAO-LOCAL-2026-12-18.md). Este checkpoint supera somente os estados antigos explicitamente citados; o histórico abaixo permanece preservado.
